@@ -1,0 +1,54 @@
+{
+  "plan": "Antes de llamar",
+  "before": "Para conseguir una botella, elige una partida que pase del día 8. El final de la cajera puede llegar antes de la última emisión. Guarda aparte antes de decidir su destino.",
+  "questions": [
+    "¿Qué tienen en común las víctimas del asesino?",
+    "¿A qué hora ocurrió el primer gran pico de energía?",
+    "Según el programa, ¿qué son los Visitantes?"
+  ],
+  "phone": "Aunque sepas el número, mira el anuncio de cada ronda y llama desde casa después. Entre emisiones, dedica la energía a hablar con los huéspedes.",
+  "delivery": "De la entrega a la nevera",
+  "arrival": "Tras la tercera respuesta, escucha la confirmación del premio y espera la entrega en la puerta. Revisa el sótano antes de pedir provisiones.",
+  "start": "Lee la nota junto al alambique. Pulsa una vez cada ingrediente en orden y luego el aparato para encenderlo. Si se vacía enseguida, comprueba el orden.",
+  "started": "Día de encendido",
+  "ready": "Revisa la nevera hacia el",
+  "wait": "Cuenta unos dos días de juego desde que lo enciendes. La entrega por sí sola no inicia el proceso.",
+  "achievements": "Logros de Steam",
+  "winner": "Gana las tres rondas y acepta el premio. Comprueba el logro cuando llegue el alambique.",
+  "bottle": "Recoge la primera botella. Hay jugadores que desbloquearon el logro antes de beber.",
+  "checkpoints": "Pasos clave",
+  "routes": {
+    "void": [
+      "Déjalo entrar la noche 3. Habla con él en el salón a diario del día 4 al 7. Perdónale la vida cuando abra el abrigo en la cuarta conversación.",
+      "El día 8 escucha su petición y entrega los cuerpos antes de dormir. Mantén a un humano con vida hasta la noche 9. Protégelo del justiciero y prepárate para la prueba."
+    ],
+    "house": [
+      "Acoge a la niña la noche 4 y a su docente la noche 5. Habla a diario con ella desde el día 5 y con ambos desde el 6. Guarda antes de que llegue FEMA.",
+      "El día 8 habla primero con la niña. En cuanto su docente acepte quedarse, vuelve a contarle la noticia antes de dormir."
+    ],
+    "love": [
+      "Admite a la cajera la noche 1. Habla con ella en el almacén a diario del día 2 al 6. Tras su confesión, déjala vivir y escucha sus indicaciones sobre tu aspecto.",
+      "Busca en el espejo dientes blancos, ojos rojos, uñas sucias y hongos en las axilas. De día, sigue la pared izquierda del túnel hasta ver la mano entre las rocas."
+    ]
+  },
+  "help": "Problemas frecuentes",
+  "faq": [
+    {
+      "question": "El presentador dice que estoy fuera. ¿Reinicio?",
+      "answer": "Algunos jugadores oyeron eso fuera de emisión y recibieron la siguiente pregunta. Prueba en el próximo programa antes de cargar una partida anterior a la llamada."
+    },
+    {
+      "question": "El alambique está en silencio y la nevera vacía. ¿Qué falta?",
+      "answer": "Comprueba que lo encendiste después de añadir la levadura. Algunos perdieron la mezcla al cargar. Guarda antes de empezar y juega hasta recoger la botella sin volver a cargar."
+    },
+    {
+      "question": "¿Beber confirma que alguien es humano?",
+      "answer": "Contrasta la intuición con el último aviso de la tele. Se corrigió un fallo de la bebida, pero no se ha publicado su precisión."
+    },
+    {
+      "question": "¿Necesito el alambique para los tres finales?",
+      "answer": "Las rutas documentadas dependen de los personajes y diálogos. El final de la cajera puede llegar antes de terminar el concurso. Deja el licor para una partida larga."
+    }
+  ],
+  "late": "La partida puede terminar antes. Empieza antes."
+}

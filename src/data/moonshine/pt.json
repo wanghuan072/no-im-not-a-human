@@ -1,0 +1,54 @@
+{
+  "plan": "Antes da primeira ligação",
+  "before": "Para conseguir uma garrafa, planeje uma partida que passe do dia 8. O final da caixa pode vir antes da última transmissão. Salve separadamente antes de decidir o destino dela.",
+  "questions": [
+    "O que as vítimas do assassino têm em comum?",
+    "A que horas ocorreu o primeiro grande pico de energia?",
+    "Segundo o programa, o que são os Visitantes?"
+  ],
+  "phone": "Mesmo sabendo o número, assista ao anúncio de cada rodada antes de ligar pelo telefone da casa. Entre transmissões, use a energia para conversar com os hóspedes.",
+  "delivery": "Da entrega à geladeira",
+  "arrival": "Depois da terceira resposta, ouça a confirmação do prêmio e aguarde a entrega na porta. Confira o porão antes de pedir suprimentos.",
+  "start": "Leia o bilhete ao lado do alambique. Clique uma vez em cada ingrediente na ordem indicada e depois no aparelho para ligá-lo. Se esvaziar na hora, confira a ordem.",
+  "started": "Dia em que ligou o alambique",
+  "ready": "Confira a geladeira por volta do",
+  "wait": "Conte cerca de dois dias de jogo a partir do momento em que ligar o aparelho. A entrega sozinha não inicia o preparo.",
+  "achievements": "Conquistas do Steam",
+  "winner": "Vença as três rodadas e aceite o prêmio. Confira a conquista quando o alambique chegar.",
+  "bottle": "Recolha a primeira garrafa. Há relatos de desbloqueio antes mesmo de beber.",
+  "checkpoints": "Etapas decisivas",
+  "routes": {
+    "void": [
+      "Deixe-o entrar na noite 3. Fale com ele na sala todos os dias do dia 4 ao 7. Poupe-o quando abrir o casaco na quarta conversa.",
+      "No dia 8, ouça o pedido e entregue os corpos antes de dormir. Mantenha um humano vivo até a noite 9. Proteja o homem de casaco do justiceiro e prepare-se para o teste."
+    ],
+    "house": [
+      "Receba a menina na noite 4 e o professor na noite 5. Converse diariamente com ela a partir do dia 5 e com os dois a partir do dia 6. Salve antes da visita da FEMA.",
+      "No dia 8, fale primeiro com a menina. Assim que o professor aceitar ficar, volte para dar a notícia antes de dormir."
+    ],
+    "love": [
+      "Receba a caixa na noite 1. Converse com ela no depósito diariamente do dia 2 ao 6. Poupe-a após a confissão e ouça as orientações sobre sua aparência.",
+      "Confira no espelho os dentes brancos, olhos vermelhos, unhas sujas e fungos nas axilas. De dia, siga a parede esquerda do túnel até a mão entre as pedras."
+    ]
+  },
+  "help": "Dúvidas frequentes",
+  "faq": [
+    {
+      "question": "O apresentador disse que perdi. Preciso recomeçar?",
+      "answer": "Alguns jogadores ouviram isso fora do horário do programa e receberam a próxima pergunta. Tente na próxima transmissão antes de carregar um jogo anterior à ligação."
+    },
+    {
+      "question": "O alambique está quieto e a geladeira vazia. O que faltou?",
+      "answer": "Confira se ligou o aparelho depois do fermento. Há relatos de perda da mistura ao carregar o jogo. Salve antes de começar e jogue até recolher a bebida sem recarregar."
+    },
+    {
+      "question": "Beber confirma que o hóspede é humano?",
+      "answer": "Compare a intuição com o último alerta da TV. Uma falha da bebida foi corrigida, mas a precisão não foi divulgada."
+    },
+    {
+      "question": "Os três finais exigem o alambique?",
+      "answer": "As rotas relatadas dependem dos personagens e das conversas. O final da caixa pode ocorrer antes do fim do quiz. Deixe a bebida para uma partida mais longa."
+    }
+  ],
+  "late": "A partida pode acabar antes. Comece mais cedo."
+}

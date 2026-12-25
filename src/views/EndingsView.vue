@@ -367,6 +367,21 @@
                 </div>
               </div>
             </div>
+
+            <div v-for="route in additionalRoutes" :key="route.key" class="ending-card">
+              <div class="ending-header">
+                <div class="ending-title-section">
+                  <h3 class="ending-title">{{ route.title }}</h3>
+                  <p v-if="route.moonshine" class="ending-subtitle">Moonshine</p>
+                </div>
+              </div>
+              <div class="ending-content">
+                <div class="description-section">
+                  <h4>{{ $t('EndingsPage.mainEndings.ending1.conditionsTitle') }}</h4>
+                  <p>{{ $t(`EndingsPage.mainEndings.routes.${route.key}`) }}</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -393,7 +408,7 @@
               <div class="strategy-content">
                 <div class="strategy-point">
                   <h4>{{ $t('EndingsPage.strategyGuide.questBasedEndings.point1Title') }}</h4>
-                  <p>{{ $t('EndingsPage.strategyGuide.questBasedEndings.point1Desc') }}</p>
+                  <p v-html="$t('EndingsPage.strategyGuide.questBasedEndings.point1Desc')"></p>
                 </div>
                 <div class="strategy-point">
                   <h4>{{ $t('EndingsPage.strategyGuide.questBasedEndings.point2Title') }}</h4>
@@ -510,28 +525,17 @@
 </template>
 
 <script setup>
-import { onMounted, watch } from 'vue'
-import { useI18n } from 'vue-i18n'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 import '@/assets/css/public.css'
-import { setSEO, getSEOFromLocale } from '@/seo'
 
-const { locale } = useI18n()
+const additionalRoutes = [
+  { key: 'dark', title: '11 · In The Dark' },
+  { key: 'void', title: '12 · The Void', moonshine: true },
+  { key: 'house', title: '13 · House With No Future', moonshine: true },
+  { key: 'love', title: '14 · Never Leave the Ones You Love', moonshine: true },
+]
 
-// 设置SEO
-const setupSEO = async () => {
-  const seoData = await getSEOFromLocale('endings', locale.value)
-  setSEO(seoData)
-}
-
-onMounted(() => {
-  setupSEO()
-})
-
-watch(locale, () => {
-  setupSEO()
-})
 </script>
 
 <style scoped>

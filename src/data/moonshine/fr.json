@@ -1,0 +1,54 @@
+{
+  "plan": "Avant le premier appel",
+  "before": "Pour obtenir une bouteille, prévoyez une partie qui dépasse le jour 8. La fin de la caissière peut survenir avant la dernière émission. Gardez une sauvegarde à part avant ce choix.",
+  "questions": [
+    "Quel point commun ont les victimes du tueur ?",
+    "À quelle heure a eu lieu le premier grand pic d’énergie ?",
+    "Selon l’émission, que sont les Visiteurs ?"
+  ],
+  "phone": "Même si vous connaissez le numéro, regardez la publicité du jeu à chaque manche. Appelez ensuite depuis la maison. Entre deux émissions, consacrez votre énergie aux conversations.",
+  "delivery": "De la livraison au réfrigérateur",
+  "arrival": "Après la troisième réponse, écoutez l’annonce du gain et attendez la livraison à la porte. Vérifiez ensuite le sous-sol avant de commander des provisions.",
+  "start": "Lisez la note près de l’alambic. Cliquez une fois sur chaque ingrédient dans l’ordre, puis sur l’appareil pour le démarrer. Si tout disparaît aussitôt, revoyez l’ordre.",
+  "started": "Jour de mise en marche",
+  "ready": "Vérifiez le réfrigérateur vers le",
+  "wait": "Comptez environ deux jours de jeu après la mise en marche. La livraison ne lance pas la préparation.",
+  "achievements": "Succès Steam",
+  "winner": "Gagnez les trois manches et acceptez le prix. Vérifiez le déblocage à la livraison de l’alambic.",
+  "bottle": "Récupérez la première bouteille. Des joueurs ont obtenu le succès avant de boire.",
+  "checkpoints": "Étapes clés",
+  "routes": {
+    "void": [
+      "Accueillez-le la nuit 3. Parlez-lui au salon chaque jour du 4 au 7. Épargnez-le quand il ouvre son manteau au quatrième échange.",
+      "Le jour 8, écoutez ses demandes et livrez les corps avant de dormir. Gardez un humain en vie jusqu’à la nuit 9. Protégez-le du justicier et préparez-vous au contrôle."
+    ],
+    "house": [
+      "Accueillez la fillette la nuit 4 et son professeur la nuit 5. Parlez chaque jour à la fillette dès le jour 5 et aux deux dès le jour 6. Sauvegardez avant la FEMA.",
+      "Le jour 8, commencez par la fillette. Dès que son professeur accepte de rester, annoncez-le à la fillette avant de dormir."
+    ],
+    "love": [
+      "Accueillez la caissière la nuit 1 et parlez-lui dans la réserve chaque jour du 2 au 6. Épargnez-la après son aveu et écoutez ses consignes sur votre apparence.",
+      "Vérifiez dans le miroir les dents blanches, les yeux rouges, les ongles sales et la mycose sous les bras. De jour, longez le mur gauche du tunnel jusqu’à la main entre les rochers."
+    ]
+  },
+  "help": "Dépannage",
+  "faq": [
+    {
+      "question": "L’animateur annonce mon élimination. Faut-il recommencer ?",
+      "answer": "Hors antenne, certains ont entendu ce message puis reçu la question suivante. Attendez la prochaine émission avant de recharger une sauvegarde antérieure à l’appel."
+    },
+    {
+      "question": "L’alambic est silencieux et le réfrigérateur vide. Pourquoi ?",
+      "answer": "Avez-vous démarré l’appareil après la levure ? Des joueurs ont perdu une préparation après un chargement. Sauvegardez avant de commencer et évitez de recharger avant la collecte."
+    },
+    {
+      "question": "Boire prouve-t-il qu’un occupant est humain ?",
+      "answer": "L’intuition est un indice à croiser avec la dernière alerte télévisée. Un bug a été corrigé mais aucun taux de fiabilité n’a été publié."
+    },
+    {
+      "question": "Les trois fins exigent-elles l’alambic ?",
+      "answer": "Les parcours rapportés reposent sur les personnages et les dialogues. La fin de la caissière peut précéder la dernière manche. Réservez la distillation à une partie plus longue."
+    }
+  ],
+  "late": "La partie risque de finir avant. Commencez plus tôt."
+}

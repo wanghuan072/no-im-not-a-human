@@ -1,0 +1,79 @@
+{
+  "title": "Update-Verlauf",
+  "notes": "Patchnotes",
+  "intro": "Hier erfährst du, wie du beim TV-Quiz mitmachst, verlorene Spielstände wiederfindest und welche neuen Ereignisse dich mit vertrauten Gästen erwarten.",
+  "updated": "Zuletzt aktualisiert am ",
+  "timeline": "Veröffentlichungen",
+  "tip": "Spieltipp",
+  "plan": "Für deinen nächsten Durchlauf",
+  "wiki": "Spiel-Wiki",
+  "visitors": "Gästeverzeichnis",
+  "endings": "Alle Enden",
+  "Hotfix": "Hotfix",
+  "content": "Inhaltsupdate",
+  "Patch": "Patch",
+  "alt": "Vier Gäste aus dem Update „Usual Suspects“",
+  "seo": "Updates und Patchnotes",
+  "description": "Die wichtigsten Änderungen in No I'm Not a Human im Überblick. Alles zum TV-Quiz, zum Brennapparat, zu Steam-Deck-Spielständen und zu neuen Ereignissen mit Gästen.",
+  "entries": {
+    "v-1.4.11": {
+      "topic": "Quiz und Lieferung",
+      "title": "Das TV-Quiz und der Brennapparat",
+      "alt": "Der bleiche Besucher im Titelbild zum Moonshine-Update",
+      "tip": "Schon gewonnen? Sieh im Keller nach, bevor du auf eine weitere Lieferung wartest.",
+      "body": [
+        "Wenn der Kurier den gewonnenen Brennapparat immer wieder liefern wollte, lag das an einem Fehler im Spielstand. Version 1.4.11 behebt ihn. Auch die Wirkung des Schnapses und das Freischalten des Erfolgs „Martyr“ wurden korrigiert.",
+        "Die Meldung vom 24. Dezember fasst auch frühere Änderungen derselben Woche zusammen. Den Apparat gibt es nur als Gewinn beim TV-Quiz. An einem beliebigen Tag anzurufen und bloß die letzte Frage zu beantworten reicht nicht mehr. Verfolge die Sendung von Anfang an.",
+        "Der schwarze Bildschirm beim Ende „Never Leave the Ones You Love“ hing mit dem Blubbern des Apparats zusammen. Bei Abstürzen mit dem Schlaflosen oder dem Eindringling spielte die Systemsprache eine Rolle. Beide Fehler sind behoben."
+      ]
+    },
+    "moonshine": {
+      "topic": "Schnaps und Enden",
+      "title": "Schnaps brennen und drei neue Enden entdecken",
+      "alt": "Steam-Ankündigung zum Moonshine-Update",
+      "tip": "Plane ein paar Tage ein. Gewinnst du den Apparat erst kurz vor Schluss, wird der Schnaps womöglich nicht mehr fertig.",
+      "body": [
+        "Endlich kannst du die Kartoffeln im Haus verwenden. Schau dir die neue Quizsendung an und ruf im Studio an. Sobald der Kurier deinen Gewinn geliefert hat, findest du den Brennapparat im Keller.",
+        "Verarbeite die Kartoffeln nach Rezept. Schau ein paar Tage später im Kühlschrank in der Küche nach. Laut Entwicklerteam könnte ein Schluck deinen Instinkt schärfen. Wie genau das funktioniert, kannst du selbst herausfinden.",
+        "Neu sind auch ein Telefonereignis und eine Begegnung mit dem bleichen Besucher. Beim Treffen mit dem Kultführer kannst du seinen Anhängern jetzt den Zutritt verweigern. Die drei neuen Enden führen unter anderem die Geschichten des Mannes im Mantel und der Tochter weiter. Speichere separat, bevor du entscheidest, wer bleiben darf."
+      ]
+    },
+    "v-1.3.19": {
+      "topic": "Steam-Deck-Spielstände",
+      "title": "Spielstände auf dem Steam Deck wiederherstellen",
+      "alt": "Eine Notiz in der Hand des Spielers im Hausflur",
+      "tip": "Prüfe nach der Neuinstallation zuerst deinen bisherigen Fortschritt. Ein neuer Spielstand kann die Cloud-Datei überschreiben.",
+      "body": [
+        "Nach einer Neuinstallation auf dem Steam Deck fehlten bei manchen Spielern die Spielstände aus der Steam Cloud. Version 1.3.19 behebt die Ursache. Ob sich dein Fortschritt wiederherstellen lässt, hängt von deinen Schritten vor dem Update ab.",
+        "Hast du das Spiel beendet, ohne eine neue Partie zu beginnen, sollte der alte Spielstand laut Entwicklerteam nach dem Update wieder verfügbar sein. Prüfe zuerst, ob du weiterspielen kannst.",
+        "Hast du eine neue Partie begonnen und gespeichert, ist die Cloud-Datei wahrscheinlich schon überschrieben. Eine Wiederherstellung ist dann nicht garantiert. Der Patch korrigiert außerdem einige Stellen in der ukrainischen Übersetzung."
+      ]
+    },
+    "usual-suspects": {
+      "topic": "Gäste und Ereignisse",
+      "title": "Usual Suspects bringt zwölf neue Figuren",
+      "alt": "Eine neue Figur auf dem Titelbild von Usual Suspects",
+      "tip": "Sechs neue Ereignisse betreffen bekannte Gäste. Sprich bei deinem nächsten Durchlauf auch mit ihnen.",
+      "body": [
+        "Zwölf neue Figuren sind dazugekommen. Selbst wenn nachts nur bekannte Gesichter vor der Tür stehen, lohnt sich ein Rundgang durchs Haus. Sechs neue Ereignisse mit bisherigen Gästen können vertrauten Gesprächen eine andere Wendung geben.",
+        "Dazu kommen ein weiterer Traum, ein neues Ende und elf Erfolge. Wenn du bisher alles freigeschaltet hattest, wirf einen Blick auf die aktualisierte Steam-Liste. Auch die Kakerlake im Kühlschrank lässt sich wieder zerdrücken.",
+        "Ein Sprachwechsel beim Einblenden der ersten Szene konnte das Spiel blockieren. Auch nach einer Begegnung mit dem Kurier schlug das Laden manchmal fehl. Beide Fehler wurden behoben. Um Startprobleme beim LCD-Modell zu vermeiden, startet das Spiel auf dem Steam Deck im exklusiven Vollbildmodus."
+      ]
+    },
+    "v-1.1.13": {
+      "topic": "Speichern und Tutorial",
+      "title": "Manuelle Spielstände behalten und das Tutorial überspringen",
+      "alt": "Ankündigung zum Speichern beim Beenden, zum Tutorial und zu weiteren Sprachen",
+      "tip": "Spiele einmal bis zum Abspann. Danach kannst du den ersten Tag einer neuen Partie überspringen.",
+      "body": [
+        "Das Spiel speichert beim Beenden. Manuelle Spielstände bleiben auch nach dem Ende erhalten. Speichere vor einer Entscheidung, spiele einen Weg zu Ende und lade den Spielstand erneut, um den anderen auszuprobieren.",
+        "Sobald du den Abspann gesehen hast, kannst du beim nächsten Start einer Partie das Tutorial mit dem Nachbarn überspringen. Fehlt die Option, prüfe, ob du wirklich bis zum Abspann gekommen bist.",
+        "Telefonnummern und Identitäten werden beim Laden nicht mehr zufällig verändert. Ein Fehler verhinderte gelegentlich, dass alle drei Kultisten das Haus betraten. Auch das wurde behoben. FEMA-Agenten bevorzugen bei der Auswahl keine Gäste mehr, nur weil du häufig mit ihnen sprichst."
+      ]
+    }
+  },
+  "patch149": {
+    "title": "Cheerful Man in alten Spielständen",
+    "body": "Dieser Patch setzte die Auftritte des Cheerful Man und die zugehörigen Ereignisse in neuen Partien vorübergehend aus. War er beim Speichern schon im Haus, blieb er bis zum Ende dieser Partie. Prüfe das, bevor du zwei Spielverläufe vergleichst."
+  }
+}

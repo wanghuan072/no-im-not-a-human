@@ -1,0 +1,79 @@
+{
+  "title": "Histórico de atualizações",
+  "notes": "Notas de versão",
+  "intro": "Veja como participar do programa de perguntas na TV, recuperar uma partida perdida e encontrar novas cenas com hóspedes que você já conhece.",
+  "updated": "Última atualização em ",
+  "timeline": "Linha do tempo",
+  "tip": "Dica de jogo",
+  "plan": "Prepare a próxima partida",
+  "wiki": "Wiki do jogo",
+  "visitors": "Guia de visitantes",
+  "endings": "Guia de finais",
+  "Hotfix": "Correção rápida",
+  "content": "Novo conteúdo",
+  "Patch": "Atualização",
+  "alt": "Quatro hóspedes da atualização Usual Suspects",
+  "seo": "Atualizações e notas de versão",
+  "description": "Confira as mudanças de No I'm Not a Human no programa de TV, no alambique, nos arquivos salvos no Steam Deck e nos eventos dos hóspedes.",
+  "entries": {
+    "v-1.4.11": {
+      "topic": "Quiz e entrega",
+      "title": "O quiz da TV e o alambique",
+      "alt": "O Visitante Pálido na arte de divulgação de Moonshine",
+      "tip": "Já ganhou o prêmio? Confira o porão antes de esperar outra entrega.",
+      "body": [
+        "Se o entregador insistia em trazer um alambique que você já tinha ganhado, a causa era uma falha no arquivo salvo. A versão 1.4.11 também corrigiu os efeitos incorretos que a bebida às vezes provocava e o problema que impedia o desbloqueio da conquista “Martyr”.",
+        "O anúncio de 24 de dezembro também reuniu correções do início da semana. A única forma de conseguir o alambique é vencer o quiz da TV. Não adianta mais ligar em um dia qualquer e responder só à última pergunta. Acompanhe o programa desde o começo e anote as perguntas.",
+        "A tela preta no final “Never Leave the Ones You Love” estava ligada ao som das bolhas do alambique. Já os travamentos ao encontrar o homem com insônia ou o Intruso dependiam do idioma do sistema. Os dois problemas foram corrigidos."
+      ]
+    },
+    "moonshine": {
+      "topic": "Destilação e finais",
+      "title": "Bebida caseira e três novos finais",
+      "alt": "Anúncio da atualização Moonshine no Steam",
+      "tip": "A bebida leva alguns dias para ficar pronta. Se você ganhar o alambique no fim da partida, talvez não dê tempo de provar a primeira leva.",
+      "body": [
+        "As batatas da casa finalmente ganharam uma utilidade. Assista ao novo programa de perguntas na TV e ligue para participar. Se ganhar o alambique, procure por ele no porão depois da entrega.",
+        "Siga a receita com as batatas que juntou. Depois de alguns dias, abra a geladeira da cozinha. A equipe deu uma pista de que um gole pode aguçar seu instinto. O efeito exato fica para você descobrir.",
+        "Também há um novo evento por telefone e uma cena com o Visitante Pálido. Ao encontrar o líder da seita, você pode impedir que os seguidores entrem. Os três novos finais dão continuidade, entre outras, às histórias do homem de casaco e da filha. Salve em outro espaço antes de decidir quem fica."
+      ]
+    },
+    "v-1.3.19": {
+      "topic": "Partidas no Steam Deck",
+      "title": "Como recuperar partidas no Steam Deck",
+      "alt": "O jogador segura um bilhete no corredor da casa",
+      "tip": "Após reinstalar o jogo, procure a partida anterior antes de salvar uma nova.",
+      "body": [
+        "Alguns jogadores perderam o acesso ao progresso na Nuvem Steam depois de reinstalar o jogo no Steam Deck. A versão 1.3.19 corrigiu a falha. A possibilidade de recuperar o progresso depende do que você fez antes de instalar a correção.",
+        "Se você fechou o jogo sem iniciar uma nova partida, a expectativa da equipe é que o progresso volte após a atualização. Confira primeiro se é possível continuar de onde parou.",
+        "Se você começou outra partida e salvou, é provável que o arquivo na nuvem já tenha sido substituído. A atualização não garante a recuperação nesse caso. A tradução para o ucraniano também recebeu pequenos ajustes."
+      ]
+    },
+    "usual-suspects": {
+      "topic": "Hóspedes e eventos",
+      "title": "Usual Suspects traz 12 novos personagens",
+      "alt": "Nova personagem na arte de divulgação de Usual Suspects",
+      "tip": "Seis eventos novos envolvem hóspedes conhecidos. Vale a pena conversar com eles de novo.",
+      "body": [
+        "Doze personagens entraram para o elenco. Mesmo quando você reconhece todos que batem à porta, vale dar uma volta pela casa. Com seis eventos novos para os hóspedes antigos, uma conversa familiar pode tomar outro rumo.",
+        "A atualização também inclui mais um sonho, um final e onze conquistas. Se você já tinha desbloqueado tudo, confira a lista atualizada no Steam. E voltou a ser possível esmagar a barata na geladeira.",
+        "A equipe corrigiu um bloqueio ao trocar o idioma durante a transição inicial e uma falha ao carregar o jogo depois de interagir com o entregador. No Steam Deck, o jogo passou a iniciar em tela cheia exclusiva para evitar travamentos no modelo LCD."
+      ]
+    },
+    "v-1.1.13": {
+      "topic": "Salvamento e tutorial",
+      "title": "Manter os arquivos salvos e pular o tutorial",
+      "alt": "Anúncio do salvamento ao sair, da opção de pular o tutorial e de novos idiomas",
+      "tip": "Chegue aos créditos finais uma vez para poder pular o primeiro dia na próxima partida.",
+      "body": [
+        "O jogo salva ao sair e mantém os arquivos salvos manualmente depois do final. Salve antes de tomar uma decisão, termine uma rota e carregue o arquivo para testar a outra.",
+        "Ao iniciar uma partida depois de chegar aos créditos, você pode pular o tutorial do primeiro dia com o vizinho. Se a opção não aparecer, confira se chegou aos créditos na partida anterior.",
+        "Os números de telefone e as identidades deixaram de mudar ao carregar uma partida. Também foi corrigida a falha que impedia a entrada dos três membros da seita. Os agentes da FEMA não priorizam mais os hóspedes com quem você mais conversa."
+      ]
+    }
+  },
+  "patch149": {
+    "title": "Cheerful Man e os jogos salvos",
+    "body": "Este patch desativou temporariamente o Cheerful Man e os eventos associados em novas partidas. Se ele já estava na casa quando você salvou, continuava lá até o fim da partida. Confira se ele já havia entrado antes de comparar duas partidas."
+  }
+}

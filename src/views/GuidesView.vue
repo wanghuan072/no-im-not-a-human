@@ -12,6 +12,7 @@
           <!-- Description -->
           <div class="hero-description">
             <p v-html="$t('GuidesPage.hero.description', {}, { raw: true })"></p>
+            <a :href="locale === 'en' ? '/updates' : `/${locale}/updates`">{{ $t('nav.updateHistory') }}</a>
           </div>
 
           <!-- Navigation Cards -->
@@ -45,6 +46,18 @@
             ></p>
           </div>
 
+          <div class="night-card daily" id="daily">
+            <h2>{{ guide.daily }}</h2>
+            <p>{{ guide.community }} · {{ guide.caution }}</p>
+            <ol>
+              <li v-for="(step, index) in guide.days" :key="index">
+                <strong>{{ dateLabel(index + 1) }}</strong>
+                {{ step }}
+                <a v-if="[4, 6, 8].includes(index + 1)" :href="prefix + '/moonshine#quiz'">{{ guide.quiz }} ↗</a>
+                <a v-if="index === 13" :href="prefix + '/endings'">{{ $t('nav.endings') }} ↗</a>
+              </li>
+            </ol>
+          </div>
           <div class="flow-stages">
             <div class="stage-card stage-1">
               <div class="stage-icon">
@@ -180,55 +193,37 @@
             <div class="night-card">
               <div class="night-header">
                 <h3>{{ $t('GuidesPage.mechanics.nights.night3.title') }}</h3>
-                <span class="difficulty-tag hard">{{
-                  $t('GuidesPage.mechanics.nights.night3.difficulty')
-                }}</span>
               </div>
               <div class="night-content">
                 <div class="night-left">
-                  <p class="night-description">
-                    {{ $t('GuidesPage.mechanics.nights.night3.description') }}
-                  </p>
-                  <div class="playtime">
-                    <span class="time-icon">⏱️</span>
-                    <span>{{ $t('GuidesPage.mechanics.nights.night3.playTime') }}</span>
-                  </div>
-                  <div class="visitor-types">
-                    <h4>{{ $t('GuidesPage.mechanics.nights.night3.visitorTypesTitle') }}</h4>
-                    <div class="visitor-tags">
-                      <span class="visitor-tag">{{
-                        $t('GuidesPage.mechanics.nights.night3.visitorType1')
-                      }}</span>
-                      <span class="visitor-tag">{{
-                        $t('GuidesPage.mechanics.nights.night3.visitorType2')
-                      }}</span>
-                      <span class="visitor-tag">{{
-                        $t('GuidesPage.mechanics.nights.night3.visitorType3')
-                      }}</span>
-                      <span class="visitor-tag">{{
-                        $t('GuidesPage.mechanics.nights.night3.visitorType4')
-                      }}</span>
-                    </div>
-                  </div>
+                  <p class="night-description">{{ $t('GuidesPage.mechanics.nights.night3.description') }}</p>
                   <div class="strategy-tips">
-                    <h4>
-                      <span class="tip-icon">💡</span
-                      >{{ $t('GuidesPage.mechanics.nights.night3.strategyTitle') }}
-                    </h4>
+                    <h4>{{ $t('GuidesPage.mechanics.nights.night3.strategyTitle') }}</h4>
                     <p>{{ $t('GuidesPage.mechanics.nights.night3.strategyDesc') }}</p>
                   </div>
                 </div>
                 <div class="night-right">
                   <div class="key-points">
-                    <h4>{{ $t('GuidesPage.mechanics.nights.night3.keyPointsTitle') }}</h4>
+                    <h4>{{ $t('VisitorsPage.guestCharacters.char23.role') }}</h4>
                     <ul>
-                      <li>{{ $t('GuidesPage.mechanics.nights.night3.keyPoint1') }}</li>
-                      <li>{{ $t('GuidesPage.mechanics.nights.night3.keyPoint2') }}</li>
-                      <li>{{ $t('GuidesPage.mechanics.nights.night3.keyPoint3') }}</li>
-                      <li>{{ $t('GuidesPage.mechanics.nights.night3.keyPoint4') }}</li>
+                      <li>{{ $t('GuidesPage.mechanics.nights.night3.cult') }}</li>
+                      <li>{{ $t('GuidesPage.mechanics.nights.night3.choice') }}</li>
                     </ul>
                   </div>
                 </div>
+              </div>
+            </div>
+            <div id="moonshine" class="night-card">
+              <div class="night-header">
+                <h3>{{ $t('GuidesPage.mechanics.moonshine.title') }}</h3>
+              </div>
+              <a class="moon-link" :href="prefix + '/moonshine'">{{ guide.title }} ↗</a>
+              <div class="key-points">
+                <ul>
+                  <li v-for="step in ['quiz', 'still', 'drink']" :key="step">
+                    {{ $t(`GuidesPage.mechanics.moonshine.${step}`) }}
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
@@ -548,14 +543,14 @@
 </template>
 
 <script setup>
-import { onMounted, watch } from 'vue'
+import { useFieldGuide } from '@/utils/useFieldGuide'
 import { useI18n } from 'vue-i18n'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 import '@/assets/css/public.css'
-import { setSEO, getSEOFromLocale } from '@/seo'
 
 const { locale } = useI18n()
+const { guide, prefix, dateLabel } = useFieldGuide()
 
 const scrollToSection = (sectionId) => {
   const element = document.getElementById(sectionId)
@@ -566,20 +561,6 @@ const scrollToSection = (sectionId) => {
     })
   }
 }
-
-// 设置SEO
-const setupSEO = async () => {
-  const seoData = await getSEOFromLocale('guides', locale.value)
-  setSEO(seoData)
-}
-
-onMounted(() => {
-  setupSEO()
-})
-
-watch(locale, () => {
-  setupSEO()
-})
 </script>
 
 <style scoped>
@@ -919,6 +900,15 @@ watch(locale, () => {
   border-radius: 15px;
   padding: 30px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.daily { margin-bottom:32px; color:#e5eee9; line-height:1.65 }
+.daily ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:18px; list-style:none; padding:0; margin-top:18px }
+.daily li { border-top:1px solid #345249; padding-top:10px }
+.daily strong,.daily a,.moon-link { display:block; color:#73e3bd }
+.moon-link { margin-bottom:18px }
+#daily, #moonshine {
+  scroll-margin-top: 100px;
 }
 
 .night-card:nth-child(1) {

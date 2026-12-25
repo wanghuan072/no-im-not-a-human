@@ -71,11 +71,10 @@
 </template>
 
 <script>
-import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import { getBlogByAddressBar, formatDate } from '@/utils/blogUtils'
-import { setSEO } from '@/seo'
+import { formatDate } from '@/utils/blogUtils'
+import { usePublishDate } from '@/utils/usePublishDate'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 
@@ -89,68 +88,21 @@ export default {
     const route = useRoute()
     const { locale } = useI18n()
 
-    const blog = ref(null)
-    const loading = ref(true)
-    const error = ref(false)
-
-    // 加载博客详情
-    const loadBlog = async () => {
-      try {
-        loading.value = true
-        error.value = false
-
-        const slug = route.params.slug
-        if (!slug || typeof slug !== 'string') {
-          error.value = true
-          return
-        }
-
-        const blogData = await getBlogByAddressBar(slug, locale.value)
-
-        if (!blogData) {
-          error.value = true
-          return
-        }
-
-        blog.value = blogData
-
-        // 设置SEO
-        await setupSEO(blogData)
-      } catch (err) {
-        console.error('Failed to load blog:', err)
-        error.value = true
-      } finally {
-        loading.value = false
-      }
-    }
+    const blog = route.meta.item
+    const loading = false
+    const error = !blog
 
     const localizedHref = (path) => {
       if (locale.value === 'en') return path
       return path === '/' ? `/${locale.value}` : `/${locale.value}${path}`
     }
 
-    // 设置SEO
-    const setupSEO = async (blogData) => {
-      const seoData = await import('@/utils/blogUtils').then((module) =>
-        module.getBlogSEO(blogData)
-      )
-      setSEO(seoData)
-    }
-
-    watch(
-      () => [route.params.slug, locale.value],
-      () => {
-        loadBlog()
-      },
-      { immediate: true }
-    )
-
     return {
       blog,
       loading,
       error,
       localizedHref,
-      formatDate,
+      formatDate: usePublishDate(formatDate),
     }
   },
 }

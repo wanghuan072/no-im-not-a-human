@@ -1,0 +1,54 @@
+{
+  "plan": "Before your first call",
+  "before": "If you want a bottle, plan a run that lasts past Day 8. The cashier can end your run before the last broadcast. Keep a separate save before committing to her story.",
+  "questions": [
+    "What connects the killer’s victims?",
+    "When did the first major energy surge occur?",
+    "What does the show say the Visitors are?"
+  ],
+  "phone": "Watch the giveaway each time, even if you already know the number. Use the house phone after the ad. On the days between rounds, use your energy for guest conversations instead of calling again.",
+  "delivery": "From delivery to the fridge",
+  "arrival": "After the third answer, listen for the prize announcement. Wait for the delivery at your door. The equipment appears downstairs, so look in the basement before placing a supply order.",
+  "start": "Read the note beside the still. Select each ingredient once, then interact with the still itself to start it. If the ingredients disappear immediately, check the order and try again.",
+  "started": "Day you started the still",
+  "ready": "Check the fridge around",
+  "wait": "Allow roughly two in-game days from switching on the still. Delivery day only counts if you actually started brewing that day.",
+  "achievements": "Steam achievements",
+  "winner": "Win all three rounds and accept the prize. Check for the achievement when the still arrives.",
+  "bottle": "Collect the finished bottle. Players report unlocking this before taking a drink.",
+  "checkpoints": "Route checkpoints",
+  "routes": {
+    "void": [
+      "Invite him on Night 3. Visit the living room on Days 4–7. On the fourth conversation, spare him after he opens his coat.",
+      "On Day 8, ask what he needs. Hand over bodies before sleeping and keep a human alive for Night 9. If the Vigilante asks for him, protect him and be ready for a test."
+    ],
+    "house": [
+      "Give the girl shelter on Night 4 and look for the teacher on Night 5. Talk to the girl daily from Day 5 and the teacher from Day 6. Save before FEMA can take either guest.",
+      "On Day 8, speak to the girl before approaching the teacher. Once the teacher agrees to stay, go straight back to the girl. Finish this exchange before sleeping."
+    ],
+    "love": [
+      "Let the cashier in on Night 1. Find her in the storage room each day from Days 2–6. Spare her after the confession and listen for instructions about your appearance.",
+      "Use the bathroom mirror to check for white teeth, red eyes, dirty nails and underarm fungus. Enter the basement tunnel by day and follow the left wall to the hand among the rocks."
+    ]
+  },
+  "help": "Troubleshooting",
+  "faq": [
+    {
+      "question": "The host says I’m out. Should I restart?",
+      "answer": "Check the date first. Some players heard this on a day without a broadcast and still got the next question. Watch the next scheduled show before reloading a save from before the call."
+    },
+    {
+      "question": "The still is quiet and the fridge is empty. What did I miss?",
+      "answer": "Check that you switched the still on after adding yeast. Some players lost a batch after loading a save. If this repeats, keep a save from before brewing and play through to collection without reloading."
+    },
+    {
+      "question": "Does a drink prove a guest is human?",
+      "answer": "Treat the intuition result as a clue. Check the guest against the latest TV warning as well. The patch fixed a drinking bug, but the developers have not published an accuracy rate."
+    },
+    {
+      "question": "Do all three endings require the still?",
+      "answer": "The reported routes depend on the guests and their conversations. You can pursue the cashier’s ending before the quiz finishes. Save brewing for a longer run if you want to see both."
+    }
+  ],
+  "late": "The run may end before the bottle is ready. Try starting earlier."
+}

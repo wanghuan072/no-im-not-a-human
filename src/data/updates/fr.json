@@ -1,0 +1,79 @@
+{
+  "title": "Historique des mises à jour",
+  "notes": "Notes de version",
+  "intro": "Découvrez comment participer au jeu télévisé, retrouver une sauvegarde perdue et débloquer de nouvelles scènes avec les habitués de la maison.",
+  "updated": "Dernière mise à jour le ",
+  "timeline": "Chronologie",
+  "tip": "Conseil de jeu",
+  "plan": "Préparer la prochaine partie",
+  "wiki": "Wiki du jeu",
+  "visitors": "Répertoire des visiteurs",
+  "endings": "Guide des fins",
+  "Hotfix": "Correctif",
+  "content": "Nouveau contenu",
+  "Patch": "Mise à jour",
+  "alt": "Quatre invités de la mise à jour Usual Suspects",
+  "seo": "Mises à jour et notes de version",
+  "description": "Retrouvez les changements de No I'm Not a Human concernant le jeu télévisé, l’alambic, les sauvegardes sur Steam Deck et les événements liés aux invités.",
+  "entries": {
+    "v-1.4.11": {
+      "topic": "Jeu télévisé et livraison",
+      "title": "Le jeu télévisé et l’alambic",
+      "alt": "Le Visiteur pâle sur l’illustration de Moonshine",
+      "tip": "Vous avez déjà gagné l’alambic ? Faites un tour à la cave avant d’attendre une autre livraison.",
+      "body": [
+        "Si le livreur revenait sans cesse avec votre alambic, la cause était une erreur de sauvegarde. La version 1.4.11 corrige ce problème ainsi que des anomalies dans les effets de l’alcool et le déblocage du succès « Martyr ».",
+        "L’annonce du 24 décembre rappelle aussi les correctifs du début de semaine. Pour obtenir l’alambic, il faut gagner le jeu télévisé. Appeler n’importe quel jour et répondre uniquement à la dernière question ne suffit plus. Suivez l’émission dès le début et notez les questions.",
+        "Le bruit des bulles dans l’alambic provoquait un écran noir lors de la fin « Never Leave the Ones You Love ». Les plantages liés à l’Insomniaque ou à l’Intrus dépendaient de la langue du système. Ces deux problèmes ont été résolus."
+      ]
+    },
+    "moonshine": {
+      "topic": "Distillation et fins",
+      "title": "De l’alcool maison et trois nouvelles fins",
+      "alt": "Annonce de la mise à jour Moonshine sur Steam",
+      "tip": "La préparation prend plusieurs jours. Si vous remportez l’alambic trop tard, la partie risque de se terminer avant la première cuvée.",
+      "body": [
+        "Les pommes de terre de la maison ont enfin une utilité. Regardez la nouvelle émission et téléphonez pour participer au jeu. Si vous gagnez, vous trouverez l’alambic à la cave après la livraison.",
+        "Suivez la recette en utilisant les pommes de terre récoltées. Quelques jours plus tard, ouvrez le réfrigérateur de la cuisine. L’équipe laisse entendre qu’une gorgée pourrait aiguiser votre instinct. À vous de découvrir comment.",
+        "Une nouvelle scène au téléphone et une rencontre avec le Visiteur pâle font leur apparition. Face au chef de la secte, vous pouvez désormais refuser l’entrée à ses adeptes. Les trois nouvelles fins poursuivent notamment les histoires de l’homme au manteau et de la fille. Gardez une sauvegarde distincte avant de choisir qui pourra rester."
+      ]
+    },
+    "v-1.3.19": {
+      "topic": "Sauvegardes Steam Deck",
+      "title": "Récupérer une sauvegarde sur Steam Deck",
+      "alt": "Une note à la main dans le couloir de la maison",
+      "tip": "Après une réinstallation, cherchez votre ancienne partie avant de sauvegarder la nouvelle.",
+      "body": [
+        "Après avoir réinstallé le jeu sur Steam Deck, certaines personnes ne retrouvaient plus leur progression dans Steam Cloud. La version 1.3.19 corrige ce problème. Les chances de récupération dépendent de ce que vous avez fait avant le correctif.",
+        "Si vous avez quitté le jeu sans lancer de nouvelle partie, votre progression devrait réapparaître après la mise à jour, selon l’équipe. Vérifiez d’abord si vous pouvez reprendre là où vous en étiez.",
+        "Si vous avez lancé et sauvegardé une nouvelle partie, le fichier dans le cloud a probablement été écrasé. Sa récupération n’est alors pas garantie. Le correctif retouche aussi la traduction ukrainienne."
+      ]
+    },
+    "usual-suspects": {
+      "topic": "Invités et événements",
+      "title": "Douze nouveaux personnages dans Usual Suspects",
+      "alt": "Un nouveau personnage sur le visuel de la mise à jour Usual Suspects",
+      "tip": "Six événements concernent des invités que vous connaissez déjà. Pensez à retourner leur parler.",
+      "body": [
+        "Douze personnages rejoignent le jeu. Même si vous reconnaissez chaque personne qui frappe à la porte, faites un tour de la maison. Six événements supplémentaires peuvent donner une suite inattendue aux conversations avec les habitués.",
+        "Un rêve, une fin et onze succès s’ajoutent à la liste. Si vous aviez tout débloqué, consultez les nouveaux objectifs sur Steam. Vous pouvez aussi à nouveau écraser le cafard dans le réfrigérateur.",
+        "Changer de langue pendant le fondu d’ouverture pouvait bloquer la partie. Un autre problème empêchait le chargement après une rencontre avec le livreur. Ces erreurs sont corrigées. Sur Steam Deck, le jeu démarre désormais en plein écran exclusif pour éviter les plantages sur le modèle LCD."
+      ]
+    },
+    "v-1.1.13": {
+      "topic": "Sauvegardes et tutoriel",
+      "title": "Conserver ses sauvegardes et passer le tutoriel",
+      "alt": "Illustration annonçant la sauvegarde à la fermeture, le saut du tutoriel et de nouvelles langues",
+      "tip": "Atteignez le générique de fin une première fois pour pouvoir passer le premier jour.",
+      "body": [
+        "Le jeu sauvegarde à la fermeture et conserve les sauvegardes manuelles après la fin. Enregistrez votre progression avant un choix, allez au bout d’une branche puis rechargez pour essayer l’autre.",
+        "Après avoir atteint le générique, vous pouvez passer le tutoriel avec le voisin au début de la partie suivante. Si l’option manque, vérifiez que vous êtes allé jusqu’au générique.",
+        "Les numéros de téléphone et les identités ne changent plus au chargement. Le problème qui empêchait parfois les trois adeptes d’entrer ensemble a également été corrigé. Les agents de la FEMA ne ciblent plus en priorité les invités à qui vous parlez le plus."
+      ]
+    }
+  },
+  "patch149": {
+    "title": "Cheerful Man et les sauvegardes",
+    "body": "Ce correctif a temporairement désactivé les apparitions de Cheerful Man et les événements associés dans les nouvelles parties. S’il était déjà chez vous à la sauvegarde, il restait jusqu’à la fin de cette partie. Vérifiez sa présence avant de comparer deux parcours."
+  }
+}

@@ -128,11 +128,11 @@
 </template>
 
 <script>
-import { ref, watch, onMounted } from 'vue'
+import { ref } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import { getGameByAddressBar, formatDate } from '@/utils/gameUtils'
-import { setSEO } from '@/seo'
+import { formatDate } from '@/utils/gameUtils'
+import { usePublishDate } from '@/utils/usePublishDate'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 
@@ -146,56 +146,15 @@ export default {
     const route = useRoute()
     const { locale } = useI18n()
 
-    const game = ref(null)
-    const loading = ref(true)
-    const error = ref(false)
+    const game = route.meta.item
+    const loading = false
+    const error = !game
     const gamePlaying = ref(false)
     const webFullscreen = ref(false)
-
-    // 加载游戏详情
-    const loadGame = async () => {
-      try {
-        loading.value = true
-        error.value = false
-
-        const gameId = route.params.id
-        if (!gameId || typeof gameId !== 'string') {
-          error.value = true
-          return
-        }
-
-        const gameData = await getGameByAddressBar(gameId, locale.value)
-
-        if (!gameData) {
-          error.value = true
-          return
-        }
-
-        game.value = gameData
-
-        // 设置SEO
-        await setupSEO(gameData)
-      } catch (err) {
-        console.error('Failed to load game:', err)
-        error.value = true
-      } finally {
-        loading.value = false
-      }
-    }
 
     const localizedHref = (path) => {
       if (locale.value === 'en') return path
       return path === '/' ? `/${locale.value}` : `/${locale.value}${path}`
-    }
-
-    // 设置SEO
-    const setupSEO = async (gameData) => {
-      const { getGameSEO } = await import('@/utils/gameUtils')
-      const seoData = getGameSEO(gameData)
-      setSEO({
-        ...seoData,
-        image: gameData.imageUrl ? `https://iamnotahuman.org${gameData.imageUrl}` : undefined
-      })
     }
 
     // 开始游戏
@@ -227,27 +186,13 @@ export default {
       }
     }
 
-    watch(
-      () => [route.params.id, locale.value],
-      () => {
-        loadGame()
-        gamePlaying.value = false
-        webFullscreen.value = false
-      },
-      { immediate: true }
-    )
-
-    onMounted(() => {
-      loadGame()
-    })
-
     return {
       game,
       loading,
       error,
       gamePlaying,
       webFullscreen,
-      formatDate,
+      formatDate: usePublishDate(formatDate),
       localizedHref,
       startGame,
       toggleWebFullscreen,

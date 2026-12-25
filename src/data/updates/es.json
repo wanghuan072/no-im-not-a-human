@@ -1,0 +1,79 @@
+{
+  "title": "Historial de actualizaciones",
+  "notes": "Notas del parche",
+  "intro": "Descubre cómo participar en el concurso de televisión, recuperar una partida perdida y ver nuevas escenas con los huéspedes que ya conoces.",
+  "updated": "Última actualización: ",
+  "timeline": "Cronología",
+  "tip": "Consejo de juego",
+  "plan": "Prepara tu próxima partida",
+  "wiki": "Wiki del juego",
+  "visitors": "Guía de visitantes",
+  "endings": "Guía de finales",
+  "Hotfix": "Corrección urgente",
+  "content": "Nuevo contenido",
+  "Patch": "Parche",
+  "alt": "Cuatro huéspedes de la actualización Usual Suspects",
+  "seo": "Actualizaciones y notas de parche",
+  "description": "Consulta los cambios de No I'm Not a Human en el concurso de televisión, el alambique, las partidas guardadas de Steam Deck y los eventos de los huéspedes.",
+  "entries": {
+    "v-1.4.11": {
+      "topic": "Concurso y entrega",
+      "title": "El concurso de televisión y el alambique",
+      "alt": "El Visitante Pálido en la ilustración de Moonshine",
+      "tip": "¿Ya ganaste el alambique? Mira en el sótano antes de esperar otra entrega.",
+      "body": [
+        "Si el repartidor insistía en entregarte un alambique que ya habías ganado, se debía a un error de guardado. La versión 1.4.11 también corrige los efectos ocasionalmente erróneos del licor y el fallo que impedía desbloquear el logro «Martyr».",
+        "El anuncio del 24 de diciembre recoge además los cambios de principios de semana. El alambique solo se consigue ganando el concurso de televisión. Ya no sirve llamar un día cualquiera y contestar únicamente a la última pregunta. Sigue el programa desde el principio y anota las preguntas.",
+        "La pantalla negra del final «Never Leave the Ones You Love» se debía al burbujeo del alambique. Los cierres inesperados al aparecer el Insomne o el Intruso dependían del idioma del sistema. Ambos problemas se han solucionado."
+      ]
+    },
+    "moonshine": {
+      "topic": "Destilación y finales",
+      "title": "Licor casero y tres finales nuevos",
+      "alt": "Anuncio de la actualización Moonshine en Steam",
+      "tip": "La preparación lleva varios días. Si ganas el alambique demasiado tarde, puede que la partida termine antes de que el licor esté listo.",
+      "body": [
+        "Por fin puedes aprovechar las patatas de la casa. Mira el nuevo concurso de televisión y llama para participar. Si ganas el alambique, lo encontrarás en el sótano cuando llegue el pedido.",
+        "Sigue la receta con las patatas que hayas recogido. Al cabo de un par de días, abre la nevera de la cocina. El equipo de desarrollo insinúa que un trago podría agudizar tu instinto. Tendrás que probarlo para descubrir cómo.",
+        "También hay un nuevo evento telefónico y otra escena con el Visitante Pálido. Cuando conozcas al líder de la secta podrás negar la entrada a sus seguidores. Los tres finales nuevos amplían, entre otras, las historias del hombre del abrigo y de la hija. Guarda otra partida antes de decidir quién se queda."
+      ]
+    },
+    "v-1.3.19": {
+      "topic": "Partidas en Steam Deck",
+      "title": "Recuperar partidas guardadas en Steam Deck",
+      "alt": "El jugador sostiene una nota en el pasillo de la casa",
+      "tip": "Después de reinstalar el juego, busca tu partida anterior antes de guardar una nueva.",
+      "body": [
+        "Al reinstalar el juego en Steam Deck, algunos jugadores dejaron de ver su progreso en Steam Cloud. La versión 1.3.19 corrige la causa. La recuperación depende de lo que hicieras entre la reinstalación y la llegada del parche.",
+        "Si saliste sin empezar una partida nueva, el equipo de desarrollo espera que recuperes tu progreso al instalar el parche. Comprueba primero si puedes continuar la partida anterior.",
+        "Si empezaste otra partida y la guardaste, es probable que ya hayas sobrescrito el archivo de la nube. El parche no garantiza su recuperación. También se han corregido algunos detalles de la traducción al ucraniano."
+      ]
+    },
+    "usual-suspects": {
+      "topic": "Huéspedes y eventos",
+      "title": "Usual Suspects incorpora 12 personajes",
+      "alt": "Un personaje nuevo en la imagen promocional de Usual Suspects",
+      "tip": "Seis eventos nuevos están relacionados con huéspedes que ya conoces. Vuelve a hablar con ellos.",
+      "body": [
+        "Se suman doce personajes al reparto. Aunque reconozcas a todos los que llaman a la puerta, merece la pena volver a recorrer la casa. Los seis eventos añadidos para huéspedes conocidos pueden dar un giro a una conversación familiar.",
+        "También hay un sueño más, un final adicional y once logros nuevos. Si ya los habías conseguido todos, revisa la lista de Steam. Y vuelve a ser posible aplastar a la cucaracha de la nevera.",
+        "Se han corregido un bloqueo al cambiar el idioma durante la transición inicial y un error al cargar después de interactuar con el repartidor. En Steam Deck el juego se inicia en pantalla completa exclusiva para evitar cierres inesperados en el modelo LCD."
+      ]
+    },
+    "v-1.1.13": {
+      "topic": "Guardado y tutorial",
+      "title": "Conservar partidas manuales y saltarse el tutorial",
+      "alt": "Anuncio del guardado al salir, la opción de omitir el tutorial y nuevos idiomas",
+      "tip": "Llega a los créditos finales una vez para poder saltarte el primer día en la siguiente partida.",
+      "body": [
+        "El juego guarda al salir y conserva las partidas guardadas manualmente tras el final. Guarda antes de elegir, completa una ruta y vuelve a cargar para probar la otra.",
+        "Tras llegar a los créditos, puedes omitir el tutorial del primer día con el vecino al iniciar una partida. Si no aparece la opción, comprueba que hayas visto los créditos.",
+        "Los números de teléfono y las identidades ya no cambian al cargar. También se corrigió el error que impedía que entraran los tres miembros de la secta. Los agentes de la FEMA ya no dan prioridad a los huéspedes con los que más hablas."
+      ]
+    }
+  },
+  "patch149": {
+    "title": "Cheerful Man y las partidas guardadas",
+    "body": "Este parche desactivó temporalmente a Cheerful Man y sus eventos en partidas nuevas. Si ya estaba en casa al guardar, se quedaba hasta el final de esa partida. Comprueba si lo habías dejado entrar antes de comparar dos recorridos."
+  }
+}

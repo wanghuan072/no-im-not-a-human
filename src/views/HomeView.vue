@@ -33,6 +33,7 @@
           <h1 class="hero-title" v-html="$t('HomePage.hero.title', {}, { raw: true })"></h1>
           <div class="hero-description">
             <p v-html="$t('HomePage.hero.description', {}, { raw: true })"></p>
+            <a :href="locale === 'en' ? '/updates' : `/${locale}/updates`">{{ $t('nav.updateHistory') }}</a>
           </div>
           <div class="hero-buttons">
             <a :href="localizedHref('/download')" class="btn btn-primary btn-download">
@@ -326,54 +327,31 @@
 </template>
 
 <script setup>
-import { ref, onMounted, watch } from 'vue'
-import { useRouter } from 'vue-router'
+import { ref } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 import '@/assets/css/public.css'
 
-import { useDeviceDetection } from '@/utils/useDeviceDetection.js'
-import { getGameData } from '@/utils/gameUtils'
-import { setSEO, getSEOFromLocale } from '@/seo'
-
-const { isMobile } = useDeviceDetection()
-const router = useRouter()
+const route = useRoute()
 const { locale } = useI18n()
-
-// 设置SEO
-const setupSEO = async () => {
-  const seoData = await getSEOFromLocale('home', locale.value)
-  setSEO(seoData)
-}
 
 // 视频相关状态
 const videoPlaying = ref(false)
 
 // 游戏列表
-const homeGames = ref([])
+const homeGames = route.meta.homeGames
 
 // 播放视频方法
 const playVideo = () => {
   videoPlaying.value = true
 }
 
-// 加载首页游戏
-const loadHomeGames = async () => {
-  try {
-    const games = await getGameData(locale.value)
-    // 筛选 isHome 为 true 的游戏
-    homeGames.value = games.filter((game) => game.isHome === true)
-  } catch (error) {
-    console.error('Failed to load home games:', error)
-    homeGames.value = []
-  }
-}
-
 // 导航到游戏详情页
 const navigateToGame = (addressBar) => {
   const basePath = locale.value === 'en' ? '' : `/${locale.value}`
-  router.push(`${basePath}/games/${addressBar}`)
+  window.location.assign(`${basePath}/games/${addressBar}`)
 }
 
 // 获取本地化链接
@@ -386,22 +364,6 @@ const localizedHref = (path) => {
 const handleImageError = (event) => {
   event.target.src = '/images/games/game-default.webp'
 }
-
-// 监听语言变化
-watch(
-  locale,
-  () => {
-    loadHomeGames()
-    setupSEO()
-  },
-  { immediate: false }
-)
-
-// 优化的组件挂载 - 避免强制重排
-onMounted(() => {
-  loadHomeGames()
-  setupSEO()
-})
 </script>
 
 <style scoped>

@@ -22,7 +22,7 @@
         },
         "visitors": {
             "title": "Visitantes de No I'm Not a Human - Guia Completo de Personagens | iamnotahuman.org",
-            "description": "Domine a experiência de horror psicológico com nossa enciclopédia completa de Visitantes de No I'm Not a Human, cobrindo todos os 58 personagens.",
+            "description": "No I'm Not a Human – Perfis dos hóspedes e pistas para identificar Visitantes. Conheça as pessoas e os grupos que batem à porta e as escolhas que mudam o destino deles.",
             "keywords": "visitantes de No I'm not a Human, guia de personagens, guia de visitantes, personagens de jogos de terror, iamnotahuman.org"
         },
         "download": {
@@ -57,6 +57,8 @@
         }
     },
     "nav": {
+        "updates": "Atualizações",
+        "updateHistory": "Histórico de atualizações e notas de versão",
         "home": "Início",
         "guides": "Guias",
         "endings": "Finais",
@@ -74,7 +76,7 @@
                 "announcement": "Guia Completo de No I'm not a Human Agora Disponível - Seu Caminho para a Conclusão Perfeita"
             },
             "title": "Domine o Guia de Estratégia Definitivo de <span class=\"highlight\">No I'm not a Human</span>",
-            "description": "Mergulhe no mundo deste aclamado jogo de horror psicológico. Oferecemos os <a href=\"/guides\">guias mais completos de No I'm not a Human</a>, análise detalhada de requisitos do sistema, <a href=\"/download\">canais de download seguros</a> e tutoriais profissionais de jogos. Seja você um iniciante ou um jogador veterano procurando coletar <a href=\"/endings\">todos os finais</a>, encontrará tudo o que precisa aqui.",
+            "description": "Mergulhe no mundo deste aclamado jogo de horror psicológico. Oferecemos os <a href=\"/pt/guides\">guias mais completos de No I'm not a Human</a>, análise detalhada de requisitos do sistema, <a href=\"/pt/download\">canais de download seguros</a> e tutoriais profissionais de jogos. Seja você um iniciante ou um jogador veterano procurando coletar <a href=\"/pt/endings\">todos os finais</a>, encontrará tudo o que precisa aqui.",
             "buttons": {
                 "download": "Baixar Jogo Agora",
                 "guides": "Começar a Aprender Guias"
@@ -93,18 +95,18 @@
             "description": "À medida que o sol se aproxima da Terra, a civilização entrou em colapso. O calor extremo durante o dia torna a sobrevivência ao ar livre impossível, forçando a população restante a buscar abrigo. Mas algo mais surgiu neste novo mundo - visitantes que podem imitar a aparência e comportamento humano, mas cujas intenções permanecem desconhecidas e mortais.",
             "challenge": {
                 "title": "O Desafio",
-                "description": "Você joga como um sobrevivente barricadado em um apartamento, tentando durar até... o quê? Resgate? Uma solução? Ou apenas mais um dia? Sua sobrevivência depende de identificar quem é humano e quem é um <a href=\"/visitors\">visitante</a>. Cada decisão é crítica, pois deixar entrar a pessoa errada pode ser fatal. O jogo explora temas de confiança, paranoia e sobrevivência em circunstâncias extremas, onde a maior ameaça pode ser a pessoa que você escolhe ajudar."
+                "description": "Você joga como um sobrevivente barricadado em um apartamento, tentando durar até... o quê? Resgate? Uma solução? Ou apenas mais um dia? Sua sobrevivência depende de identificar quem é humano e quem é um <a href=\"/pt/visitors\">visitante</a>. Cada decisão é crítica, pois deixar entrar a pessoa errada pode ser fatal. O jogo explora temas de confiança, paranoia e sobrevivência em circunstâncias extremas, onde a maior ameaça pode ser a pessoa que você escolhe ajudar."
             }
         },
         "features": {
             "title": "Principais Recursos",
             "card1": {
                 "title": "Sistema Complexo de Finais Ramificados",
-                "description": "No I'm not a Human possui mais de 10 <a href=\"/endings\">caminhos de final</a>, onde cada escolha do jogador cria um efeito borboleta, influenciando a direção final da história. Este design torna cada experiência de jogo única, aumentando significativamente o valor de replay e a diversão de exploração."
+                "description": "No I'm not a Human possui mais de 10 <a href=\"/pt/endings\">caminhos de final</a>, onde cada escolha do jogador cria um efeito borboleta, influenciando a direção final da história. Este design torna cada experiência de jogo única, aumentando significativamente o valor de replay e a diversão de exploração."
             },
             "card2": {
-                "title": "Desafio Progressivo de Horror em Três Noites",
-                "description": "O jogo divide habilmente a experiência de horror em três noites, com a dificuldade e complexidade aumentando progressivamente a cada noite. Os jogadores precisam aprender a identificar visitantes reais e falsos, dominar <a href=\"/guides\">habilidades de sobrevivência</a> e tomar decisões corretas sob pressão."
+                "title": "Batidas à noite",
+                "description": "À noite, decida quem abrigar. De dia, compare os relatos com os sinais mostrados na TV antes de gastar energia em exames. <a href=\"/pt/visitors\">Visitantes</a> · <a href=\"/pt/guides\">Guias</a>"
             },
             "card3": {
                 "title": "Experiência de Horror Psicológico Profundo",
@@ -115,47 +117,47 @@
             "title": "Por que Nosso Guia de Jogo é Essencial",
             "intro": "Obtenha tudo o que precisa para dominar a intensa experiência de horror de sobrevivência - de dicas para iniciantes a estratégias avançadas para este jogo desafiador.",
             "card1": {
-                "title": "<a href=\"/guides\">Walkthrough Completo</a>",
+                "title": "<a href=\"/pt/guides\">Walkthrough Completo</a>",
                 "description": "Estratégia de sobrevivência dia a dia, incluindo técnicas críticas de sobrevivência na Noite 4 e gerenciamento de visitantes para um gameplay otimizado."
             },
             "card2": {
-                "title": "<a href=\"/endings\">Guia de Todos os Finais</a>",
-                "description": "Desbloqueie todos os possíveis desfechos com guias passo a passo e árvores de decisão para todos os seis finais diferentes."
+                "title": "<a href=\"/pt/endings\">Guia de finais</a>",
+                "description": "Antes de jogar de novo, compare quem precisa ficar e quais decisões abrem cada caminho."
             },
             "card3": {
-                "title": "<a href=\"/guides\">Estratégias de Especialista</a>",
+                "title": "<a href=\"/pt/guides\">Estratégias de Especialista</a>",
                 "description": "Dicas avançadas para eficiência de energia, priorização de visitantes e evitar erros fatais que levam ao game over."
             },
             "card4": {
-                "title": "<a href=\"/wiki\">Guia de Guerra Psicológica</a>",
-                "description": "Domine gerenciamento de estresse, <a href=\"/visitors\">análise psicológica de visitantes</a> e técnicas de tomada de decisão para manter sanidade e julgamento neste mundo paranoico."
+                "title": "<a href=\"/pt/wiki\">Guia de Guerra Psicológica</a>",
+                "description": "Domine gerenciamento de estresse, <a href=\"/pt/visitors\">análise psicológica de visitantes</a> e técnicas de tomada de decisão para manter sanidade e julgamento neste mundo paranoico."
             }
         },
         "guide": {
             "title": "Recursos Completos do Guia",
             "intro": "Tudo o que você precisa para dominar esta experiência de horror de sobrevivência e se tornar um especialista na jogabilidade intensa movida pela paranoia. Nossos guias abrangentes cobrem todos os aspectos desta aventura de sobrevivência psicológica.",
             "card1": {
-                "title": "<a href=\"/guides\">Guia de Identificação de Visitantes</a>",
-                "description": "Guia completo para detectar <a href=\"/visitors\">Visitantes</a> perigosos através de traços físicos, padrões comportamentais e técnicas de investigação. Domine estratégias de sobrevivência com métodos detalhados de identificação."
+                "title": "<a href=\"/pt/guides\">Guia de Identificação de Visitantes</a>",
+                "description": "Guia completo para detectar <a href=\"/pt/visitors\">Visitantes</a> perigosos através de traços físicos, padrões comportamentais e técnicas de investigação. Domine estratégias de sobrevivência com métodos detalhados de identificação."
             },
             "card2": {
-                "title": "<a href=\"/endings\">Walkthrough de Todos os 6 Finais</a>",
-                "description": "Guias passo a passo para desbloquear cada final, incluindo o melhor final secreto, com explicações detalhadas das escolhas e estratégias de sobrevivência. Walkthrough completo para todos os seis resultados possíveis."
+                "title": "<a href=\"/pt/endings\">Guia de finais</a>",
+                "description": "Confira quais conversas concluir antes de se despedir de um hóspede."
             },
             "card3": {
-                "title": "<a href=\"/guides\">Sistema de Gerenciamento de Energia</a>",
+                "title": "<a href=\"/pt/guides\">Sistema de Gerenciamento de Energia</a>",
                 "description": "Domine o sistema de investigação baseado em energia com estratégias de otimização para máxima eficiência."
             },
             "card4": {
-                "title": "<a href=\"/guides\">Estratégias de Sobrevivência</a>",
+                "title": "<a href=\"/pt/guides\">Estratégias de Sobrevivência</a>",
                 "description": "Dicas avançadas para gerenciamento de abrigo, priorização de visitantes e evitar erros fatais na jogabilidade."
             },
             "card5": {
-                "title": "<a href=\"/endings\">Guia de Conquistas</a>",
-                "description": "Guia completo de caça a conquistas com requisitos e estratégias de desbloqueio para 100% de conclusão."
+                "title": "<a href=\"/pt/guides#moonshine\">Quiz da TV e destilação</a>",
+                "description": "Ligue conforme o programa avança. Responder apenas à última pergunta em um dia qualquer já não basta para ganhar o alambique."
             },
             "card6": {
-                "title": "<a href=\"/guides\">Guia de Intrusos da Noite 4</a>",
+                "title": "<a href=\"/pt/guides\">Guia de Intrusos da Noite 4</a>",
                 "description": "Estratégias críticas de sobrevivência para a noite mais desafiadora, incluindo detecção e defesa contra intrusos."
             }
         },
@@ -164,7 +166,7 @@
             "intro": "Saiba mais sobre este aclamado visual novel de horror.",
             "q1": {
                 "question": "O que é No I'm not a Human?",
-                "answer": "No I'm not a Human é um visual novel de horror psicológico onde a atividade solar extrema tornou a sobrevivência diurna impossível. Você deve sobreviver à noite identificando <a href=\"/visitors\">Visitantes</a> perigosos disfarçados de humanos que buscam abrigo em seu apartamento, tomando decisões críticas que determinam seu destino."
+                "answer": "No I'm not a Human é um visual novel de horror psicológico onde a atividade solar extrema tornou a sobrevivência diurna impossível. Você deve sobreviver à noite identificando <a href=\"/pt/visitors\">Visitantes</a> perigosos disfarçados de humanos que buscam abrigo em seu apartamento, tomando decisões críticas que determinam seu destino."
             },
             "q2": {
                 "question": "Quem desenvolveu o jogo?",
@@ -172,7 +174,7 @@
             },
             "q3": {
                 "question": "Como funciona o sistema de energia?",
-                "answer": "Você possui energia diária limitada para investigar os visitantes. Cada inspeção de partes do corpo, conversa ou ação consome energia. Você pode comer, beber ou descansar para passar o tempo, mas deve equilibrar a necessidade de investigação com a conservação de energia. Para estratégias detalhadas, consulte nossos <a href=\"/guides\">guias completos</a>."
+                "answer": "Você possui energia diária limitada para investigar os visitantes. Cada inspeção de partes do corpo, conversa ou ação consome energia. Você pode comer, beber ou descansar para passar o tempo, mas deve equilibrar a necessidade de investigação com a conservação de energia. Para estratégias detalhadas, consulte nossos <a href=\"/pt/guides\">guias completos</a>."
             },
             "q4": {
                 "question": "O que torna este jogo único?",
@@ -180,22 +182,22 @@
             },
             "q5": {
                 "question": "Quantos finais existem?",
-                "answer": "O jogo apresenta múltiplos <a href=\"/endings\">finais</a> baseados em suas escolhas e interações com os <a href=\"/visitors\">visitantes</a>. Cada jogada pode levar a resultados diferentes dependendo de como você lida com os visitantes misteriosos e gerencia sua estratégia de sobrevivência."
+                "answer": "A comunidade registrou 14 finais, incluindo três adicionados em Moonshine. <a href=\"/pt/endings\">Guia de finais</a>"
             },
             "q6": {
                 "question": "Onde posso jogar?",
-                "answer": "No I'm not a Human está disponível no Steam para Windows PC. Versões para console estão planejadas para lançamento futuro. Uma demo está disponível no Steam para que os jogadores experimentem antes de comprar. Confira nossa <a href=\"/download\">página de download</a> para requisitos do sistema e compatibilidade de plataforma."
+                "answer": "A versão para Windows está disponível na Steam. <a href=\"/pt/download\">Download</a>"
             },
             "q7": {
                 "question": "Existem experiências No I'm Not a Human Roblox disponíveis?",
-                "answer": "Sim! A comunidade <strong>No I'm Not a Human Roblox</strong> criou várias experiências criadas por fãs inspiradas no jogo original. Estes jogos <strong>No I'm Not a Human Roblox</strong> capturam as mecânicas centrais de identificação de visitantes, horror de sobrevivência e tomada de decisão moral em um ambiente multijogador. Os jogadores podem experimentar os temas de horror psicológico com amigos enquanto enfrentam as mesmas decisões desafiadoras sobre confiança e sobrevivência. Saiba mais sobre os <a href=\"/visitors\">personagens</a> e <a href=\"/wiki\">mecânicas de jogo</a> do jogo original que inspiraram essas criações comunitárias."
+                "answer": "Sim! A comunidade <strong>No I'm Not a Human Roblox</strong> criou várias experiências criadas por fãs inspiradas no jogo original. Estes jogos <strong>No I'm Not a Human Roblox</strong> capturam as mecânicas centrais de identificação de visitantes, horror de sobrevivência e tomada de decisão moral em um ambiente multijogador. Os jogadores podem experimentar os temas de horror psicológico com amigos enquanto enfrentam as mesmas decisões desafiadoras sobre confiança e sobrevivência. Saiba mais sobre os <a href=\"/pt/visitors\">personagens</a> e <a href=\"/pt/wiki\">mecânicas de jogo</a> do jogo original que inspiraram essas criações comunitárias."
             }
         }
     },
     "GuidesPage": {
         "hero": {
             "title": "<span class=\"highlight\">Guias de No I'm Not a Human - Guia Completo de Gameplay</span>",
-            "description": "Domine a experiência de horror baseada em paranoia com nossos abrangentes <span class=\"highlight-text\">\"Guias de No I'm Not a Human\"</span> cobrindo <span class=\"highlight-text\">mecânicas de jogo</span>, <span class=\"highlight-text\">gerenciamento de energia</span> e <span class=\"highlight-text\">estratégias de sobrevivência</span>. Aprenda a distinguir entre sobreviventes humanos genuínos e Visitantes perigosos neste pesadelo apocalíptico. Para mais informações sobre o jogo, visite nossa <a href=\"/\">página inicial</a>.",
+            "description": "Domine a experiência de horror baseada em paranoia com nossos abrangentes <span class=\"highlight-text\">\"Guias de No I'm Not a Human\"</span> cobrindo <span class=\"highlight-text\">mecânicas de jogo</span>, <span class=\"highlight-text\">gerenciamento de energia</span> e <span class=\"highlight-text\">estratégias de sobrevivência</span>. Aprenda a distinguir entre sobreviventes humanos genuínos e Visitantes perigosos neste pesadelo apocalíptico. Para mais informações sobre o jogo, visite nossa <a href=\"/pt/\">página inicial</a>.",
             "navCards": {
                 "mechanics": "Mecânicas do Jogo",
                 "energy": "Sistema de Energia",
@@ -205,7 +207,7 @@
         },
         "mechanics": {
             "title": "Visão Geral do Fluxo de Jogo",
-            "subtitle": "Domine os três estágios críticos da sua jornada de sobrevivência com nosso guia completo \"Guias de No I'm Not a Human\" - esta experiência de horror psicológico que testa sua capacidade de distinguir amigo de inimigo. Descubra todos os possíveis <a href=\"/endings\">finais</a>.",
+            "subtitle": "Domine os três estágios críticos da sua jornada de sobrevivência com nosso guia completo \"Guias de No I'm Not a Human\" - esta experiência de horror psicológico que testa sua capacidade de distinguir amigo de inimigo. Descubra todos os possíveis <a href=\"/pt/endings\">finais</a>.",
             "stages": {
                 "stage1": {
                     "title": "Estágio de Aprendizado",
@@ -257,28 +259,24 @@
                     "keyPoint4": "Gerenciar pressão psicológica aumentada"
                 },
                 "night3": {
-                    "title": "Noite 3: Provação Final",
-                    "difficulty": "Difícil",
-                    "description": "A noite mais desafiadora, com escolhas-chave que determinam o final. Nossos \"Guias de No I'm Not a Human\" oferecem insights cruciais para este momento decisivo.",
-                    "playTime": "Tempo estimado de jogo: 60-90 minutos",
-                    "visitorTypesTitle": "Principais Tipos de Visitantes:",
-                    "visitorType1": "Imitador Avançado",
-                    "visitorType2": "Mímico Familiar",
-                    "visitorType3": "Figura de Autoridade",
-                    "visitorType4": "Chefe Final",
+                    "title": "Da terceira noite em diante",
+                    "description": "Mesmo com o calor, o homem de casaco sente frio. Se o deixar entrar, converse com ele todos os dias para acompanhar a história.",
                     "strategyTitle": "Dicas de Estratégia",
-                    "strategyDesc": "A Noite 3 determina o final do jogo. Experiência e escolhas das duas primeiras noites afetarão a situação desta noite.",
-                    "keyPointsTitle": "Pontos-Chave:",
-                    "keyPoint1": "Enfrentar os julgamentos mais difíceis",
-                    "keyPoint2": "Lidar com conflitos entre emoção e razão",
-                    "keyPoint3": "Fazer escolhas-chave que afetam o final",
-                    "keyPoint4": "Suportar máxima pressão psicológica"
+                    "strategyDesc": "Salve em outro espaço antes de decidir o destino dele. A história continua em Moonshine.",
+                    "cult": "Desde Moonshine, você pode recusar a entrada dos três seguidores quando o líder da seita chegar.",
+                    "choice": "Para o final da seita, deixe os três entrarem e mantenha todos vivos até o líder voltar."
                 }
+            },
+            "moonshine": {
+                "title": "Quiz da TV e destilação",
+                "quiz": "Ligue conforme o programa avança. Responder apenas à última pergunta em um dia qualquer já não basta para ganhar o alambique.",
+                "still": "Após vencer, aguarde a entrega. Procure o alambique no porão e acrescente as batatas seguindo a receita.",
+                "drink": "Confira a geladeira depois de uns dois dias. Se o entregador continuar trazendo alambiques, atualize para a versão 1.4.11."
             }
         },
         "energy": {
             "title": "Sistema de Gerenciamento de Energia",
-            "subtitle": "Energia é o recurso mais crítico no jogo. Domine seu uso com nossos \"Guias de No I'm Not a Human\" para sobreviver ao pesadelo paranoico. Obtenha o jogo em nossa <a href=\"/download\">página de download</a>.",
+            "subtitle": "Energia é o recurso mais crítico no jogo. Domine seu uso com nossos \"Guias de No I'm Not a Human\" para sobreviver ao pesadelo paranoico. Obtenha o jogo em nossa <a href=\"/pt/download\">página de download</a>.",
             "dailyAllocation": {
                 "title": "Alocação Diária de Energia",
                 "description": "A energia serve como seu recurso mais precioso no jogo. Cada dia fornece uma quantidade finita de energia, e quando completamente esgotada, o dia termina automaticamente, deixando você lidar com as consequências de suas escolhas. Nossos \"Guias de No I'm Not a Human\" ajudarão você a dominar este sistema crucial.",
@@ -303,10 +301,10 @@
         },
         "guests": {
             "title": "Fundamentos da Interação com Visitantes",
-            "subtitle": "Aprenda a avaliar com segurança novos visitantes e categorizar diferentes tipos de personagens com nossos \"Guias de No I'm Not a Human\" para sobreviver. Confira nosso <a href=\"/visitors\">banco de dados de visitantes</a> abrangente.",
+            "subtitle": "Aprenda a avaliar com segurança novos visitantes e categorizar diferentes tipos de personagens com nossos \"Guias de No I'm Not a Human\" para sobreviver. Confira nosso <a href=\"/pt/visitors\">banco de dados de visitantes</a> abrangente.",
             "confirmedSafe": {
                 "title": "Personagens Confirmados como Seguros",
-                "description": "Esses indivíduos são garantidamente humanos genuínos em todas as sessões do jogo. Nossos \"Guias de No I'm Not a Human\" ajudarão você a identificá-los. Visite nosso <a href=\"/visitors\">banco de dados de visitantes</a>:",
+                "description": "Esses indivíduos são garantidamente humanos genuínos em todas as sessões do jogo. Nossos \"Guias de No I'm Not a Human\" ajudarão você a identificá-los. Visite nosso <a href=\"/pt/visitors\">banco de dados de visitantes</a>:",
                 "char1": "O Cavalheiro Idoso",
                 "char2": "Jovem Sobrevivente Feminina",
                 "char3": "Veterano Marcado",
@@ -314,7 +312,7 @@
             },
             "confirmedThreats": {
                 "title": "Ameaças Confirmadas",
-                "description": "Essas entidades devem ser eliminadas imediatamente após identificação. Saiba mais sobre personagens perigosos em nosso <a href=\"/visitors\">banco de dados de visitantes</a>:",
+                "description": "Essas entidades devem ser eliminadas imediatamente após identificação. Saiba mais sobre personagens perigosos em nosso <a href=\"/pt/visitors\">banco de dados de visitantes</a>:",
                 "char1": "Estranho Hostil",
                 "char2": "Figura Misteriosa com Vestimenta Incomum",
                 "char3": "Especialista em Previsões",
@@ -322,8 +320,8 @@
             },
             "uncertainIndividuals": {
                 "title": "Indivíduos Incertos",
-                "description1": "Esses visitantes têm status inconsistentes em diferentes sessões de jogo, tornando-os imprevisíveis. Confira nosso <a href=\"/visitors\">banco de dados de visitantes</a> para análise detalhada.",
-                "description2": "Exames físicos completos e análise comportamental são essenciais para identificação precisa. Use nosso <a href=\"/visitors\">guia de identificação de visitantes</a> para estratégias detalhadas."
+                "description1": "Esses visitantes têm status inconsistentes em diferentes sessões de jogo, tornando-os imprevisíveis. Confira nosso <a href=\"/pt/visitors\">banco de dados de visitantes</a> para análise detalhada.",
+                "description2": "Exames físicos completos e análise comportamental são essenciais para identificação precisa. Use nosso <a href=\"/pt/visitors\">guia de identificação de visitantes</a> para estratégias detalhadas."
             }
         },
         "identification": {
@@ -341,7 +339,7 @@
                 },
                 "dirtyNails": {
                     "title": "Unhas Sujas/Negras",
-                    "description": "Procure por unhas que aparentem sujeira ou escurecimento incomum, contrastando com aparência geral limpa. Veja mais dicas em nosso <a href=\"/visitors\">banco de dados de visitantes</a>."
+                    "description": "Procure por unhas que aparentem sujeira ou escurecimento incomum, contrastando com aparência geral limpa. Veja mais dicas em nosso <a href=\"/pt/visitors\">banco de dados de visitantes</a>."
                 },
                 "bloodshotEyes": {
                     "title": "Olhos Fortemente Injetados",
@@ -355,12 +353,12 @@
         },
         "survival": {
             "title": "Estratégias Essenciais de Sobrevivência",
-            "subtitle": "Regras críticas e dicas avançadas para sobreviver ao pesadelo paranoico com nossos \"Guias de No I'm Not a Human\". Saiba mais sobre <a href=\"/endings\">finais do jogo</a>.",
+            "subtitle": "Regras críticas e dicas avançadas para sobreviver ao pesadelo paranoico com nossos \"Guias de No I'm Not a Human\". Saiba mais sobre <a href=\"/pt/endings\">finais do jogo</a>.",
             "criticalRule": {
                 "title": "A Regra Crítica da Noite 4",
                 "description1": "Você <strong>DEVE</strong> ter pelo menos um visitante em sua casa na <strong>Noite 4</strong>.",
                 "description2": "Quando o \"Intruso\" sem camisa chegar e perguntar se você está sozinho, você deve responder \"<strong>Não</strong>\" e ter alguém presente para sobreviver.",
-                "description3": "Isso significa que você não pode eliminar todos os visitantes, mesmo que suspeite deles. Sempre mantenha pelo menos um visitante humano confirmado para o encontro da <strong>Noite 4</strong>. Nossos \"Guias de No I'm Not a Human\" enfatizam esta regra crítica. Estar sozinho quando o Intruso chega resulta em <strong>game over imediato</strong>. Saiba mais sobre <a href=\"/endings\">todos os finais possíveis</a>."
+                "description3": "Isso significa que você não pode eliminar todos os visitantes, mesmo que suspeite deles. Sempre mantenha pelo menos um visitante humano confirmado para o encontro da <strong>Noite 4</strong>. Nossos \"Guias de No I'm Not a Human\" enfatizam esta regra crítica. Estar sozinho quando o Intruso chega resulta em <strong>game over imediato</strong>. Saiba mais sobre <a href=\"/pt/endings\">todos os finais possíveis</a>."
             },
             "advancedTips": {
                 "title": "Dicas Avançadas de Sobrevivência",
@@ -368,13 +366,13 @@
                     "title": "Conservação de Energia:",
                     "tip1": "Sempre esgote primeiro as opções de conversa gratuita",
                     "tip2": "Concentre investigações em comportamentos genuinamente suspeitos",
-                    "tip3": "Não desperdice energia com personagens claramente seguros \"Sempre Humanos\" - consulte nosso <a href=\"/visitors\">banco de dados de visitantes</a>",
+                    "tip3": "Não desperdice energia com personagens claramente seguros \"Sempre Humanos\" - consulte nosso <a href=\"/pt/visitors\">banco de dados de visitantes</a>",
                     "tip4": "Economize energia para chegadas inesperadas no final do dia"
                 },
                 "riskManagement": {
                     "title": "Gerenciamento de Risco:",
                     "tip1": "Elimine visitantes confirmados imediatamente",
-                    "tip2": "Mantenha um humano confirmado para segurança na Noite 4 - essencial para <a href=\"/endings\">bons finais</a>",
+                    "tip2": "Mantenha um humano confirmado para segurança na Noite 4 - essencial para <a href=\"/pt/endings\">bons finais</a>",
                     "tip3": "Monitore interações de visitantes para mudanças comportamentais",
                     "tip4": "Confie em padrões em vez de incidentes isolados suspeitos"
                 }
@@ -383,7 +381,7 @@
                 "title": "Erros <span class=\"fatal-text\">Fatais</span> Comuns a Evitar",
                 "mistake1": {
                     "title": "Eliminar todos os visitantes:",
-                    "description": "Isso garante morte na Noite 4 quando o Intruso chega - leva a <a href=\"/endings\">finais ruins</a>"
+                    "description": "Isso garante morte na Noite 4 quando o Intruso chega - leva a <a href=\"/pt/endings\">finais ruins</a>"
                 },
                 "mistake2": {
                     "title": "Confiar em traços únicos:",
@@ -449,20 +447,20 @@
     "EndingsPage": {
         "hero": {
             "title": "<span class=\"highlight\">Finais de Não, Eu Não Sou Humano</span>",
-            "description": "Descubra todos os finais possíveis na experiência de terror psicológico. Vários finais aguardam com base em suas escolhas ao longo do jogo. Em <strong>Não, Eu Não Sou Humano</strong>, os finais geralmente são alcançados após cumprir requisitos específicos, embora alguns possam ocorrer mais cedo. Nosso guia abrangente <span class=\"highlight-text\">\"Finais de Não, Eu Não Sou Humano\"</span> cobre os diálogos dos finais e explica como alcançá-los. Para guias completos do jogo, visite nossa <a href=\"/guides\">seção de estratégias</a>, conheça o <a href=\"/wiki\">mundo e a história do jogo</a> ou explore nossos <a href=\"/\">recursos do jogo</a>.",
+            "description": "Descubra todos os finais possíveis na experiência de terror psicológico. Vários finais aguardam com base em suas escolhas ao longo do jogo. Em <strong>Não, Eu Não Sou Humano</strong>, os finais geralmente são alcançados após cumprir requisitos específicos, embora alguns possam ocorrer mais cedo. Nosso guia abrangente <span class=\"highlight-text\">\"Finais de Não, Eu Não Sou Humano\"</span> cobre os diálogos dos finais e explica como alcançá-los. Para guias completos do jogo, visite nossa <a href=\"/pt/guides\">seção de estratégias</a>, conheça o <a href=\"/pt/wiki\">mundo e a história do jogo</a> ou explore nossos <a href=\"/pt/\">recursos do jogo</a>.",
             "stats": {
-                "total": "10",
+                "total": "14",
                 "totalLabel": "Finais Totais"
             }
         },
         "mainEndings": {
             "title": "Todos os Finais do Jogo",
-            "subtitle": "Explore todos os desfechos possíveis em sua jornada de sobrevivência com nossos \"Finais de Não, Eu Não Sou Humano\". Os finais estão listados na ordem em que aparecem na seção Coleção do jogo. Aprenda sobre <a href=\"/visitors\">identificação de visitantes</a> e <a href=\"/guides\">estratégias de sobrevivência</a>.",
+            "subtitle": "A comunidade documentou 14 finais, três deles incluídos em Moonshine. A numeração serve de referência. Há spoilers a seguir. <a href=\"/pt/visitors\">Visitantes</a> · <a href=\"/pt/guides\">Guias</a>",
             "ending1": {
                 "title": "Final 1: A Criança da Perdição",
                 "subtitle": "Um Renascimento Sombrio",
                 "conditionsTitle": "Requisitos para Alcançar:",
-                "condition1": "Permitir que a <a href=\"/visitors\">Mulher Sedutora</a> entre em sua casa",
+                "condition1": "Permitir que a <a href=\"/pt/visitors\">Mulher Sedutora</a> entre em sua casa",
                 "condition2": "Sempre escolha as opções de diálogo mais gentis e não confrontacionais ao interagir com ela",
                 "condition3": "No quarto dia após sua chegada, ela encontrará uma morte inevitável",
                 "condition4": "Interaja com as cortinas do quarto e explore a casa para localizar o Feto",
@@ -478,7 +476,7 @@
                 "conditionsTitle": "Requisitos para Alcançar:",
                 "condition1": "No 13º dia do mês, antes de fechar as janelas no 14º dia",
                 "condition2": "Certifique-se de que apenas humanos (além da Caixa) permaneçam dentro da casa",
-                "condition3": "Alternativamente, se você estiver completamente sozinho, o mesmo final ocorrerá",
+                "condition3": "Para chegar a The End?, mantenha pelo menos um humano em casa. Terminar a sós pode levar a In The Dark.",
                 "descriptionTitle": "Diálogo do Final:",
                 "description": "O porão tornou-se um universo - janelas fechadas com tijolos, vozes se misturaram ao tic-tac do relógio. O sol se põe... mas o tormento não termina tão suavemente."
             },
@@ -487,7 +485,7 @@
                 "subtitle": "Preso com Monstros",
                 "conditionsTitle": "Requisitos para Alcançar:",
                 "condition1": "No 13º dia do mês, antes de fechar as janelas no 14º dia",
-                "condition2": "Mantenha pelo menos um <a href=\"/visitors\">Visitante</a> dentro da casa",
+                "condition2": "Mantenha pelo menos um <a href=\"/pt/visitors\">Visitante</a> dentro da casa",
                 "descriptionTitle": "Diálogo do Final:",
                 "description": "Os Visitantes estiveram aqui o tempo todo - uma respiração quente no escuro, um sussurro cruel atrás de você. Você nunca verá a luz novamente, se ela algum dia retornar."
             },
@@ -495,9 +493,9 @@
                 "title": "Final 4: Que a Morte Nos Limpe de Nossos Pecados!",
                 "subtitle": "Juntando-se ao Culto",
                 "conditionsTitle": "Requisitos para Alcançar:",
-                "condition1": "Mantenha todos os <a href=\"/visitors\">Servos do Culto da Morte</a> dentro da casa até que o Líder do Culto da Morte faça sua segunda visita",
+                "condition1": "Desde Moonshine, você pode recusar a entrada dos três seguidores quando o líder da seita chegar. <a href=\"/pt/visitors\">Visitantes</a>",
                 "condition2": "Durante esse tempo, não os mate pessoalmente",
-                "condition3": "Não permita que sejam mortos por <a href=\"/visitors\">Visitantes</a> durante a noite",
+                "condition3": "Não permita que sejam mortos por <a href=\"/pt/visitors\">Visitantes</a> durante a noite",
                 "condition4": "Não deixe que sejam levados pelo FEMA",
                 "condition5": "Se essas condições forem cumpridas, o Líder do Culto da Morte oferecerá a chance de se juntar a eles",
                 "condition6": "Aceite a oferta para se tornar um dos adoradores da morte e acionar o final",
@@ -525,7 +523,7 @@
                 "conditionsTitle": "Requisitos para Alcançar:",
                 "condition1": "Deixe o Intruso entrar dizendo que você está sozinho",
                 "condition2": "Alternativamente, não tenha ninguém na casa quando ele bater à porta",
-                "condition3": "Ou tenha dois ou mais <a href=\"/visitors\">Visitantes</a> ou nenhum humano na casa após o 9º dia quando ele bater",
+                "condition3": "Ou tenha dois ou mais <a href=\"/pt/visitors\">Visitantes</a> ou nenhum humano na casa após o 9º dia quando ele bater",
                 "descriptionTitle": "Diálogo do Final:",
                 "description": "No momento em que sua sombra cruzou o limiar, a casa ficou em silêncio. Agora, tudo o que resta de você são os sussurros.",
                 "note": "Este final é um dos primeiros mais comuns que os jogadores encontram. Sempre mantenha pelo menos um convidado humano para evitá-lo."
@@ -536,7 +534,7 @@
                 "conditionsTitle": "Requisitos para Alcançar:",
                 "condition1": "Mate um grande número de humanos atirando neles com a arma",
                 "condition2": "A maneira mais fácil é eliminar um grupo de cultistas",
-                "condition3": "Depois que o suficiente for eliminado, o <a href=\"/visitors\">Homem Profético</a> aparecerá em sua porta",
+                "condition3": "Depois que o suficiente for eliminado, o <a href=\"/pt/visitors\">Homem Profético</a> aparecerá em sua porta",
                 "condition4": "Ele anunciará que seu destino é inevitável",
                 "condition5": "Após sua visita, a cena final será acionada",
                 "descriptionTitle": "Diálogo do Final:",
@@ -546,8 +544,8 @@
                 "title": "Final 8: Cogumelo ou Perdição",
                 "subtitle": "Viagem à Terra dos Cogumelos",
                 "conditionsTitle": "Requisitos para Alcançar:",
-                "condition1": "A <a href=\"/visitors\">Senhora Gata</a> deve ser permitida na casa na 4ª Noite - isso desbloqueia acesso ao porão",
-                "condition2": "O <a href=\"/visitors\">Comedor de Cogumelos</a> fará sua primeira visita, dando uma página do Livro dos Sorrisos com pistas",
+                "condition1": "A <a href=\"/pt/visitors\">Senhora Gata</a> deve ser permitida na casa na 4ª Noite - isso desbloqueia acesso ao porão",
+                "condition2": "O <a href=\"/pt/visitors\">Comedor de Cogumelos</a> fará sua primeira visita, dando uma página do Livro dos Sorrisos com pistas",
                 "condition3": "Escolha o cogumelo que cresce no porão",
                 "condition4": "Coloque o cogumelo na geladeira e coma-o",
                 "condition5": "No dia seguinte, uma maçã aparecerá na prateleira da sala, próximo ao seu brinquedo de infância Toto",
@@ -565,7 +563,7 @@
                 "title": "Final 9: Abrace o Inevitável",
                 "subtitle": "Além do Abismo",
                 "conditionsTitle": "Requisitos para Alcançar:",
-                "condition1": "Complete todas as missões do <a href=\"/visitors\">Homem Profético</a> ao longo do jogo",
+                "condition1": "Complete todas as missões do <a href=\"/pt/visitors\">Homem Profético</a> ao longo do jogo",
                 "condition2": "Após permitir a entrada da Senhora Gata e seu gato, ele retorna na 5ª noite",
                 "condition3": "Ele instrui para não testar ninguém por dois dias",
                 "condition4": "Abstenha-se de se verificar e verificar outros nos dias 6 e 7",
@@ -584,7 +582,7 @@
                 "title": "Final 10: Fúria do Vigilante",
                 "subtitle": "Inspeção Falha",
                 "conditionsTitle": "Requisitos para Alcançar:",
-                "condition1": "Quando o Vigilante passar pela sua casa pela segunda vez, ele exigirá verificar sinais de afiliação de <a href=\"/visitors\">Visitantes</a>",
+                "condition1": "Quando o Vigilante passar pela sua casa pela segunda vez, ele exigirá verificar sinais de afiliação de <a href=\"/pt/visitors\">Visitantes</a>",
                 "condition2": "Para desbloquear este final, você deve falhar em um dos testes dele durante a 10ª ou 12ª noite",
                 "condition3": "Você deve selecionar qual parte do corpo mostrar: dentes, mãos, olhos, axilas ou ouvidos",
                 "condition4": "Alternativamente, você pode mostrar uma foto de auracâmera",
@@ -593,15 +591,21 @@
                 "descriptionTitle": "Diálogo do Final:",
                 "description": "Um teste terminou, apenas para outro começar. Agora, aos olhos da multidão, você é aquele a temer.",
                 "note": "Consulte o guia detalhado para informações específicas sobre como falhar intencionalmente no teste."
+            },
+            "routes": {
+                "dark": "Chegue ao dia 14 a sós. Deixe os hóspedes saírem ou serem levados pela FEMA. Matar humanos demais pode ativar Yes, I’m a Murderer antes disso.",
+                "void": "Deixe o homem de casaco ficar após revelar sua identidade. Fale com ele diariamente e entregue os corpos que pedir. Não o denuncie ao justiceiro.",
+                "house": "Mantenha a menina e seu professor em casa. Fale com a menina, convença o professor a ficar e volte a conversar com ela.",
+                "love": "Poupe a caixa e continue a conversa sobre a foto. Siga-a pelo subterrâneo e segure a mão estendida. Se a tela ficar preta, confira se instalou a versão 1.4.11."
             }
         },
         "strategyGuide": {
             "title": "Guia Geral de Estratégia de Finais",
-            "subtitle": "Entendendo como desbloquear diferentes finais em \"Não, Eu Não Sou Humano\". Cada final tem requisitos únicos. Domine o <a href=\"/guides\">jogo básico</a> primeiro.",
+            "subtitle": "Entendendo como desbloquear diferentes finais em \"Não, Eu Não Sou Humano\". Cada final tem requisitos únicos. Domine o <a href=\"/pt/guides\">jogo básico</a> primeiro.",
             "questBasedEndings": {
                 "title": "Finais Baseados em Missões",
                 "point1Title": "Siga Personagens Especiais:",
-                "point1Desc": "Alguns finais exigem completar linhas de missão com personagens específicos como Homem Profético, Comedor de Cogumelos ou Líder do Culto da Morte. Preste atenção nos diálogos e pedidos deles. Saiba mais sobre esses personagens em nosso <a href=\"/visitors\">banco de visitantes</a>.",
+                "point1Desc": "Alguns finais exigem completar linhas de missão com personagens específicos como Homem Profético, Comedor de Cogumelos ou Líder do Culto da Morte. Preste atenção nos diálogos e pedidos deles. Saiba mais sobre esses personagens em nosso <a href=\"/pt/visitors\">banco de visitantes</a>.",
                 "point2Title": "Processos em Múltiplas Etapas:",
                 "point2Desc": "Finais complexos como 'Cogumelo ou Perdição' e 'Abrace o Inevitável' exigem completar múltiplas etapas ao longo de vários dias. Anote seu progresso.",
                 "point3Title": "Interações com Itens:",
@@ -610,7 +614,7 @@
             "choiceBasedEndings": {
                 "title": "Finais Baseados em Escolhas",
                 "point1Title": "Gestão de Convidados:",
-                "point1Desc": "A composição da sua casa em dias específicos determina vários finais. Acompanhe quem você permite entrar e seu status - consulte nosso <a href=\"/visitors\">banco de visitantes</a> para identificação.",
+                "point1Desc": "A composição da sua casa em dias específicos determina vários finais. Acompanhe quem você permite entrar e seu status - consulte nosso <a href=\"/pt/visitors\">banco de visitantes</a> para identificação.",
                 "point2Title": "Opções de Diálogo:",
                 "point2Desc": "Suas respostas a personagens como agentes do FEMA, Vigilante e Intruso impactam diretamente quais finais você pode alcançar. Considere as consequências antes de responder.",
                 "point3Title": "Gatilhos Comportamentais:",
@@ -628,7 +632,7 @@
         },
         "tips": {
             "title": "Dicas para Desbloquear Finais",
-            "subtitle": "Domine a arte da sobrevivência com nossos abrangentes \"Finais de Não, Eu Não Sou Humano\". Se você é novo no jogo, comece com nossa <a href=\"/\">visão geral do jogo</a> e <a href=\"/guides\">guia para iniciantes</a>.",
+            "subtitle": "Domine a arte da sobrevivência com nossos abrangentes \"Finais de Não, Eu Não Sou Humano\". Se você é novo no jogo, comece com nossa <a href=\"/pt/\">visão geral do jogo</a> e <a href=\"/pt/guides\">guia para iniciantes</a>.",
             "generalAdvice": {
                 "title": "Conselhos Gerais",
                 "tip1": "Observe cuidadosamente as características e comportamentos de cada visitante",
@@ -649,28 +653,48 @@
         "hero": {
             "title": "<span class=\"highlight\">No I'm Not a Human Visitantes - Guia Completo de Personagens</span>",
             "subtitle": "Domine a experiência de horror psicológico com nossa abrangente enciclopédia <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span>",
-            "description": "<p><strong>Aviso:</strong> Este artigo contém spoilers. Ele contém direta ou indiretamente elementos de trama, finais e reviravoltas da obra ou dos personagens descritos neste documento.</p><p>Existem um total de <strong>56 personagens</strong> em <strong>No I'm Not a Human</strong>, e para ver todos os personagens, você deve jogar. Na versão demo antiga, a maioria dos personagens já estava definida, então o nível de dificuldade diminuía rapidamente durante a segunda rodada, mas na edição formal é determinado aleatoriamente pela identidade, aparência e ordem da maioria dos personagens.</p><p>Nosso guia completo <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> fornece informações detalhadas sobre todos os personagens que você pode encontrar nesta experiência de horror psicológico. Seja para buscar aliados humanos ou visitantes perigosos, nosso banco de dados <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> cobre tudo. Para mais informações sobre o jogo, visite nossa <a href=\"/\">página inicial</a>.</p>"
+            "description": "<p><strong>Aviso:</strong> Este artigo contém spoilers. Ele contém direta ou indiretamente elementos de trama, finais e reviravoltas da obra ou dos personagens descritos neste documento.</p><p>Conheça as pessoas e os grupos que batem à porta e as escolhas que mudam o destino deles.</p><p><a href=\"/pt/endings\">Guia de finais</a> · <a href=\"/pt/guides\">Guias</a></p>"
         },
         "mainCharacters": {
             "title": "No I'm Not a Human Visitantes - Personagens Principais",
             "hero": {
                 "name": "Herói (Personagem Principal)",
                 "role": "Protagonista",
-                "description": "O personagem principal de <strong>No I'm Not a Human</strong>. Um homem que vive sozinho fora da cidade, ele envia embora ou afasta pessoas que aparecem em sua casa por causa do fenômeno ideal do sol. Como pode ser visto na imagem, ele é representado usando consistentemente um suéter azul de gola alta em todas as ilustrações onde o personagem principal é retratado. Se você tiver uma espingarda e seu oponente for suspeito de ser um visitante, será mirado com a arma sem hesitação. O ermitão solitário, que não possui muitas interações com o entorno, é descrito como um irmão. Nosso guia <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> cobre toda a sua história. Saiba mais sobre <a href=\"/guides\">estratégias de gameplay</a>."
+                "description": "O personagem principal de <strong>No I'm Not a Human</strong>. Um homem que vive sozinho fora da cidade, ele envia embora ou afasta pessoas que aparecem em sua casa por causa do fenômeno ideal do sol. Como pode ser visto na imagem, ele é representado usando consistentemente um suéter azul de gola alta em todas as ilustrações onde o personagem principal é retratado. Se você tiver uma espingarda e seu oponente for suspeito de ser um visitante, será mirado com a arma sem hesitação. O ermitão solitário, que não possui muitas interações com o entorno, é descrito como um irmão. Nosso guia <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> cobre toda a sua história. Saiba mais sobre <a href=\"/pt/guides\">estratégias de gameplay</a>."
             },
             "cat": {
                 "name": "Gato",
                 "role": "Companheiro Animal",
-                "description": "Animal adicionado na edição oficial de <strong>No I'm Not a Human</strong>. Gato de Rosto Picado, quando você envia uma mulher-gato, ele aparecerá. Ao contrário de outros personagens, geralmente é representado em 3D, e é tratado separadamente de uma mulher-gato, então não é necessário atirar ou matar a mulher após importá-lo. Você pode interagir acariciando-o, além de poder alimentá-lo através do serviço de entrega de mantimentos. Também é popular entre os usuários por ser um elemento de cura nesse mundo sombrio. Nosso banco de dados <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> inclui todas as interações com pets. Descubra mais sobre a <a href=\"/wiki\">lore do jogo</a>."
+                "description": "Animal adicionado na edição oficial de <strong>No I'm Not a Human</strong>. Gato de Rosto Picado, quando você envia uma mulher-gato, ele aparecerá. Ao contrário de outros personagens, geralmente é representado em 3D, e é tratado separadamente de uma mulher-gato, então não é necessário atirar ou matar a mulher após importá-lo. Você pode interagir acariciando-o, além de poder alimentá-lo através do serviço de entrega de mantimentos. Também é popular entre os usuários por ser um elemento de cura nesse mundo sombrio. Nosso banco de dados <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> inclui todas as interações com pets. Descubra mais sobre a <a href=\"/pt/wiki\">lore do jogo</a>."
             }
         },
         "guestCharacters": {
+            "tourist": {
+                "name": "Turista",
+                "role": "Banheiro",
+                "desc1": "Procure manchas vermelho-escuras sob o dedo mínimo direito. Se os olhos também estiverem vermelhos, desconfie."
+            },
+            "storyteller": {
+                "name": "Fã de contos de fadas",
+                "role": "Sala",
+                "desc1": "Confira as unhas e os olhos antes de acreditar na história. Unhas pretas e olhos vermelhos juntos são sinais de alerta."
+            },
+            "rockstar": {
+                "name": "Astro do rock",
+                "role": "Sala",
+                "desc1": "Uma foto escura pode enganar. Confira também as axilas."
+            },
+            "punk": {
+                "name": "Garota punk",
+                "role": "Escritório",
+                "desc1": "Pupilas lentas para reagir e sangramento nas gengivas juntos são sinais suspeitos."
+            },
             "title": "No I'm Not a Human Visitantes - Personagens Convidados",
             "neighbor": {
                 "name": "Vizinho",
                 "role": "Personagem Tutorial (Humano)",
                 "description1": "Homem que é um dos personagens principais em <strong>No I'm Not a Human</strong>. Tem esposa e filha. No primeiro dia, ele vai à casa do personagem principal e avisa que pessoas virão da cidade. Ele serve como tutorial do jogo, aconselhando a não dizer se são humanos ou visitantes.",
-                "description2": "No entanto, ele acaba sendo morto pelos visitantes porque acidentalmente deixa entrar alguns. É uma personalidade que acredita nos outros, não em visitantes, e confiava tanto nos convidados que não conseguiu impedir a entrada dos visitantes. Felizmente, a filha foi enviada primeiro e o salvou, mas com a destruição da casa, estima-se que seu corpo tenha sido queimado. Nosso guia <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> documenta sua trágica história. Saiba mais sobre diferentes <a href=\"/endings\">desfechos da história</a>."
+                "description2": "No entanto, ele acaba sendo morto pelos visitantes porque acidentalmente deixa entrar alguns. É uma personalidade que acredita nos outros, não em visitantes, e confiava tanto nos convidados que não conseguiu impedir a entrada dos visitantes. Felizmente, a filha foi enviada primeiro e o salvou, mas com a destruição da casa, estima-se que seu corpo tenha sido queimado. Nosso guia <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> documenta sua trágica história. Saiba mais sobre diferentes <a href=\"/pt/endings\">desfechos da história</a>."
             },
             "girlNextDoor": {
                 "name": "Garota da Casa ao Lado",
@@ -682,19 +706,19 @@
                 "name": "Varapau",
                 "role": "Primeiro Convidado Fixo (Humano)",
                 "description1": "Exceto pelos vizinhos, um homem muito alto e de membros longos, fixado como o primeiro convidado real em <strong>No I'm Not a Human</strong>. Foi evacuado para um bar e acabou flutuando após ser expulso devido à sua personalidade angular.",
-                "description2": "Se você o enviar, ele ficará na sala de estar. Outros podem apresentar sinais de visitante mesmo sendo reais, mas este homem é confiável, sem sinais de visitante. Durante o progresso, observe o consumo de cerveja do protagonista. Nosso guia <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> confirma que ele é sempre humano. Confira nosso <a href=\"/guides\">guia de identificação</a> para mais detalhes."
+                "description2": "Se você o enviar, ele ficará na sala de estar. Outros podem apresentar sinais de visitante mesmo sendo reais, mas este homem é confiável, sem sinais de visitante. Durante o progresso, observe o consumo de cerveja do protagonista. Nosso guia <span class=\"highlight-text\">\"No I'm Not a Human Visitantes\"</span> confirma que ele é sempre humano. Confira nosso <a href=\"/pt/guides\">guia de identificação</a> para mais detalhes."
             },
             "cashier": {
                 "name": "Caixa",
                 "role": "Segundo Convidado Fixo (Visitante)",
                 "description1": "Exceto pelos vizinhos, uma mulher é fixada como o segundo convidado real, com cabelo curto e desequilíbrio grave no ombro direito. Ela diz estar desempregada, mas já encontrou visitantes antes de chegar aqui. Possui ansiedade severa.",
-                "description2": "Possui dentes muito limpos, que é o primeiro sinal de visitante. Recentemente afirmou ter feito tratamento dentário, mas não lembra quando. É uma visitante definitiva, com todos os sinais de visitante, mas, ao contrário de outros visitantes maliciosos, é muito educada. Quando eliminada, deixará <a href=\"/blog/how-to-know-killed-visitor\">sinais visuais distintos confirmando que era Visitante</a>. Saiba mais sobre <a href=\"/wiki\">características de visitantes</a>."
+                "description2": "Possui dentes muito limpos, que é o primeiro sinal de visitante. Recentemente afirmou ter feito tratamento dentário, mas não lembra quando. É uma visitante definitiva, com todos os sinais de visitante, mas, ao contrário de outros visitantes maliciosos, é muito educada. Quando eliminada, deixará <a href=\"/blog/how-to-know-killed-visitor\">sinais visuais distintos confirmando que era Visitante</a>. Saiba mais sobre <a href=\"/pt/wiki\">características de visitantes</a>."
             },
             "char5": {
                 "name": "Homem do Casaco",
                 "role": "Visitante Misterioso",
-                "desc1": "Um homem vestindo um casaco. O mundo é frio apesar do calor intenso devido ao fenômeno solar. Se você pedir para tirar o casaco, ele recusa. Se você enviá-lo, ficará próximo às pernas do homem na sala de estar.",
-                "desc2": "Diz estar cansado de viver, afirmando que o fim do mundo não é nem feliz nem triste. Também nega perguntas sobre força e relata ferimentos passados causados por pessoas que incomodaram a si e aos outros."
+                "desc1": "Mesmo com o calor, o homem de casaco sente frio. Se o deixar entrar, converse com ele todos os dias para acompanhar a história.",
+                "desc2": "Salve em outro espaço antes de decidir o destino dele. A história continua em Moonshine."
             },
             "char6": {
                 "name": "Viúva",
@@ -718,25 +742,25 @@
                 "name": "Cirurgião",
                 "role": "Médico",
                 "desc1": "Homem idoso, médico em um hospital próximo ao personagem principal. Visitantes fugiram do hospital que virou um caos. Ele encontrou a casa do protagonista e tentou arrombar a porta.",
-                "desc2": "Se permitido entrar, ajuda quem precisar e diz que pode tratar. Se enviado, ficará no armário. Seus olhos são incomuns, com pupilas duplas. Para mais detalhes, visite nossa <a href=\"/\">página principal</a>."
+                "desc2": "Se permitido entrar, ajuda quem precisar e diz que pode tratar. Se enviado, ficará no armário. Seus olhos são incomuns, com pupilas duplas. Para mais detalhes, visite nossa <a href=\"/pt/\">página principal</a>."
             },
             "char10": {
                 "name": "Madame",
                 "role": "Proprietária",
                 "desc1": "Mulher de meia-idade, início dos 50 anos. Gorda, vestindo camisa amarela e saia azul. Se enviada, ficará na biblioteca. Se perguntada sobre quem procura, não encontra ninguém; se perguntada quem é, é proprietária.",
-                "desc2": "Os moradores foram expulsos por agentes da série devido à exposição de seus prédios. Se decidir atirar nela, ela ri antes da morte e diz que será o mesmo. Descubra mais sobre <a href=\"/endings\">destinos dos personagens</a> em diferentes cenários."
+                "desc2": "Os moradores foram expulsos por agentes da série devido à exposição de seus prédios. Se decidir atirar nela, ela ri antes da morte e diz que será o mesmo. Descubra mais sobre <a href=\"/pt/endings\">destinos dos personagens</a> em diferentes cenários."
             },
             "char11": {
                 "name": "Vovó",
                 "role": "Idosa",
                 "desc1": "Mulher idosa e gorda. Caminhou muito enquanto perdia seu histórico de vida e pede para descansar na casa do protagonista. Se enviada, ficará na sala de estar.",
-                "desc2": "Curiosamente, ao verificar suas mãos, ela tem seis dedos. Comparada a outros personagens, suas expressões faciais são mais detalhadas. Se observar atentamente, o rosto parece escorrer. Saiba mais sobre técnicas de <a href=\"/guides\">identificação de personagens</a>."
+                "desc2": "Curiosamente, ao verificar suas mãos, ela tem seis dedos. Comparada a outros personagens, suas expressões faciais são mais detalhadas. Se observar atentamente, o rosto parece escorrer. Saiba mais sobre técnicas de <a href=\"/pt/guides\">identificação de personagens</a>."
             },
             "char12": {
                 "name": "Ermitão / Caçador",
                 "role": "Habitante da Floresta",
                 "desc1": "Homem barbudo vestindo roupa xadrez vermelha. Originalmente morava em uma cabana na floresta próxima aos guardas florestais. Ouviu falar dos visitantes apenas pelo rádio, sem TV.",
-                "desc2": "Se enviado, ficará na cozinha. Cada vez que recebe uma cerveja, conta sua história. Curiosamente, o intruso encontrou um humano quando era humano, mas rejeitou enviar invasores para casa. Encontre análise completa em nosso <a href=\"/wiki\">banco de dados de personagens</a>."
+                "desc2": "Se enviado, ficará na cozinha. Cada vez que recebe uma cerveja, conta sua história. Curiosamente, o intruso encontrou um humano quando era humano, mas rejeitou enviar invasores para casa. Encontre análise completa em nosso <a href=\"/pt/wiki\">banco de dados de personagens</a>."
             },
             "char13": {
                 "name": "Homem de Terno",
@@ -754,7 +778,7 @@
                 "name": "Irmãs",
                 "role": "Irmãs Gêmeas",
                 "desc1": "Duas irmãs gêmeas. Pedem ajuda após a morte dos pais. Se enviadas, ficarão na sala de estar. Embora venham juntas, visitantes devem ser testados separadamente.",
-                "desc2": "Se você matar uma das irmãs, a restante se transforma em um espírito choroso. A partir desse ponto, é impossível conversar ou cooperar na investigação; só é possível matar ou deixá-la sozinha. Explore mais sobre <a href=\"/endings\">consequências da história</a>."
+                "desc2": "Se você matar uma das irmãs, a restante se transforma em um espírito choroso. A partir desse ponto, é impossível conversar ou cooperar na investigação; só é possível matar ou deixá-la sozinha. Explore mais sobre <a href=\"/pt/endings\">consequências da história</a>."
             },
             "char16": {
                 "name": "Homem Irritado",
@@ -765,7 +789,7 @@
             "char17": {
                 "name": "Filho",
                 "role": "Jovem Perdido",
-                "desc1": "Jovem procurando um amigo desaparecido. Ignora completamente a situação externa; a maioria das conversas está relacionada aos pais e é bastante inquietante. Se enviado, ficará na sala de estar. Experimente o jogo completo <a href=\"/download\">baixando agora</a>."
+                "desc1": "Jovem procurando um amigo desaparecido. Ignora completamente a situação externa; a maioria das conversas está relacionada aos pais e é bastante inquietante. Se enviado, ficará na sala de estar. Experimente o jogo completo <a href=\"/pt/download\">baixando agora</a>."
             },
             "char18": {
                 "name": "Mulher Gato",
@@ -799,8 +823,8 @@
             "char23": {
                 "name": "Crentes da Morte",
                 "role": "Membros de Culto",
-                "desc1": "Três crentes que adoram a morte. Se enviados, ficarão na biblioteca. Este evento é forçado a ocorrer na 8ª noite; convidados na mesma área dos crentes são automaticamente expulsos.",
-                "desc2": "No centro do xintoísmo, é um dos poucos personagens com local dedicado."
+                "desc1": "Os três seguidores ficam juntos na biblioteca.",
+                "desc2": "Desde Moonshine, você pode recusar a entrada dos três seguidores quando o líder da seita chegar."
             },
             "char24": {
                 "name": "Demônio",
@@ -965,8 +989,8 @@
             "char6": {
                 "name": "Apóstolo",
                 "role": "Líder de Culto da Morte",
-                "desc1": "Socialista que adora a 'morte'. Visita a casa do protagonista, diz palavras estranhas e confia à força três crentes. Três dias depois, se um deles morrer ou sair de casa, culpa o protagonista e vai embora.",
-                "desc2": "Se os três estiverem vivos, sugere que participarão de sua consciência, e a 'morte' purificará nossos pecados! Isso leva ao final."
+                "desc1": "Para o final da seita, deixe os três entrarem e mantenha todos vivos até o líder voltar.",
+                "desc2": "Aceite o convite para entrar na seita. Se faltar um único seguidor, esse caminho se fecha."
             },
             "char7": {
                 "name": "Roobi Boy (Menino Amarelo)",
@@ -1003,95 +1027,102 @@
             "title": "<span class=\"highlight\">No I'm Not a Human - Download PC</span>",
             "subtitle": "Baixe a experiência de horror psicológico e comece sua jornada pelo desconhecido",
             "description1": "Experimente o mundo arrepiante de <strong>No I'm Not a Human</strong> - uma visual novel de horror psicológico em primeira pessoa que testará seus instintos de sobrevivência e desafiará sua percepção da realidade. Prepare-se para <strong>No I'm Not a Human download PC</strong> e mergulhe nesta aterrorizante experiência de sobrevivência.",
-            "description2": "Baixe agora e descubra em quem você pode confiar neste jogo aterrorizante, onde os visitantes podem não ser o que parecem. Para instruções e requisitos do <strong>No I'm Not a Human download PC</strong>, consulte as especificações do sistema abaixo. Para mais informações sobre o jogo, visite nossa <a href=\"/\">página inicial</a>."
+            "description2": "Baixe agora e descubra em quem você pode confiar neste jogo aterrorizante, onde os visitantes podem não ser o que parecem. Para instruções e requisitos do <strong>No I'm Not a Human download PC</strong>, consulte as especificações do sistema abaixo. Para mais informações sobre o jogo, visite nossa <a href=\"/pt/\">página inicial</a>."
         },
         "requirements": {
             "title": "Requisitos do Sistema de No I'm Not a Human",
-            "description": "Confirme se a configuração do seu computador atende aos requisitos do jogo e obtenha a melhor experiência. Saiba mais sobre o jogo em nossos <a href=\"/guides\">guias completos</a>.",
+            "description": "Confirme se a configuração do seu computador atende aos requisitos do jogo e obtenha a melhor experiência. Saiba mais sobre o jogo em nossos <a href=\"/pt/guides\">guias completos</a>.",
             "minimum": {
                 "title": "Requisitos Mínimos",
-                "os": "Windows 7/8/10/11 (64-bit)",
-                "processor": "Intel Core i3-2100 / AMD FX-6100",
-                "memory": "4 GB RAM",
-                "graphics": "Placa de vídeo compatível com DirectX 11",
-                "directx": "Versão 11",
-                "storage": "2 GB de espaço disponível",
-                "sound": "Placa de som compatível com DirectX"
+                "os": "Windows 10",
+                "processor": "Intel Core i5",
+                "memory": "2 GB RAM",
+                "graphics": "GTX 960"
             },
             "recommended": {
                 "title": "Requisitos Recomendados",
-                "os": "Windows 10/11 (64-bit)",
-                "processor": "Intel Core i5-4590 / AMD FX-8350",
-                "memory": "8 GB RAM",
-                "graphics": "NVIDIA GTX 960 / AMD R9 280",
-                "directx": "Versão 11",
-                "storage": "4 GB de espaço disponível",
-                "sound": "Placa de som dedicada (recomendada)"
+                "os": "Windows 10",
+                "processor": "Intel Core i5",
+                "memory": "2 GB RAM",
+                "graphics": "GTX 960"
             },
             "labels": {
                 "os": "Sistema Operacional:",
                 "processor": "Processador:",
                 "memory": "Memória:",
-                "graphics": "Placa de Vídeo:",
-                "directx": "DirectX:",
-                "storage": "Armazenamento:",
-                "sound": "Placa de Som:"
+                "graphics": "Placa de Vídeo:"
             }
         },
         "compatibility": {
             "title": "Compatibilidade de Plataforma",
             "windows": {
                 "name": "Windows",
-                "description": "Suporte nativo, melhor plataforma para jogar. Confira nosso <a href=\"/visitors\">banco de dados de personagens</a> para informações detalhadas.",
-                "supported": "Windows 7 ou superior",
-                "recommended": "Windows 10/11"
+                "description": "Suporte nativo, melhor plataforma para jogar. Confira nosso <a href=\"/pt/visitors\">banco de dados de personagens</a> para informações detalhadas.",
+                "supported": "Windows 10",
+                "recommended": "Windows 10"
             },
             "linux": {
                 "name": "Linux",
-                "description": "Roda através da camada de compatibilidade Proton com bom desempenho. Descubra todos os <a href=\"/endings\">finales possíveis</a> do jogo.",
-                "proton": "7.0 ou superior",
-                "distributions": "Ubuntu, Fedora, Arch"
+                "description": "A Steam lista a versão para Windows e não especifica uma versão do Proton para Linux."
             },
             "steamDeck": {
                 "name": "Steam Deck",
-                "description": "Verificado, suporta gameplay em modo portátil. Explore nossa <a href=\"/wiki\">enciclopédia completa do jogo</a>.",
+                "description": "Verificado, suporta gameplay em modo portátil. Explore nossa <a href=\"/pt/wiki\">enciclopédia completa do jogo</a>.",
                 "status": "Verificado para Steam Deck",
                 "controls": "Tela sensível ao toque + Gamepad"
             },
             "labels": {
                 "supported": "Versões Suportadas:",
                 "recommended": "Recomendado:",
-                "proton": "Proton Recomendado:",
-                "distributions": "Distribuições:",
                 "status": "Status:",
                 "controls": "Controles:"
             }
         },
         "languages": {
             "title": "Suporte a Idiomas",
-            "description": "O jogo suporta múltiplos idiomas para jogadores de todo o mundo. Para informações detalhadas sobre idiomas, visite nossa <a href=\"/\">página principal</a>.",
+            "description": "A Steam lista 18 idiomas para interface e legendas. Nenhum tem indicação de dublagem completa.",
             "tableHeaders": {
                 "language": "Idioma",
                 "interface": "Interface",
                 "audio": "Áudio Completo",
                 "subtitles": "Legendas"
-            }
+            },
+            "names": [
+                "inglês",
+                "russo",
+                "francês",
+                "alemão",
+                "espanhol (Espanha)",
+                "espanhol (América Latina)",
+                "japonês",
+                "coreano",
+                "português (Brasil)",
+                "português (Portugal)",
+                "chinês (simplificado)",
+                "chinês (tradicional)",
+                "árabe",
+                "ucraniano",
+                "italiano",
+                "polonês",
+                "turco",
+                "vietnamita"
+            ]
         },
         "gameInfo": {
             "title": "Informações do Jogo",
-            "description": "Informações essenciais sobre o jogo. Saiba mais sobre a mecânica em nossos <a href=\"/guides\">guias de estratégia</a>.",
+            "description": "Informações essenciais sobre o jogo. Saiba mais sobre a mecânica em nossos <a href=\"/pt/guides\">guias de estratégia</a>.",
             "basicInfo": {
                 "title": "Informações Básicas",
-                "name": "Procurando o Pseudo-Humano (No I'm Not a Human)",
+                "name": "No, I'm not a Human",
                 "genre": "Indie, Simulação",
-                "developer": "Trioskaz - Saiba mais sobre a <a href=\"/wiki\">história do desenvolvimento</a>",
+                "developer": "Trioskaz - Saiba mais sobre a <a href=\"/pt/wiki\">história do desenvolvimento</a>",
                 "publisher": "CRITICAL REFLEX",
                 "series": "CRITICAL REFLEX",
-                "releaseDate": "15 de setembro de 2025 - Descubra os <a href=\"/endings\">desfechos da história</a>"
+                "releaseDate": "15 de setembro de 2025 - Descubra os <a href=\"/pt/endings\">desfechos da história</a>"
             },
             "download": {
                 "title": "No I'm Not a Human Download PC",
-                "description": "Pronto para começar sua jornada de sobrevivência? <strong>No I'm Not a Human download PC</strong> já está disponível no Steam. Confira nosso <a href=\"/visitors\">guia de personagens</a> antes de começar.",
+                "description": "Pronto para começar sua jornada de sobrevivência? <strong>No I'm Not a Human download PC</strong> já está disponível no Steam. Confira nosso <a href=\"/pt/visitors\">guia de personagens</a> antes de começar.",
                 "steamButton": "Baixar no Steam"
             },
             "labels": {
@@ -1109,33 +1140,34 @@
             "title": "No I'm Not a Human Wiki - Enciclopédia Completa do Jogo",
             "subtitle": "Domine a experiência de horror psicológico com nossa abrangente <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span>",
             "description1": "<strong>No, I'm not a Human</strong> é uma visual novel de horror em primeira pessoa desenvolvida pelo estúdio russo <strong>Trioskaz</strong> e publicada pela <strong>Critical Reflex</strong>. Foi lançada no Steam em <strong>15 de setembro de 2025</strong> exclusivamente para Windows. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> oferece cobertura completa desta experiência aterrorizante. A versão demo foi publicada em <strong>9 de junho de 2025</strong> no Steam.",
-            "description2": "O jogo se passa em um mundo onde a atividade solar está aumentando drasticamente, provocando aquecimento global catastrófico. O jogador assume o papel de um protagonista masculino sem nome que vive em uma casa nos arredores de uma cidade. Todas as noites, pessoas batem à porta pedindo abrigo do calor do dia, e o jogador deve decidir se as permite entrar. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> cobre todos os aspectos deste pesadelo de sobrevivência. Para mais informações sobre o jogo, visite nossa <a href=\"/\">página inicial</a>."
+            "description2": "O jogo se passa em um mundo onde a atividade solar está aumentando drasticamente, provocando aquecimento global catastrófico. O jogador assume o papel de um protagonista masculino sem nome que vive em uma casa nos arredores de uma cidade. Todas as noites, pessoas batem à porta pedindo abrigo do calor do dia, e o jogador deve decidir se as permite entrar. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> cobre todos os aspectos deste pesadelo de sobrevivência. Para mais informações sobre o jogo, visite nossa <a href=\"/pt/\">página inicial</a>."
         },
         "gameplay": {
             "title": "Jogabilidade de No I'm Not a Human",
             "coreMechanics": {
                 "title": "Mecânicas Centrais",
                 "description1": "<strong>No I'm Not a Human</strong> combina elementos gráficos 2D e 3D. Durante o dia, o jogador pode conversar com os hóspedes da casa e examiná-los em busca de sinais que indiquem se são humanos ou Visitantes. Uma nova característica física que ajuda a identificar Visitantes é revelada a cada dia através de transmissões de TV. Essas características são geralmente circunstanciais, incluindo dentes perfeitos, unhas sujas e olhos vermelhos.",
-                "description2": "Visitantes podem não exibir todas as características, humanos podem exibir algumas delas, e os hóspedes nem sempre consentem em ser examinados. Existem também outros tipos de pessoas que visitam à noite, como o \"Intruder\" (mostrado na arte principal do jogo), que forçará sua entrada se o jogador estiver sozinho; um funcionário do governo que exige que um hóspede aleatório seja entregue temporariamente para testes de Visitantes; um vigilante armado que exigirá examinar o jogador; e membros de um culto do fim do mundo procurados pelo governo. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> cobre todas essas interações complexas. Confira nossos <a href=\"/guides\">guias de estratégia</a> para dicas detalhadas de jogabilidade."
+                "description2": "Visitantes podem não exibir todas as características, humanos podem exibir algumas delas, e os hóspedes nem sempre consentem em ser examinados. Existem também outros tipos de pessoas que visitam à noite, como o \"Intruder\" (mostrado na arte principal do jogo), que forçará sua entrada se o jogador estiver sozinho; um funcionário do governo que exige que um hóspede aleatório seja entregue temporariamente para testes de Visitantes; um vigilante armado que exigirá examinar o jogador; e membros de um culto do fim do mundo procurados pelo governo. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> cobre todas essas interações complexas. Confira nossos <a href=\"/pt/guides\">guias de estratégia</a> para dicas detalhadas de jogabilidade."
             },
             "energySystem": {
                 "title": "Sistema de Gestão de Energia",
                 "description1": "Em <strong>No I'm Not a Human</strong>, o jogador possui uma quantidade limitada de \"energia\" por dia, e para encerrar a fase do dia, todos os pontos de energia devem ser gastos. Isso pode ser feito examinando partes do corpo dos hóspedes em busca de características de Visitantes ou bebendo cerveja para passar o tempo. Se houver muitos hóspedes na casa, o jogador pode não conseguir examiná-los todos diariamente.",
-                "description2": "Após cada exame, o jogador pode matar o hóspede com uma espingarda ou ouvi-lo explicar por que apresenta um traço de Visitante. Não há consequências diretas por matar um humano por engano. No entanto, se houver Visitantes na casa que não forem mortos, eles matarão hóspedes humanos aleatórios enquanto o jogador dorme. Aprenda <a href=\"/blog/how-to-know-killed-visitor\">como identificar se você matou um Visitante ou humano</a> com base em pistas visuais. Nossa abrangente <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> fornece estratégias detalhadas de gestão de energia. Saiba mais sobre técnicas de <a href=\"/visitors\">identificação de Visitantes</a>."
-            }
+                "description2": "Após cada exame, o jogador pode matar o hóspede com uma espingarda ou ouvi-lo explicar por que apresenta um traço de Visitante. Não há consequências diretas por matar um humano por engano. No entanto, se houver Visitantes na casa que não forem mortos, eles matarão hóspedes humanos aleatórios enquanto o jogador dorme. Aprenda <a href=\"/blog/how-to-know-killed-visitor\">como identificar se você matou um Visitante ou humano</a> com base em pistas visuais. Nossa abrangente <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> fornece estratégias detalhadas de gestão de energia. Saiba mais sobre técnicas de <a href=\"/pt/visitors\">identificação de Visitantes</a>."
+            },
+            "moonshine": "Moonshine traz três finais. Ganhe um alambique no quiz da TV para destilar bebida de batata no porão. <a href=\"/pt/guides#moonshine\">Quiz da TV e destilação</a>"
         },
         "plot": {
             "title": "Enredo de No I'm Not a Human",
             "solarCatastrophe": {
                 "title": "A Catástrofe Solar",
                 "description1": "Em <strong>No I'm Not a Human</strong>, um aumento súbito e rápido da atividade solar afeta a Terra com luz cegante e calor insuportável durante o dia. À medida que as temperaturas continuam a subir e atingirão níveis letais, as autoridades (FEMA na tradução inglesa, EMERCOM no script russo original) alertam os cidadãos para permanecerem em casa durante o dia, adotando um estilo de vida noturno.",
-                "description2": "Durante a noite, as pessoas encontram os misteriosos e hostis \"Visitantes\", que se disfarçam de humanos e supostamente emergem do subsolo para ganhar a confiança das vítimas e matá-las. Os Visitantes têm diferenças físicas que os distinguem de humanos reais, e as autoridades informam a população sobre esses sinais através de transmissões de notícias. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> explora este mundo aterrorizante em detalhes. Descubra todos os <a href=\"/endings\">finales possíveis</a> do jogo."
+                "description2": "Durante a noite, as pessoas encontram os misteriosos e hostis \"Visitantes\", que se disfarçam de humanos e supostamente emergem do subsolo para ganhar a confiança das vítimas e matá-las. Os Visitantes têm diferenças físicas que os distinguem de humanos reais, e as autoridades informam a população sobre esses sinais através de transmissões de notícias. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> explora este mundo aterrorizante em detalhes. Descubra todos os <a href=\"/pt/endings\">finales possíveis</a> do jogo."
             },
             "protagonistJourney": {
                 "title": "A Jornada do Protagonista",
-                "description1": "O protagonista, um solitário que evitava o exterior anos antes da crise, é visitado por seu vizinho e alertado a tomar precauções, especialmente permitindo que pessoas que precisam de abrigo do calor do dia fiquem em sua casa, pois os Visitantes atacam grupos de humanos. Descubra estratégias detalhadas de <a href=\"/guides\">sobrevivência</a> para gerenciar os hóspedes.",
+                "description1": "O protagonista, um solitário que evitava o exterior anos antes da crise, é visitado por seu vizinho e alertado a tomar precauções, especialmente permitindo que pessoas que precisam de abrigo do calor do dia fiquem em sua casa, pois os Visitantes atacam grupos de humanos. Descubra estratégias detalhadas de <a href=\"/pt/guides\">sobrevivência</a> para gerenciar os hóspedes.",
                 "description2": "Com o tempo, a catástrofe solar piora e a sociedade entra em colapso. Incêndios florestais devastam o interior, Visitantes matam patrulhas policiais e militares, cidades são isoladas, hospitais fecham, lei marcial é implementada e ocorrem distúrbios anti-governo. Eventualmente, o calor torna perigoso sair de casa mesmo à noite.",
-                "description3": "Existem múltiplos finais baseados nas escolhas e interações do protagonista até aquele momento. Em um desses finais, o protagonista decide que é perigoso permanecer na superfície e, junto com os moradores da casa, vai para o subsolo, isolando-se completamente do mundo exterior. Para detalhes completos do jogo, visite nossa <a href=\"/\">página principal</a>."
+                "description3": "Existem múltiplos finais baseados nas escolhas e interações do protagonista até aquele momento. Em um desses finais, o protagonista decide que é perigoso permanecer na superfície e, junto com os moradores da casa, vai para o subsolo, isolando-se completamente do mundo exterior. Para detalhes completos do jogo, visite nossa <a href=\"/pt/\">página principal</a>."
             }
         },
         "characters": {
@@ -1147,7 +1179,7 @@
                 "youngSurvivor": "<strong>Jovem Sobrevivente</strong> - Sempre humano confirmado, seguro admitir sem exame",
                 "scarredVeteran": "<strong>Veterano Marcado</strong> - Sempre humano confirmado, seguro admitir sem exame",
                 "grievingMother": "<strong>Mãe Enlutada</strong> - Sempre humano confirmado, seguro admitir sem exame",
-                "footer": "Para uma lista completa de personagens e seus perfis detalhados, visite nosso <a href=\"/visitors\">banco de dados de visitantes</a>."
+                "footer": "Para uma lista completa de personagens e seus perfis detalhados, visite nosso <a href=\"/pt/visitors\">banco de dados de visitantes</a>."
             },
             "confirmedThreats": {
                 "title": "Ameaças Confirmadas",
@@ -1163,7 +1195,7 @@
                 "governmentWorker": "<strong>Funcionário do Governo</strong> - Exige que um hóspede aleatório seja entregue temporariamente para testes de Visitante",
                 "armedVigilante": "<strong>Vigilante Armado</strong> - Exigirá examinar o jogador em busca de sinais de Visitante. Pode ser perigoso",
                 "doomCult": "<strong>Membros do Culto do Fim do Mundo</strong> - Procurados pelo governo, podem ter sua própria agenda",
-                "footer": "Para análise completa dos personagens, confira nossos <a href=\"/visitors\">perfis detalhados de visitantes</a>."
+                "footer": "Para análise completa dos personagens, confira nossos <a href=\"/pt/visitors\">perfis detalhados de visitantes</a>."
             },
             "visitorTraits": {
                 "title": "Características de Identificação de Visitantes",
@@ -1172,7 +1204,7 @@
                 "dirtyNails": "<strong>Unhas Sujas/Negras</strong> - Unhas anormalmente sujas ou enegrecidas, contrastando com aparência limpa. Podem aparecer erupções na pele",
                 "bloodshotEyes": "<strong>Olhos Vermelhos</strong> - Olhos intensamente vermelhos, mais graves que cansaço ou estresse normal. Pupilas se movem rapidamente",
                 "hairlessArmpits": "<strong>Axilas Sem Pelo</strong> - Visitantes não possuem pelos nas axilas, verificado durante exames físicos. Podem existir pelos, mas mofo pode aparecer",
-                "warning": "<strong>Importante:</strong> Em <strong>No I'm Not a Human</strong>, Visitantes podem não exibir todas as características, e humanos podem exibir algumas. É necessário pelo menos <strong>DOIS</strong> traços confirmados para identificar com segurança um Visitante - nunca confie em apenas um sinal. Nossa abrangente <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> fornece estratégias detalhadas de identificação. Encontre mais dicas de sobrevivência em nossos <a href=\"/guides\">guias completos</a>."
+                "warning": "<strong>Importante:</strong> Em <strong>No I'm Not a Human</strong>, Visitantes podem não exibir todas as características, e humanos podem exibir algumas. É necessário pelo menos <strong>DOIS</strong> traços confirmados para identificar com segurança um Visitante - nunca confie em apenas um sinal. Nossa abrangente <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> fornece estratégias detalhadas de identificação. Encontre mais dicas de sobrevivência em nossos <a href=\"/pt/guides\">guias completos</a>."
             }
         },
         "development": {
@@ -1182,7 +1214,7 @@
                 "description1": "Um protótipo de <strong>No, I'm not a Human</strong> estreou em <strong>Violent Horror Stories: Anthology</strong>, uma coleção de quatro jogos de terror curtos desenvolvidos por quatro estúdios diferentes, lançada no Steam em <strong>6 de agosto de 2024</strong>. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> documenta toda essa jornada.",
                 "description2": "O estúdio Trioskaz anunciou em <strong>4 de setembro de 2024</strong> que criaria uma \"versão expandida\" do jogo com personagens, eventos e mecânicas adicionais.",
                 "description3": "Em <strong>31 de outubro de 2024</strong>, um desenvolvedor postou na comunidade Steam \"No, I'm not a Human ARG!\". Ao interpretar, o site relevante aparece. Você pode assistir ao vídeo conversando com moradores e resolvendo pistas.",
-                "description4": "Uma demo do jogo expandido <strong>No I'm Not a Human</strong> foi lançada em <strong>9 de junho de 2025</strong> no Steam. Até <strong>16 de junho de 2025</strong>, o jogo já havia sido adicionado à wishlist por mais de <strong>500.000 usuários</strong> no Steam. Nossa completa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> cobre todos os marcos de desenvolvimento. <a href=\"/download\">Baixe o jogo</a> e comece sua jornada de sobrevivência hoje."
+                "description4": "Uma demo do jogo expandido <strong>No I'm Not a Human</strong> foi lançada em <strong>9 de junho de 2025</strong> no Steam. Até <strong>16 de junho de 2025</strong>, o jogo já havia sido adicionado à wishlist por mais de <strong>500.000 usuários</strong> no Steam. Nossa completa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> cobre todos os marcos de desenvolvimento. <a href=\"/pt/download\">Baixe o jogo</a> e comece sua jornada de sobrevivência hoje."
             }
         },
         "reception": {
@@ -1190,14 +1222,14 @@
             "criticalAcclaim": {
                 "title": "Apreciação Crítica e Engajamento dos Jogadores",
                 "description1": "<strong>No, I'm not a Human</strong> foi descrito como \"repleto de sentimentos de medo e paranoia\", com uma \"estética surreal e estilizada\" e causando reflexão sobre a moralidade das próprias ações. O jogo também foi comparado a <strong>Papers, Please</strong> por diversos jornalistas devido à complexidade moral e mecânicas de decisão. Nossa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> compila todos os insights críticos.",
-                "description2": "O design de horror atmosférico de <strong>No I'm Not a Human</strong> foi elogiado por criar sentimentos genuínos de medo e paranoia. Críticos observaram como o jogo força decisões morais difíceis, questionando as ações do jogador e criando uma experiência única de horror psicológico. Saiba mais sobre os <a href=\"/endings\">desfechos narrativos</a> do jogo.",
-                "description3": "A estética surreal e estilizada de <strong>No I'm Not a Human</strong> foi amplamente apreciada por sua abordagem única ao visual de horror, e a comparação com Papers, Please destacou a inovação do jogo em gameplay baseado em decisões. Nossa completa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> analisa todas as perspectivas críticas. Explore mais conteúdo em nossa <a href=\"/\">página inicial</a>."
+                "description2": "O design de horror atmosférico de <strong>No I'm Not a Human</strong> foi elogiado por criar sentimentos genuínos de medo e paranoia. Críticos observaram como o jogo força decisões morais difíceis, questionando as ações do jogador e criando uma experiência única de horror psicológico. Saiba mais sobre os <a href=\"/pt/endings\">desfechos narrativos</a> do jogo.",
+                "description3": "A estética surreal e estilizada de <strong>No I'm Not a Human</strong> foi amplamente apreciada por sua abordagem única ao visual de horror, e a comparação com Papers, Please destacou a inovação do jogo em gameplay baseado em decisões. Nossa completa <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> analisa todas as perspectivas críticas. Explore mais conteúdo em nossa <a href=\"/pt/\">página inicial</a>."
             },
             "communityCreations": {
                 "title": "Criações Comunitárias e Experiências No I'm Not a Human Roblox",
                 "description1": "A comunidade <strong>No I'm Not a Human</strong> estendeu a atmosfera de horror única do jogo além do lançamento original, criando várias experiências e adaptações criadas por fãs. Entre essas expressões criativas, as experiências <strong>No I'm Not a Human Roblox</strong> ganharam popularidade significativa, permitindo que os jogadores explorem os temas de horror psicológico em um novo formato interativo.",
                 "description2": "Estes jogos e experiências <strong>No I'm Not a Human Roblox</strong> capturam a essência das mecânicas de identificação de visitantes do jogo original, elementos de horror de sobrevivência e desafios de tomada de decisão moral. Os jogadores podem experimentar o gameplay baseado em paranoia em um ambiente multijogador, compartilhando a experiência aterrorizante com amigos enquanto enfrentam as mesmas decisões difíceis sobre em quem confiar.",
-                "description3": "As criações comunitárias <strong>No I'm Not a Human Roblox</strong> demonstram o impacto duradouro do jogo e o engajamento criativo de sua base de fãs. Essas experiências servem como testemunho de como as mecânicas centrais do jogo se traduzem através de diferentes plataformas, mantendo a tensão psicológica e a complexidade moral que fazem de <strong>No I'm Not a Human</strong> uma experiência de horror tão convincente. Saiba mais sobre os <a href=\"/visitors\">personagens</a> e <a href=\"/guides\">mecânicas de jogo</a> do jogo original que inspiraram essas criações comunitárias."
+                "description3": "As criações comunitárias <strong>No I'm Not a Human Roblox</strong> demonstram o impacto duradouro do jogo e o engajamento criativo de sua base de fãs. Essas experiências servem como testemunho de como as mecânicas centrais do jogo se traduzem através de diferentes plataformas, mantendo a tensão psicológica e a complexidade moral que fazem de <strong>No I'm Not a Human</strong> uma experiência de horror tão convincente. Saiba mais sobre os <a href=\"/pt/visitors\">personagens</a> e <a href=\"/pt/guides\">mecânicas de jogo</a> do jogo original que inspiraram essas criações comunitárias."
             }
         }
     },
@@ -1217,8 +1249,8 @@
         "whatWeOffer": {
             "title": "O Que Oferecemos",
             "item1": "<strong>Guias Abrangentes:</strong> Walkthroughs detalhados e estratégias para ajudar os jogadores a navegar pelo mundo paranoico de No I'm Not a Human.",
-            "item2": "<strong>Banco de Dados de Personagens:</strong> Informações completas sobre todos os 56 personagens e visitantes que você pode encontrar.",
-            "item3": "<strong>Análise de Finais:</strong> Descrição detalhada de todos os 6 finais possíveis e como alcançá-los.",
+            "item2": "<a href=\"/pt/visitors\">Visitantes</a> — Conheça as pessoas e os grupos que batem à porta e as escolhas que mudam o destino deles.",
+            "item3": "<a href=\"/pt/endings\">Guia de finais</a> — Antes de jogar de novo, compare quem precisa ficar e quais decisões abrem cada caminho.",
             "item4": "<strong>Últimas Atualizações:</strong> Conteúdo atualizado regularmente para garantir relevância e precisão com as atualizações do jogo.",
             "item5": "<strong>Recursos da Comunidade:</strong> Um hub para colaboração, compartilhamento de conhecimento e interação significativa entre os jogadores.",
             "item6": "<strong>Recursos Especiais:</strong> Insights exclusivos, ferramentas e conteúdo selecionado para nosso público."
@@ -1399,5 +1431,57 @@
         "legalAbout": "Sobre Nós",
         "legalContact": "Contato",
         "disclaimer": "iamnotahuman.org não é afiliado, endossado ou ligado ao original ou aos seus editores. Este é um site de fãs independente criado apenas para fins informativos. Todas as marcas registadas e direitos de autor pertencem aos seus respetivos proprietários."
+    },
+    "fieldGuide": {
+        "title": "Guia de Moonshine",
+        "quiz": "Respostas do quiz da TV",
+        "intro": "Ganhe o alambique em três ligações, prepare sua primeira bebida e descubra os três finais de Moonshine em No I'm Not a Human.",
+        "day": "Dia",
+        "first": "Anote o número do anúncio do concurso na TV e ligue no mesmo dia.",
+        "second": "Assista à próxima transmissão antes de ligar. Lembre-se do relógio na abertura.",
+        "third": "Ligue após a última transmissão e ouça a confirmação da entrega.",
+        "lonely": "Todos se sentem sozinhos",
+        "virus": "Um vírus",
+        "reveal": "Ver resposta",
+        "recipe": "Receita da bebida",
+        "potato": "Batata",
+        "sugar": "Açúcar",
+        "yeast": "Fermento",
+        "brew": "Depois da entrega, desça ao porão e coloque os ingredientes no alambique nesta ordem. Anote o dia e confira a geladeira cerca de dois dias depois.",
+        "endings": "Três novos finais",
+        "community": "Guia da comunidade · Spoilers",
+        "fix": "Uma ligação na última rodada já não basta. Se receber outro alambique ou a tela ficar preta no final, confira se instalou a versão 1.4.11.",
+        "daily": "Guia dia a dia",
+        "search": "Buscar por nome ou função",
+        "all": "Todos",
+        "human": "Humano",
+        "visitor": "Visitante",
+        "random": "Aleatório",
+        "unknown": "Não confirmado",
+        "reset": "Redefinir",
+        "empty": "Nenhum personagem encontrado",
+        "save": "Local dos arquivos salvos",
+        "path": "No Windows, abra a pasta de instalação do Steam. Substitua <ID> pelo nome da pasta numérica da sua conta.",
+        "backup": "Feche o jogo e faça uma cópia da pasta remote inteira. Guarde os arquivos atuais separadamente antes de restaurar. No Steam Deck, confira a sincronização na nuvem e o progresso anterior antes de salvar outra partida.",
+        "night": "Noite",
+        "details": "Ficha do personagem",
+        "caution": "Dados da comunidade. As datas podem variar. Os casos sem confirmação incluem personagens da trama.",
+        "done": "Concluído",
+        "days": [
+            "Conheça a filha do vizinho. Fique de olho na caixa se quiser o final dela.",
+            "Veja as notícias e guarde energia para outro sinal.",
+            "Fale com o homem de casaco. Evite ficar a sós quando o Visitante Pálido chegar.",
+            "Anote quem a FEMA levar.",
+            "Compare as auras com os sinais físicos. Mantenha o professor para a menina.",
+            "Confira os suprimentos e reserve batatas.",
+            "Pergunte ao bombeiro sobre o aviso da FEMA. Queimaduras por si só não provam nada.",
+            "Receba os três seguidores para o final da seita. Recusar fecha a rota.",
+            "Conte os sobreviventes e vá ao porão após a entrega.",
+            "Proteja os hóspedes essenciais da FEMA e confira a data de preparo.",
+            "Quando o líder voltar, conte os três seguidores antes de aceitar.",
+            "Conclua os diálogos antes de escolher a rota. Confira a geladeira.",
+            "Conte humanos e Visitantes. Terminar a sós pode mudar o final.",
+            "Se chegar ao bloqueio final, feche as janelas com tábuas e confira o desfecho."
+        ]
     }
 }

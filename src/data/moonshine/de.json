@@ -1,0 +1,54 @@
+{
+  "plan": "Vor dem ersten Anruf",
+  "before": "Plane für die erste Flasche eine Partie über Tag 8 hinaus. Das Ende der Kassiererin kann schon vor der letzten Sendung eintreten. Speichere vor ihrer Entscheidung separat.",
+  "questions": [
+    "Was verbindet die Opfer des Mörders?",
+    "Wann kam der erste große Energieschub?",
+    "Was sind die Besucher laut Sendung?"
+  ],
+  "phone": "Sieh dir an jedem Spieltag mit Quiz erst die Werbung an, auch wenn du die Nummer kennst. Ruf danach vom Haustelefon an. Nutze die Tage dazwischen für Gespräche.",
+  "delivery": "Von der Lieferung bis zum Kühlschrank",
+  "arrival": "Warte nach der dritten Antwort auf die Gewinnbestätigung und die Lieferung an der Tür. Schau danach im Keller nach, bevor du Vorräte bestellst.",
+  "start": "Lies den Zettel am Gerät. Klicke jede Zutat der Reihe nach einmal an und starte dann die Brennblase per Klick. Verschwinden die Zutaten sofort, prüfe die Reihenfolge.",
+  "started": "Starttag der Brennblase",
+  "ready": "Kühlschrank prüfen um",
+  "wait": "Rechne ab dem Einschalten mit etwa zwei Spieltagen. Der Liefertag zählt nur bei sofortigem Start.",
+  "achievements": "Steam-Erfolge",
+  "winner": "Gewinne alle drei Runden und nimm den Preis an. Prüfe bei der Lieferung, ob der Erfolg erscheint.",
+  "bottle": "Hol die erste Flasche ab. Spieler berichten, dass der Erfolg schon vor dem Trinken erscheint.",
+  "checkpoints": "Wichtige Entscheidungen",
+  "routes": {
+    "void": [
+      "Lass ihn in Nacht 3 herein. Sprich an den Tagen 4–7 täglich im Wohnzimmer mit ihm. Verschone ihn, wenn er beim vierten Gespräch den Mantel öffnet.",
+      "Frag an Tag 8 nach seinen Forderungen und übergib die Leichen vor dem Schlafen. Halte bis Nacht 9 einen Menschen am Leben. Schütze ihn vor dem Vigilanten und stell dich dem Test."
+    ],
+    "house": [
+      "Nimm in Nacht 4 das Mädchen und in Nacht 5 die Lehrkraft auf. Sprich ab Tag 5 täglich mit dem Mädchen und ab Tag 6 mit beiden. Speichere vor dem FEMA-Besuch.",
+      "Sprich an Tag 8 zuerst mit dem Mädchen. Überrede die Lehrkraft zu bleiben und überbringe dem Mädchen vor dem Schlafen die Nachricht."
+    ],
+    "love": [
+      "Nimm die Kassiererin in Nacht 1 auf. Sprich an den Tagen 2–6 täglich im Lager mit ihr. Verschone sie nach dem Geständnis und achte auf ihre Hinweise zu deinem Aussehen.",
+      "Prüfe im Badspiegel weiße Zähne, rote Augen, schmutzige Nägel und Pilz unter den Achseln. Folge tagsüber im Kellertunnel der linken Wand bis zur Hand im Fels."
+    ]
+  },
+  "help": "Häufige Probleme",
+  "faq": [
+    {
+      "question": "Der Moderator sagt, ich sei raus. Neu anfangen?",
+      "answer": "Prüfe den Tag. Manche Spieler hörten das außerhalb der Sendung und bekamen trotzdem die nächste Frage. Warte die nächste Sendung ab, bevor du den Stand vor dem Anruf lädst."
+    },
+    {
+      "question": "Das Gerät ist still und der Kühlschrank leer. Warum?",
+      "answer": "Hast du nach der Hefe das Gerät eingeschaltet? Manche Spieler verloren beim Laden den Ansatz. Speichere vor dem Start und spiele bis zur Abholung ohne Neuladen."
+    },
+    {
+      "question": "Beweist ein Schluck, dass ein Gast ein Mensch ist?",
+      "answer": "Nutze die Intuition als Hinweis und vergleiche sie mit der letzten TV-Warnung. Ein Fehler wurde behoben, eine Trefferquote ist unbekannt."
+    },
+    {
+      "question": "Brauche ich für alle drei Enden die Brennblase?",
+      "answer": "Entscheidend sind laut Spielberichten die Gäste und Gespräche. Die Kassiererin kann die Partie schon vor der letzten Quizrunde beenden. Brenne den Schnaps in einer längeren Partie."
+    }
+  ],
+  "late": "Die Partie könnte vorher enden. Starte früher."
+}

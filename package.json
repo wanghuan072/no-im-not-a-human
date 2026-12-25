@@ -8,14 +8,14 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "prebuild": "npm run generate:sitemap",
+    "build": "vite-ssg build",
     "build:optimized": "node scripts/build-optimized.js",
     "preview": "vite preview",
     "lint": "eslint . --fix",
     "format": "prettier --write src/",
     "analyze": "vite-bundle-analyzer dist",
-    "generate:sitemap": "node scripts/generate-sitemap.js",
-    "postbuild": "npm run generate:sitemap"
+    "generate:sitemap": "node scripts/generate-sitemap.js"
   },
   "dependencies": {
     "pinia": "^3.0.3",
@@ -33,6 +33,7 @@
     "globals": "^16.3.0",
     "prettier": "3.6.2",
     "vite": "^7.0.6",
-    "vite-plugin-vue-devtools": "^8.0.0"
+    "vite-plugin-vue-devtools": "^8.0.0",
+    "vite-ssg": "28.2.2"
   }
 }

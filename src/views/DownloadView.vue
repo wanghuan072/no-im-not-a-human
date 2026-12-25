@@ -11,6 +11,7 @@
                     <div class="hero-description">
                         <p v-html="$t('DownloadPage.hero.description1', {}, { raw: true })"></p>
                         <p v-html="$t('DownloadPage.hero.description2', {}, { raw: true })"></p>
+                      <a :href="locale === 'en' ? '/updates' : `/${locale}/updates`">{{ $t('nav.updateHistory') }}</a> · <a href="#save-file">{{ guide.save }}</a>
                     </div>
                 </div>
             </div>
@@ -62,30 +63,6 @@
                     $t('DownloadPage.requirements.minimum.graphics')
                   }}</span>
                                 </div>
-                                <div class="requirement-item">
-                  <span class="requirement-label">{{
-                    $t('DownloadPage.requirements.labels.directx')
-                  }}</span>
-                  <span class="requirement-value">{{
-                    $t('DownloadPage.requirements.minimum.directx')
-                  }}</span>
-                                </div>
-                                <div class="requirement-item">
-                  <span class="requirement-label">{{
-                    $t('DownloadPage.requirements.labels.storage')
-                  }}</span>
-                  <span class="requirement-value">{{
-                    $t('DownloadPage.requirements.minimum.storage')
-                  }}</span>
-                                </div>
-                                <div class="requirement-item">
-                  <span class="requirement-label">{{
-                    $t('DownloadPage.requirements.labels.sound')
-                  }}</span>
-                  <span class="requirement-value">{{
-                    $t('DownloadPage.requirements.minimum.sound')
-                  }}</span>
-                                </div>
                             </div>
                         </div>
 
@@ -124,30 +101,6 @@
                   }}</span>
                   <span class="requirement-value">{{
                     $t('DownloadPage.requirements.recommended.graphics')
-                  }}</span>
-                                </div>
-                                <div class="requirement-item">
-                  <span class="requirement-label">{{
-                    $t('DownloadPage.requirements.labels.directx')
-                  }}</span>
-                  <span class="requirement-value">{{
-                    $t('DownloadPage.requirements.recommended.directx')
-                  }}</span>
-                                </div>
-                                <div class="requirement-item">
-                  <span class="requirement-label">{{
-                    $t('DownloadPage.requirements.labels.storage')
-                  }}</span>
-                  <span class="requirement-value">{{
-                    $t('DownloadPage.requirements.recommended.storage')
-                  }}</span>
-                                </div>
-                                <div class="requirement-item">
-                  <span class="requirement-label">{{
-                    $t('DownloadPage.requirements.labels.sound')
-                  }}</span>
-                  <span class="requirement-value">{{
-                    $t('DownloadPage.requirements.recommended.sound')
                   }}</span>
                                 </div>
                             </div>
@@ -297,24 +250,6 @@
                 class="platform-description"
                 v-html="$t('DownloadPage.compatibility.linux.description', {}, { raw: true })"
               ></p>
-                            <div class="platform-details">
-                                <div class="detail-item">
-                  <span class="detail-label">{{
-                    $t('DownloadPage.compatibility.labels.proton')
-                  }}</span>
-                  <span class="detail-value">{{
-                    $t('DownloadPage.compatibility.linux.proton')
-                  }}</span>
-                                </div>
-                                <div class="detail-item">
-                  <span class="detail-label">{{
-                    $t('DownloadPage.compatibility.labels.distributions')
-                  }}</span>
-                  <span class="detail-value">{{
-                    $t('DownloadPage.compatibility.linux.distributions')
-                  }}</span>
-                                </div>
-                            </div>
                         </div>
 
                         <div class="platform-card steam-deck">
@@ -385,34 +320,10 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td>简体中文</td>
+                            <tr v-for="language in tm('DownloadPage.languages.names')" :key="language">
+                                <td>{{ language }}</td>
                                 <td>✔</td>
-                                <td>✔</td>
-                                <td>✔</td>
-                            </tr>
-                            <tr>
-                                <td>English</td>
-                                <td>✔</td>
-                                <td>✔</td>
-                                <td>✔</td>
-                            </tr>
-                            <tr>
-                                <td>Русский</td>
-                                <td>✔</td>
-                                <td>✔</td>
-                                <td>✔</td>
-                            </tr>
-                            <tr>
-                                <td>Français</td>
-                                <td>✔</td>
-                                <td>✔</td>
-                                <td>✔</td>
-                            </tr>
-                            <tr>
-                                <td>Deutsch</td>
-                                <td>✔</td>
-                                <td>✔</td>
+                                <td>—</td>
                                 <td>✔</td>
                             </tr>
                         </tbody>
@@ -489,35 +400,34 @@
             </div>
         </section>
 
+        <section id="save-file" class="section saves">
+          <div class="container">
+            <h2 class="section-title">{{ guide.save }}</h2>
+            <p>{{ guide.path }}</p>
+            <code>Steam\userdata\&lt;ID&gt;\3180070\remote\GameSaveData.sav</code>
+            <p>{{ guide.backup }}</p>
+            <a :href="prefix + '/updates#v-1.3.19'">Steam Deck · v1.3.19 ↗</a>
+          </div>
+        </section>
         <AppFooter />
     </div>
 </template>
 
 <script setup>
-import { onMounted, watch } from 'vue'
+import { useFieldGuide } from '@/utils/useFieldGuide'
 import { useI18n } from 'vue-i18n'
 import AppHeader from '../components/AppHeader.vue'
 import AppFooter from '../components/AppFooter.vue'
-import { setSEO, getSEOFromLocale } from '@/seo'
 
-const { locale } = useI18n()
-
-// 设置SEO
-const setupSEO = async () => {
-  const seoData = await getSEOFromLocale('download', locale.value)
-  setSEO(seoData)
-}
-
-onMounted(() => {
-  setupSEO()
-})
-
-watch(locale, () => {
-  setupSEO()
-})
+const { locale, tm } = useI18n()
+const { guide, prefix } = useFieldGuide()
 </script>
 
 <style scoped>
+.saves { color:#d5e2dd; line-height:1.75; scroll-margin-top:90px }
+.saves code { display:block; padding:18px; margin:16px 0; background:#122824; overflow-wrap:anywhere }
+.saves code,.saves a { color:#76e6bf }
+.saves a { display:inline-block; margin-top:14px }
 .download-page {
     min-height: 100vh;
     background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0f0f0f 100%);

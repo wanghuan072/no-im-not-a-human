@@ -13,7 +13,7 @@
             Friendly Links: <a href="https://spendmusksmoney.org">Spend Elon Musk's Money</a>
           </p>
 
-          <div class="social-links">
+          <div v-if="!hideSocialLinks" class="social-links">
             <a
               href="https://twitter.com/"
               target="_blank"
@@ -138,6 +138,7 @@
 </template>
 
 <script setup>
+defineProps({ hideSocialLinks: Boolean })
 import { useI18n } from 'vue-i18n'
 import '@/assets/css/public.css'
 

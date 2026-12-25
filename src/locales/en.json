@@ -22,7 +22,7 @@
     },
     "visitors": {
       "title": "No I'm Not a Human Visitors - Complete Character Guide | iamnotahuman.org",
-      "description": "Master the psychological horror experience with our comprehensive No I'm Not a Human Visitors encyclopedia covering all 58 characters.",
+      "description": "No I'm Not a Human – Guest profiles and clues for identifying Visitors. A guide to the people who knock, the groups they travel with and the choices that change their stories.",
       "keywords": "No I'm not a Human visitors, character guide, visitors guide, horror game characters, iamnotahuman.org"
     },
     "download": {
@@ -67,6 +67,8 @@
     }
   },
   "nav": {
+    "updates": "Updates",
+    "updateHistory": "Update history and patch notes",
     "home": "Home",
     "guides": "Guides",
     "endings": "Endings",
@@ -119,8 +121,8 @@
         "description": "No I'm not a Human features over 10 different <a href=\"/endings\">ending paths</a>, where each player's choice creates a butterfly effect, influencing the story's final direction. This design makes every gameplay experience unique, greatly enhancing the game's replay value and exploration fun."
       },
       "card2": {
-        "title": "Three-Night Progressive Horror Challenge",
-        "description": "The game cleverly divides the horror experience into three nights, with each night's difficulty and complexity increasing progressively. Players need to learn to identify real and fake <a href=\"/visitors\">visitors</a>, master <a href=\"/guides\">survival skills</a>, and make correct judgments under pressure."
+        "title": "Night at the door",
+        "description": "Each night, decide who gets shelter. By day, compare what your guests tell you with the signs on TV before spending energy on checks. <a href=\"/visitors\">Visitors</a> · <a href=\"/guides\">Guides</a>"
       },
       "card3": {
         "title": "Deep Psychological Horror Experience",
@@ -135,8 +137,8 @@
         "description": "Day-by-day survival strategy including critical Night 4 Intruder survival and guest management techniques for optimal gameplay."
       },
       "card2": {
-        "title": "<a href=\"/endings\">All Endings Guide</a>",
-        "description": "Unlock every possible outcome with step-by-step achievement guides and decision trees for all six different endings."
+        "title": "<a href=\"/endings\">Endings guide</a>",
+        "description": "Compare the guest list and the choices that open or close each route before you replay."
       },
       "card3": {
         "title": "<a href=\"/guides\">Expert Strategies</a>",
@@ -155,8 +157,8 @@
         "description": "Comprehensive guide to detecting dangerous <a href=\"/visitors\">Visitors</a> through physical traits, behavioral patterns, and investigation techniques. Master survival strategies with detailed identification methods."
       },
       "card2": {
-        "title": "<a href=\"/endings\">All 6 Endings Walkthrough</a>",
-        "description": "Step-by-step guides to unlock every ending including the secret best ending with detailed choice explanations and survival strategies. Complete walkthrough for all six possible outcomes."
+        "title": "<a href=\"/endings\">Endings guide</a>",
+        "description": "Check which conversations to finish before you part ways with a guest."
       },
       "card3": {
         "title": "<a href=\"/guides\">Energy Management System</a>",
@@ -167,8 +169,8 @@
         "description": "Advanced tips for shelter management, guest prioritization, and avoiding fatal mistakes in gameplay."
       },
       "card5": {
-        "title": "<a href=\"/endings\">Achievement Guide</a>",
-        "description": "Complete achievement hunting guide with requirements and unlock strategies for 100% completion."
+        "title": "<a href=\"/guides#moonshine\">TV quiz and brewing</a>",
+        "description": "Follow the quiz on TV and call in as the show progresses. Answering just the last question on a random day no longer wins the still."
       },
       "card6": {
         "title": "<a href=\"/guides\">Night 4 Intruder Guide</a>",
@@ -196,11 +198,11 @@
       },
       "q5": {
         "question": "How many endings are there?",
-        "answer": "The game features multiple <a href=\"/endings\">endings</a> based on your choices and interactions with <a href=\"/visitors\">visitors</a>. Each playthrough can lead to different outcomes depending on how you handle the mysterious visitors and manage your survival strategy."
+        "answer": "Players have documented 14 endings, including three added in Moonshine. <a href=\"/endings\">Endings guide</a>"
       },
       "q6": {
         "question": "Where can I play it?",
-        "answer": "No I'm not a Human is available on Steam for Windows PC. Console versions are planned for future release. A demo is available on Steam for players to try before purchasing. Check our <a href=\"/download\">download page</a> for system requirements and platform compatibility."
+        "answer": "Available on Steam for Windows. <a href=\"/download\">Download</a>"
       },
       "q7": {
         "question": "Are there No I'm Not a Human Roblox experiences available?",
@@ -273,23 +275,19 @@
           "keyPoint4": "Manage increased psychological pressure"
         },
         "night3": {
-          "title": "Night 3: Final Trial",
-          "difficulty": "Hard",
-          "description": "The most challenging night, with key choices that determine the final ending. Our \"No I'm Not a Human Guides\" offer crucial insights for this decisive moment.",
-          "playTime": "Estimated Play Time: 60-90 minutes",
-          "visitorTypesTitle": "Main Visitor Types:",
-          "visitorType1": "Advanced Impersonator",
-          "visitorType2": "Familiar Mimic",
-          "visitorType3": "Authority Figure",
-          "visitorType4": "Final Boss",
+          "title": "Night 3 and beyond",
+          "description": "Coat Guy says he feels cold despite the heat. If you let him in, return each day to hear how his story changes.",
           "strategyTitle": "Strategy Tips",
-          "strategyDesc": "Night 3 determines the game ending. Experience and choices from the first two nights will affect this night's situation.",
-          "keyPointsTitle": "Key Points:",
-          "keyPoint1": "Face the highest difficulty judgment challenges",
-          "keyPoint2": "Handle conflicts between emotion and reason",
-          "keyPoint3": "Make key choices that affect the ending",
-          "keyPoint4": "Endure maximum psychological pressure"
+          "strategyDesc": "Keep a separate save before deciding his fate. His story continues in Moonshine.",
+          "cult": "Since Moonshine, you can turn away the three cultists when their leader arrives.",
+          "choice": "For the cult ending, let all three in and keep them alive until the leader returns."
         }
+      },
+      "moonshine": {
+        "title": "TV quiz and brewing",
+        "quiz": "Follow the quiz on TV and call in as the show progresses. Answering just the last question on a random day no longer wins the still.",
+        "still": "Win the quiz and wait for delivery. Find the still in the basement, then use your potatoes according to the recipe.",
+        "drink": "Allow a couple of days and check the kitchen fridge. If the courier keeps delivering another still, update to v1.4.11."
       }
     },
     "energy": {
@@ -504,13 +502,13 @@
       "title": "<span class=\"highlight\">No I'm Not a Human Endings</span>",
       "description": "Discover all possible endings in the psychological horror experience. Multiple endings await based on your choices throughout the game. In <strong>No, I'm not a Human</strong>, endings are typically reached after completing specific requirements, though some can occur earlier. Our comprehensive <span class=\"highlight-text\">\"No I'm Not a Human Endings\"</span> guide covers the ending dialogue and explains how to achieve them. For complete game guides, visit our <a href=\"/guides\">strategy section</a>, learn about the <a href=\"/wiki\">game's world and story</a>, or explore our <a href=\"/\">game features</a>.",
       "stats": {
-        "total": "10",
+        "total": "14",
         "totalLabel": "Total Endings"
       }
     },
     "mainEndings": {
       "title": "All Game Endings",
-      "subtitle": "Explore every possible outcome in your survival journey with our \"No I'm Not a Human Endings\". The endings are listed in the order they appear in the game's Collection section. Learn about <a href=\"/visitors\">visitor identification</a> and <a href=\"/guides\">survival strategies</a>.",
+      "subtitle": "Compare 14 routes documented by players, including three added in Moonshine. The numbering below is for reference. Spoilers ahead. <a href=\"/visitors\">Visitors</a> · <a href=\"/guides\">Guides</a>",
       "ending1": {
         "title": "Ending 1: The Child of Doom",
         "subtitle": "A Dark Rebirth",
@@ -531,7 +529,7 @@
         "conditionsTitle": "Requirements to Achieve:",
         "condition1": "On the 13th day of the month, before boarding up the windows on day 14th",
         "condition2": "Ensure that only humans (besides Cashier Girl) remain inside the house",
-        "condition3": "Alternatively, if you are completely alone, the same ending will occur",
+        "condition3": "Keep at least one human guest for The End?. Finishing alone can lead to In The Dark.",
         "descriptionTitle": "Ending Dialogue:",
         "description": "The basement became a universe-windows bricked shut, voices merged with the ticking clock. The sun fades...but torment does not end so gently."
       },
@@ -548,7 +546,7 @@
         "title": "Ending 4: May Death Cleanse us of Our Sins!",
         "subtitle": "Joining the Cult",
         "conditionsTitle": "Requirements to Achieve:",
-        "condition1": "Keep all the <a href=\"/visitors\">Death Cult Peons</a> inside the house until the Death Cult Leader makes their second visit",
+        "condition1": "Since Moonshine, you can turn away the three cultists when their leader arrives. <a href=\"/visitors\">Visitors</a>",
         "condition2": "During this time, do not kill them personally",
         "condition3": "Do not allow them to be killed by <a href=\"/visitors\">Visitors</a> during the night",
         "condition4": "Do not let them be taken away by FEMA",
@@ -646,6 +644,12 @@
         "descriptionTitle": "Ending Dialogue:",
         "description": "One trial ended, only for another to begin. Now, in the eyes of the crowd, you are the one to be feared.",
         "note": "Check the detailed guide for specific information on how to intentionally fail his test."
+      },
+      "routes": {
+        "dark": "Reach day 14 alone. Let guests leave or go with FEMA. Killing too many humans can trigger Yes, I’m a Murderer first.",
+        "void": "Keep Coat Guy after he reveals himself. Talk to him each day, then bring him the bodies he requests. Do not give him up to the Vigilante.",
+        "house": "Keep the girl and her teacher in the house. Speak to the girl first, persuade the teacher to stay, then return to the girl to finish the conversation.",
+        "love": "Spare Cashier Girl and keep talking to her about the photograph. Follow her underground and take the outstretched hand. If the screen goes black, check for v1.4.11."
       }
     },
     "strategyGuide": {
@@ -702,7 +706,7 @@
     "hero": {
       "title": "<span class=\"highlight\">No I'm Not a Human Visitors - Complete Character Guide</span>",
       "subtitle": "Master the psychological horror experience with our comprehensive <span class=\"highlight-text\">\"No I'm Not a Human Visitors\"</span> encyclopedia",
-      "description": "<p><strong>Warning:</strong> This article contains spoilers. It directly or indirectly contains the plot, ending, and reversal elements of the work or character described in this document.</p><p>There are a total of <strong>56 characters</strong> in <strong>No I'm Not a Human</strong>, and to see all the characters, you must play. In the old demo version, most characters have been set, so the difficulty level is rapidly lowered during the second round, but the formal edition is randomly determined by the identity, appearance and order of most characters.</p><p>Our comprehensive <span class=\"highlight-text\">\"No I'm Not a Human Visitors\"</span> guide provides detailed information about every character you might encounter in this psychological horror experience. Whether you're looking for human allies or dangerous visitors, our <span class=\"highlight-text\">\"No I'm Not a Human Visitors\"</span> database has you covered. For more game information, visit our <a href=\"/\">homepage</a>.</p>"
+      "description": "<p><strong>Warning:</strong> This article contains spoilers. It directly or indirectly contains the plot, ending, and reversal elements of the work or character described in this document.</p><p>A guide to the people who knock, the groups they travel with and the choices that change their stories.</p><p><a href=\"/endings\">Endings guide</a> · <a href=\"/guides\">Guides</a></p>"
     },
     "mainCharacters": {
       "title": "No I'm Not a Human Visitors - Main Characters",
@@ -718,6 +722,26 @@
       }
     },
     "guestCharacters": {
+      "tourist": {
+        "name": "Tourist",
+        "role": "Bathroom",
+        "desc1": "Compare the mark below his right little finger with his eyes. Red patches and bloodshot eyes together suggest a Visitor."
+      },
+      "storyteller": {
+        "name": "Fairytale Enjoyer",
+        "role": "Living room",
+        "desc1": "Check the nails and eyes before trusting the storyteller. Black nails paired with red eyes are warning signs."
+      },
+      "rockstar": {
+        "name": "Rockstar",
+        "role": "Living room",
+        "desc1": "In the living room, a dark photo alone can mislead you. Check under his arms before deciding."
+      },
+      "punk": {
+        "name": "Punk Girl",
+        "role": "Office",
+        "desc1": "Watch the pupils and check the gums. A slow response together with bleeding is suspicious."
+      },
       "title": "No I'm Not a Human Visitors - Guest Characters",
       "neighbor": {
         "name": "Neighbor",
@@ -744,10 +768,10 @@
         "description2": "It has a very neat teeth, which is the first sign of the visitors, and recently claimed to be dental treatment, but I do not remember when it was treated. It is a definite visitor who has signs of all visitors, but unlike other visitors who have malice and put them into the main character's house, they are very polite. When eliminated, she will leave <a href=\"/blog/how-to-know-killed-visitor\">distinct visual signs confirming she was a Visitor</a>. Learn more about <a href=\"/wiki\">visitor characteristics</a>."
       },
       "char5": {
-        "name": "Coatman",
+        "name": "Coat Guy (Coatman)",
         "role": "Mysterious Visitor",
-        "desc1": "A man wearing a coat. The worldview is said to be cold despite being very hot because of the ideal phenomena of the sun. If you ask to take off the coat, you refuse. If you send it in, you will stay next to the male legs in the living room.",
-        "desc2": "He says he was so tired of living, saying that the end of the world is not happy or sad. Also, when people ask questions about each other's strength, they deny them, and they say they have been hurt in the past because of those who bother themselves and others."
+        "desc1": "Coat Guy says he feels cold despite the heat. If you let him in, return each day to hear how his story changes.",
+        "desc2": "Keep a separate save before deciding his fate. His story continues in Moonshine."
       },
       "char6": {
         "name": "Widow",
@@ -852,8 +876,8 @@
       "char23": {
         "name": "Death Believers",
         "role": "Cult Members",
-        "desc1": "Three believers who worshiped death are the three believers, and if they are sent in, they stay in the library. This event is forced to be forced to go on the 8th night, so the guests who are in the spot where the believers stay are automatically kicked out.",
-        "desc2": "In the case of Shinto in the center, it is one of the few characters with a dedicated place."
+        "desc1": "The three followers stay together in the library.",
+        "desc2": "Since Moonshine, you can turn away the three cultists when their leader arrives."
       },
       "char24": {
         "name": "Fiend",
@@ -1018,8 +1042,8 @@
       "char6": {
         "name": "Apostle",
         "role": "Death Cult Leader",
-        "desc1": "Socialist who worships 'death'. He visits the main character's house and puts strange words and forcibly entrusts three believers. Three days later, if one of the believers dies or leave home, he blames the protagonist and leaves.",
-        "desc2": "If all three are alive, they suggest that they will participate in their consciousness, and 'death' will purify our sins! It leads to the ending."
+        "desc1": "For the cult ending, let all three in and keep them alive until the leader returns.",
+        "desc2": "Accept his invitation to join the cult. Losing even one follower closes this route."
       },
       "char7": {
         "name": "Roobi Boy (Yellow Boy)",
@@ -1063,32 +1087,23 @@
       "description": "Confirm whether your computer configuration meets the game requirements and get the best gaming experience. Learn more about the game with our <a href=\"/guides\">comprehensive guides</a>.",
       "minimum": {
         "title": "Minimum Requirements",
-        "os": "Windows 7/8/10/11 (64-bit)",
-        "processor": "Intel Core i3-2100 / AMD FX-6100",
-        "memory": "4 GB RAM",
-        "graphics": "DirectX 11 compatible graphics card",
-        "directx": "Version 11",
-        "storage": "2 GB available space required",
-        "sound": "DirectX compatible sound card"
+        "os": "Windows 10",
+        "processor": "Intel Core i5",
+        "memory": "2 GB RAM",
+        "graphics": "GTX 960"
       },
       "recommended": {
         "title": "Recommended Requirements",
-        "os": "Windows 10/11 (64-bit)",
-        "processor": "Intel Core i5-4590 / AMD FX-8350",
-        "memory": "8 GB RAM",
-        "graphics": "NVIDIA GTX 960 / AMD R9 280",
-        "directx": "Version 11",
-        "storage": "4 GB available space required",
-        "sound": "Dedicated sound card (recommended)"
+        "os": "Windows 10",
+        "processor": "Intel Core i5",
+        "memory": "2 GB RAM",
+        "graphics": "GTX 960"
       },
       "labels": {
         "os": "Operating System:",
         "processor": "Processor:",
         "memory": "Memory:",
-        "graphics": "Graphics:",
-        "directx": "DirectX:",
-        "storage": "Storage:",
-        "sound": "Sound Card:"
+        "graphics": "Graphics:"
       }
     },
     "compatibility": {
@@ -1096,14 +1111,12 @@
       "windows": {
         "name": "Windows",
         "description": "Native support, best gaming experience platform. Check our <a href=\"/visitors\">character database</a> for detailed information.",
-        "supported": "Windows 7 and above",
-        "recommended": "Windows 10/11"
+        "supported": "Windows 10",
+        "recommended": "Windows 10"
       },
       "linux": {
         "name": "Linux",
-        "description": "Runs through Proton compatibility layer with good performance. Discover all <a href=\"/endings\">possible endings</a> in the game.",
-        "proton": "7.0 or higher",
-        "distributions": "Ubuntu, Fedora, Arch"
+        "description": "Steam lists a Windows version. It does not specify a Proton version for Linux."
       },
       "steamDeck": {
         "name": "Steam Deck",
@@ -1114,28 +1127,46 @@
       "labels": {
         "supported": "Supported Versions:",
         "recommended": "Recommended:",
-        "proton": "Recommended Proton:",
-        "distributions": "Distributions:",
         "status": "Status:",
         "controls": "Controls:"
       }
     },
     "languages": {
       "title": "Language Support",
-      "description": "The game supports multiple languages for global players. For detailed language information, visit our <a href=\"/\">main page</a>.",
+      "description": "Steam lists 18 interface and subtitle languages. None is marked for full audio.",
       "tableHeaders": {
         "language": "Language",
         "interface": "Interface",
         "audio": "Full Audio",
         "subtitles": "Subtitles"
-      }
+      },
+      "names": [
+        "English",
+        "Russian",
+        "French",
+        "German",
+        "Spanish (Spain)",
+        "Spanish (Latin America)",
+        "Japanese",
+        "Korean",
+        "Portuguese (Brazil)",
+        "Portuguese (Portugal)",
+        "Chinese (Simplified)",
+        "Chinese (Traditional)",
+        "Arabic",
+        "Ukrainian",
+        "Italian",
+        "Polish",
+        "Turkish",
+        "Vietnamese"
+      ]
     },
     "gameInfo": {
       "title": "Game Information",
       "description": "Essential information about the game. Learn more about gameplay mechanics in our <a href=\"/guides\">strategy guides</a>.",
       "basicInfo": {
         "title": "Basic Information",
-        "name": "寻找伪人 (No I'm Not a Human)",
+        "name": "No, I'm not a Human",
         "genre": "Indie, Simulation",
         "developer": "Trioskaz - Learn more about <a href=\"/wiki\">development history</a>",
         "publisher": "CRITICAL REFLEX",
@@ -1175,7 +1206,8 @@
         "title": "Energy Management System",
         "description1": "In <strong>No I'm Not a Human</strong>, the player has a finite amount of \"energy\" each day, and in order to end the day phase, all energy points must be spent. This can be done by examining specific body parts of guests for Visitor traits, or by drinking beer to pass time. If there are many guests in the house, the player may not be able to examine them all each day.",
         "description2": "After each examination, the player is prompted to either kill the guest with a shotgun or listen to them explain why they show a Visitor trait. There are no direct consequences for killing a human by mistake. If any Visitors are in the house and are not killed, however, they will kill random human guests while the player sleeps. Learn <a href=\"/blog/how-to-know-killed-visitor\">how to tell if you killed a Visitor or human</a> based on visual cues. Our comprehensive <span class=\"highlight-text\">\"No I'm Not a Human Wiki\"</span> provides detailed strategies for energy management. Learn more about <a href=\"/visitors\">visitor identification</a> techniques."
-      }
+      },
+      "moonshine": "Moonshine adds three endings. The new TV quiz lets you win a still and turn potatoes into a drink in the basement. <a href=\"/guides#moonshine\">TV quiz and brewing</a>"
     },
     "plot": {
       "title": "No I'm Not a Human Plot & Story",
@@ -1270,8 +1302,8 @@
     "whatWeOffer": {
       "title": "What We Offer",
       "item1": "<strong>Comprehensive Guides:</strong> Detailed walkthroughs and strategies to help players navigate the paranoid world of No I'm Not a Human.",
-      "item2": "<strong>Character Database:</strong> Complete information about all 56 characters and visitors you might encounter.",
-      "item3": "<strong>Ending Analysis:</strong> Detailed breakdown of all 6 possible endings and how to achieve them.",
+      "item2": "<a href=\"/visitors\">Visitors</a> — A guide to the people who knock, the groups they travel with and the choices that change their stories.",
+      "item3": "<a href=\"/endings\">Endings guide</a> — Compare the guest list and the choices that open or close each route before you replay.",
       "item4": "<strong>Latest Updates:</strong> Regularly refreshed content to ensure relevance and accuracy with game updates.",
       "item5": "<strong>Community Resources:</strong> A hub for collaboration, knowledge sharing, and meaningful interaction among players.",
       "item6": "<strong>Special Features:</strong> Exclusive insights, tools, and curated content for our audience."
@@ -1452,5 +1484,57 @@
     "legalAbout": "About Us",
     "legalContact": "Contact Us",
     "disclaimer": "iamnotahuman.org is not affiliated with, endorsed by, or connected to the original or its publishers. This is an independent fan site created for informational purposes only. All trademarks and copyrights belong to their respective owners."
+  },
+  "fieldGuide": {
+    "title": "Moonshine Guide",
+    "quiz": "TV quiz answers",
+    "intro": "Win the still in three calls, brew your first batch and explore the three Moonshine endings in No I'm Not a Human.",
+    "day": "Day",
+    "first": "Watch the giveaway on TV and write down the number. Call before ending the day.",
+    "second": "Watch the next broadcast before calling. Think back to the clock in the opening scene.",
+    "third": "Wait for the last broadcast, call and listen for delivery confirmation.",
+    "lonely": "They’re all lonely",
+    "virus": "A virus",
+    "reveal": "Reveal answer",
+    "recipe": "Brewing recipe",
+    "potato": "Potato",
+    "sugar": "Sugar",
+    "yeast": "Yeast",
+    "brew": "Wait for delivery, then go downstairs. Add the ingredients to the still in this order. Note the day you started and check the kitchen fridge about two days later.",
+    "endings": "Three new endings",
+    "community": "Community walkthrough · Spoilers",
+    "fix": "The quiz shortcut was patched. One late call will not win the still. If a second still keeps arriving or an ending goes black, check for v1.4.11.",
+    "daily": "Daily walkthrough",
+    "search": "Search by name or role",
+    "all": "All",
+    "human": "Human",
+    "visitor": "Visitor",
+    "random": "Random",
+    "unknown": "Unverified",
+    "reset": "Reset",
+    "empty": "No matching characters",
+    "save": "Save file location",
+    "path": "Windows · Open the Steam installation folder. Replace <ID> with the numeric folder for your account.",
+    "backup": "Close the game and back up the entire remote folder before restoring anything. Keep a separate copy of your current files. On Steam Deck, check cloud sync and your existing progress before saving a new run.",
+    "night": "Night",
+    "details": "Character details",
+    "caution": "Community reports. Arrival times can vary. Unverified entries include story roles.",
+    "done": "Completed",
+    "days": [
+      "Meet the neighbor’s daughter. Keep track of the cashier if you want her ending.",
+      "Watch the news before checking guests. Save energy for a second sign.",
+      "Talk to Coat Guy and keep company in the house for the Pale Visitor’s visit.",
+      "Expect FEMA. Keep track of anyone they take away.",
+      "Compare aura photos with physical signs. Keep the teacher for the girl’s route.",
+      "Check supplies before sleeping. Set aside potatoes for the still.",
+      "Talk to the firefighter about the FEMA notice. Burns alone prove little.",
+      "Accept all three cultists for their ending. Refusing them closes that route.",
+      "Check who is still alive. Look in the basement after the prize arrives.",
+      "Protect key guests during FEMA visits. Check the brewing date.",
+      "If the cult leader returns, count all three followers before accepting his offer.",
+      "Finish guest conversations before committing to a branch. Check the fridge.",
+      "Review the remaining humans and Visitors. Being alone leads to a different outcome.",
+      "If you reach the final lockdown, board up the windows and check which ending you earned."
+    ]
   }
 }

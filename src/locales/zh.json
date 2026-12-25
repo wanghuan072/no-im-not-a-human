@@ -22,7 +22,7 @@
         },
         "visitors": {
             "title": "《No I'm Not a Human》访客 - 全角色指南 | iamnothuman.org",
-            "description": "掌握心理恐怖体验，我们提供全面的《No I'm Not a Human》访客百科，涵盖全部58名角色。",
+            "description": "No I'm Not a Human – 住客档案与访客识别线索。查阅上门求助的人物、结伴出现的群体，以及影响他们命运的关键选择。",
             "keywords": "No I'm Not a Human访客, 角色指南, 访客指南, 恐怖游戏角色, iamnothuman.org"
         },
         "download": {
@@ -62,6 +62,8 @@
         }
     },
     "nav": {
+        "updates": "更新",
+        "updateHistory": "更新记录与补丁说明",
         "home": "首页",
         "guides": "指南",
         "endings": "结局",
@@ -80,7 +82,7 @@
                 "announcement": "《No I'm Not a Human》完整攻略上线 - 完美通关之路"
             },
             "title": "掌握终极 <span class=\"highlight\">No I'm Not a Human</span> 攻略",
-            "description": "深入探索这款备受好评的心理恐怖游戏。我们提供最全面的 <a href=\"/guides\">No I'm Not a Human指南</a>、详细系统需求分析、安全的 <a href=\"/download\">下载渠道</a> 及专业游戏教程。无论您是新手还是想收集 <a href=\"/endings\">全部结局</a> 的老玩家，都能在这里找到所需的一切。",
+            "description": "深入探索这款备受好评的心理恐怖游戏。我们提供最全面的 <a href=\"/zh/guides\">No I'm Not a Human指南</a>、详细系统需求分析、安全的 <a href=\"/zh/download\">下载渠道</a> 及专业游戏教程。无论您是新手还是想收集 <a href=\"/zh/endings\">全部结局</a> 的老玩家，都能在这里找到所需的一切。",
             "buttons": {
                 "download": "立即下载游戏",
                 "guides": "开始学习指南"
@@ -104,18 +106,18 @@
             "description": "随着太阳逼近地球，文明崩塌。白天的极端高温让户外生存变得不可能，迫使幸存者寻找庇护所。但在这个新世界中，出现了能够模仿人类外貌与行为的访客，他们的意图未知且致命。",
             "challenge": {
                 "title": "生存挑战",
-                "description": "你扮演一名被困在公寓的幸存者，要坚持到……什么？救援？解决方案？还是再撑一天？你的生存取决于识别谁是人类、谁是 <a href=\"/visitors\">访客</a>。每个决策都至关重要，错误的接纳可能致命。游戏探讨信任、偏执与极端环境下的生存主题，最大的威胁可能就是你选择帮助的人。"
+                "description": "你扮演一名被困在公寓的幸存者，要坚持到……什么？救援？解决方案？还是再撑一天？你的生存取决于识别谁是人类、谁是 <a href=\"/zh/visitors\">访客</a>。每个决策都至关重要，错误的接纳可能致命。游戏探讨信任、偏执与极端环境下的生存主题，最大的威胁可能就是你选择帮助的人。"
             }
         },
         "features": {
             "title": "核心特色",
             "card1": {
                 "title": "复杂多分支结局系统",
-                "description": "《No I'm Not a Human》拥有超过10条 <a href=\"/endings\">结局路线</a>，每个玩家的选择都会产生蝴蝶效应，影响故事最终方向，使每次游戏体验独特，极大提高重玩价值与探索乐趣。"
+                "description": "《No I'm Not a Human》拥有超过10条 <a href=\"/zh/endings\">结局路线</a>，每个玩家的选择都会产生蝴蝶效应，影响故事最终方向，使每次游戏体验独特，极大提高重玩价值与探索乐趣。"
             },
             "card2": {
-                "title": "三夜渐进式恐怖挑战",
-                "description": "游戏巧妙地将恐怖体验分为三夜，每晚的难度和复杂度逐步增加。玩家需学会识别真实与伪装的 <a href=\"/visitors\">访客</a>，掌握 <a href=\"/guides\">生存技能</a>，并在压力下做出正确判断。"
+                "title": "深夜的敲门声",
+                "description": "入夜后，你要决定让谁进屋避难。白天先对照电视公布的特征和住客的说辞，再决定把有限的精力用在哪些检查上。 <a href=\"/zh/visitors\">访客</a> · <a href=\"/zh/guides\">指南</a>"
             },
             "card3": {
                 "title": "深度心理恐怖体验",
@@ -126,47 +128,47 @@
             "title": "为什么我们的攻略不可或缺",
             "intro": "获取掌握这款高强度生存恐怖游戏所需的一切，从初学者提示到高级策略，全面覆盖游戏挑战。",
             "card1": {
-                "title": "<a href=\"/guides\">完整流程攻略</a>",
+                "title": "<a href=\"/zh/guides\">完整流程攻略</a>",
                 "description": "逐日生存策略，包括关键的第四夜入侵者生存及访客管理技巧，实现最佳游戏体验。"
             },
             "card2": {
-                "title": "<a href=\"/endings\">全部结局指南</a>",
-                "description": "逐步解锁每个可能的结果，提供六种不同结局的选择树及达成策略。"
+                "title": "<a href=\"/zh/endings\">结局攻略</a>",
+                "description": "重玩前，先对照每条路线需要留下的住客和关键选择。"
             },
             "card3": {
-                "title": "<a href=\"/guides\">专家策略</a>",
+                "title": "<a href=\"/zh/guides\">专家策略</a>",
                 "description": "提供能量效率、访客优先级及避免致命失误的高级技巧，防止游戏失败。"
             },
             "card4": {
-                "title": "<a href=\"/wiki\">心理战攻略</a>",
-                "description": "掌握压力管理、<a href=\"/visitors\">访客心理分析</a>及决策技巧，在偏执世界中维持理智与判断力。"
+                "title": "<a href=\"/zh/wiki\">心理战攻略</a>",
+                "description": "掌握压力管理、<a href=\"/zh/visitors\">访客心理分析</a>及决策技巧，在偏执世界中维持理智与判断力。"
             }
         },
         "guide": {
             "title": "完整攻略功能",
             "intro": "掌握生存恐怖体验所需的所有内容，成为偏执恐怖游戏的专家。我们的全面攻略涵盖该紧张生存冒险的所有方面。",
             "card1": {
-                "title": "<a href=\"/guides\">访客识别指南</a>",
-                "description": "通过身体特征、行为模式及调查技巧，全面指导识别危险 <a href=\"/visitors\">访客</a>。通过详细方法掌握生存策略。"
+                "title": "<a href=\"/zh/guides\">访客识别指南</a>",
+                "description": "通过身体特征、行为模式及调查技巧，全面指导识别危险 <a href=\"/zh/visitors\">访客</a>。通过详细方法掌握生存策略。"
             },
             "card2": {
-                "title": "<a href=\"/endings\">六种结局全攻略</a>",
-                "description": "逐步解锁每个结局，包括隐藏最佳结局，提供详细选择说明及生存策略，完成六种可能结果的完整攻略。"
+                "title": "<a href=\"/zh/endings\">结局攻略</a>",
+                "description": "决定让住客离开前，先确认还有哪些关键对话没有完成。"
             },
             "card3": {
-                "title": "<a href=\"/guides\">能量管理系统</a>",
+                "title": "<a href=\"/zh/guides\">能量管理系统</a>",
                 "description": "掌握基于能量的调查系统，并提供最大效率优化策略。"
             },
             "card4": {
-                "title": "<a href=\"/guides\">生存策略</a>",
+                "title": "<a href=\"/zh/guides\">生存策略</a>",
                 "description": "提供避难所管理、访客优先级及避免致命错误的高级提示。"
             },
             "card5": {
-                "title": "<a href=\"/endings\">成就指南</a>",
-                "description": "完整成就收集指南，包括达成条件及100%完成策略。"
+                "title": "<a href=\"/zh/guides#moonshine\">电视答题与酿酒</a>",
+                "description": "留意电视上的问答节目，跟着节目进度打电话参与。现在随便挑一天只答最后一题，已经拿不到蒸馏器了。"
             },
             "card6": {
-                "title": "<a href=\"/guides\">第四夜入侵者指南</a>",
+                "title": "<a href=\"/zh/guides\">第四夜入侵者指南</a>",
                 "description": "提供最具挑战之夜的关键生存策略，包括入侵者识别与防御方法。"
             }
         },
@@ -175,7 +177,7 @@
             "intro": "了解更多关于这款备受好评的恐怖视觉小说。",
             "q1": {
                 "question": "什么是《No I'm Not a Human》？",
-                "answer": "《No I'm Not a Human》是一款心理恐怖视觉小说，极端太阳活动使白天生存变得不可能。你必须在夜晚生存，识别伪装成人类的危险 <a href=\"/visitors\">访客</a>，每个关键决策都会决定你的命运。"
+                "answer": "《No I'm Not a Human》是一款心理恐怖视觉小说，极端太阳活动使白天生存变得不可能。你必须在夜晚生存，识别伪装成人类的危险 <a href=\"/zh/visitors\">访客</a>，每个关键决策都会决定你的命运。"
             },
             "q2": {
                 "question": "游戏由谁开发？",
@@ -183,7 +185,7 @@
             },
             "q3": {
                 "question": "能量系统如何运作？",
-                "answer": "你每天拥有有限的能量用于调查访客。每次检查身体部位、对话或行动都会消耗能量。你可以通过进食、饮水或休息来度过时间，但必须在调查需求与能量保存之间平衡。详细策略请查看我们的 <a href=\"/guides\">完整指南</a>。"
+                "answer": "你每天拥有有限的能量用于调查访客。每次检查身体部位、对话或行动都会消耗能量。你可以通过进食、饮水或休息来度过时间，但必须在调查需求与能量保存之间平衡。详细策略请查看我们的 <a href=\"/zh/guides\">完整指南</a>。"
             },
             "q4": {
                 "question": "这款游戏有什么独特之处？",
@@ -191,22 +193,22 @@
             },
             "q5": {
                 "question": "游戏有多少个结局？",
-                "answer": "游戏根据你的选择和与 <a href=\"/visitors\">访客</a> 的互动有多个 <a href=\"/endings\">结局</a>。每次游戏都会因你处理神秘访客及生存策略而产生不同结果。"
+                "answer": "玩家目前整理出 14 个结局，其中 3 个随 Moonshine 更新加入。 <a href=\"/zh/endings\">结局攻略</a>"
             },
             "q6": {
                 "question": "我可以在哪里游玩？",
-                "answer": "《No I'm Not a Human》可在 Windows PC 的 Steam 平台上游玩。未来计划推出主机版本。Steam 上提供试玩版本，可先体验后购买。请查看我们的 <a href=\"/download\">下载页面</a> 了解系统需求及平台兼容性。"
+                "answer": "可在 Steam 购买 Windows 版。 <a href=\"/zh/download\">下载</a>"
             },
             "q7": {
                 "question": "是否有《No I'm Not a Human》Roblox 体验可用？",
-                "answer": "是的！《No I'm Not a Human》Roblox 社区已创作了各种受原游戏启发的粉丝作品。这些《No I'm Not a Human》Roblox 游戏在多人环境中重现了访客识别、生存恐怖和道德决策的核心机制。玩家可以与朋友一起体验心理恐怖主题，同时面临关于信任和生存的相同挑战性选择。了解更多启发这些社区创作的原游戏 <a href=\"/visitors\">角色</a> 和 <a href=\"/wiki\">游戏机制</a>。"
+                "answer": "是的！《No I'm Not a Human》Roblox 社区已创作了各种受原游戏启发的粉丝作品。这些《No I'm Not a Human》Roblox 游戏在多人环境中重现了访客识别、生存恐怖和道德决策的核心机制。玩家可以与朋友一起体验心理恐怖主题，同时面临关于信任和生存的相同挑战性选择。了解更多启发这些社区创作的原游戏 <a href=\"/zh/visitors\">角色</a> 和 <a href=\"/zh/wiki\">游戏机制</a>。"
             }
         }
     },
     "GuidesPage": {
         "hero": {
             "title": "<span class=\"highlight\">《我不是人类》指南 - 完整游戏攻略</span>",
-            "description": "通过我们全面的<span class=\"highlight-text\">《我不是人类》指南</span>，掌握这款充满偏执氛围的恐怖体验，涵盖<span class=\"highlight-text\">游戏机制</span>、<span class=\"highlight-text\">能量管理</span>以及<span class=\"highlight-text\">生存策略</span>。学习在这场末日噩梦中区分真正的人类幸存者与危险访客。更多游戏信息，请访问我们的<a href=\"/\">主页</a>。",
+            "description": "通过我们全面的<span class=\"highlight-text\">《我不是人类》指南</span>，掌握这款充满偏执氛围的恐怖体验，涵盖<span class=\"highlight-text\">游戏机制</span>、<span class=\"highlight-text\">能量管理</span>以及<span class=\"highlight-text\">生存策略</span>。学习在这场末日噩梦中区分真正的人类幸存者与危险访客。更多游戏信息，请访问我们的<a href=\"/zh/\">主页</a>。",
             "navCards": {
                 "mechanics": "游戏机制",
                 "energy": "能量系统",
@@ -216,7 +218,7 @@
         },
         "mechanics": {
             "title": "游戏流程概览",
-            "subtitle": "通过我们全面的《我不是人类》指南掌握生存旅程的三个关键阶段——这是一款考验你区分朋友与敌人的心理恐怖游戏。探索所有可能的<a href=\"/endings\">结局</a>。",
+            "subtitle": "通过我们全面的《我不是人类》指南掌握生存旅程的三个关键阶段——这是一款考验你区分朋友与敌人的心理恐怖游戏。探索所有可能的<a href=\"/zh/endings\">结局</a>。",
             "stages": {
                 "stage1": {
                     "title": "学习阶段",
@@ -268,28 +270,24 @@
                     "keyPoint4": "管理增加的心理压力"
                 },
                 "night3": {
-                    "title": "第三夜：终极考验",
-                    "difficulty": "困难",
-                    "description": "最具挑战的一夜，关键选择决定最终结局。我们的《我不是人类》指南提供关键见解。",
-                    "playTime": "预计游玩时间：60-90分钟",
-                    "visitorTypesTitle": "主要访客类型：",
-                    "visitorType1": "高级冒充者",
-                    "visitorType2": "熟悉的模仿者",
-                    "visitorType3": "权威人物",
-                    "visitorType4": "最终BOSS",
+                    "title": "第三夜及之后",
+                    "description": "天气酷热，大衣男却一直喊冷。如果让他进屋，记得每天找他聊聊，推进他的故事。",
                     "strategyTitle": "策略提示",
-                    "strategyDesc": "第三夜决定游戏结局。前两夜的经验与选择将影响此夜的局势。",
-                    "keyPointsTitle": "关键要点：",
-                    "keyPoint1": "面对最高难度的判断挑战",
-                    "keyPoint2": "处理情感与理智之间的冲突",
-                    "keyPoint3": "做出影响结局的关键选择",
-                    "keyPoint4": "承受最大心理压力"
+                    "strategyDesc": "在决定他的去留前单独存档。Moonshine 更新延续了他的剧情。",
+                    "cult": "自 Moonshine 更新起，教主上门时，你可以拒绝三名教徒入屋。",
+                    "choice": "要走教团路线，须接纳三名教徒，并让他们全部活到教主再次上门。"
                 }
+            },
+            "moonshine": {
+                "title": "电视答题与酿酒",
+                "quiz": "留意电视上的问答节目，跟着节目进度打电话参与。现在随便挑一天只答最后一题，已经拿不到蒸馏器了。",
+                "still": "赢得比赛后等快递送到。去地下室找到蒸馏器，按配方放入收集的土豆。",
+                "drink": "等上两天左右，再去厨房冰箱取酒。如果快递员反复送来蒸馏器，请更新至 v1.4.11。"
             }
         },
         "energy": {
             "title": "能量管理系统",
-            "subtitle": "能量是游戏中最重要的资源。通过我们的《我不是人类》指南掌握其使用方法，才能在偏执噩梦中生存。游戏下载请访问我们的<a href=\"/download\">下载页面</a>。",
+            "subtitle": "能量是游戏中最重要的资源。通过我们的《我不是人类》指南掌握其使用方法，才能在偏执噩梦中生存。游戏下载请访问我们的<a href=\"/zh/download\">下载页面</a>。",
             "dailyAllocation": {
                 "title": "每日能量分配",
                 "description": "能量是你在游戏中最珍贵的资源。每天都会提供有限的能量，当能量耗尽时，白天将自动结束，你必须承担选择的后果。我们的《我不是人类》指南将帮助你掌握这一关键系统。",
@@ -314,10 +312,10 @@
         },
         "guests": {
             "title": "访客互动基础",
-            "subtitle": "学习如何安全评估新来访者并分类不同角色，通过我们的《我不是人类》指南生存下去。查看我们的<a href=\"/visitors\">访客数据库</a>。",
+            "subtitle": "学习如何安全评估新来访者并分类不同角色，通过我们的《我不是人类》指南生存下去。查看我们的<a href=\"/zh/visitors\">访客数据库</a>。",
             "confirmedSafe": {
                 "title": "已确认安全角色",
-                "description": "这些人物在每个游戏中都保证是真正的人类。我们的《我不是人类》指南将帮助你识别他们。访问我们的<a href=\"/visitors\">访客数据库</a>：",
+                "description": "这些人物在每个游戏中都保证是真正的人类。我们的《我不是人类》指南将帮助你识别他们。访问我们的<a href=\"/zh/visitors\">访客数据库</a>：",
                 "char1": "老绅士",
                 "char2": "年轻幸存女孩",
                 "char3": "伤痕老兵",
@@ -325,7 +323,7 @@
             },
             "confirmedThreats": {
                 "title": "已确认威胁",
-                "description": "这些实体一旦确认应立即移除。更多关于危险角色的信息，请参阅我们的<a href=\"/visitors\">访客数据库</a>：",
+                "description": "这些实体一旦确认应立即移除。更多关于危险角色的信息，请参阅我们的<a href=\"/zh/visitors\">访客数据库</a>：",
                 "char1": "敌对陌生人",
                 "char2": "穿着异常的神秘人物",
                 "char3": "预测专家",
@@ -333,8 +331,8 @@
             },
             "uncertainIndividuals": {
                 "title": "身份不确定的访客",
-                "description1": "这些访客在不同游戏中状态不一，具有不可预测性。请查看我们的<a href=\"/visitors\">访客数据库</a>获取详细分析。",
-                "description2": "进行彻底的身体检查和行为分析对于准确识别至关重要。使用我们的<a href=\"/visitors\">访客识别指南</a>获取详细策略。"
+                "description1": "这些访客在不同游戏中状态不一，具有不可预测性。请查看我们的<a href=\"/zh/visitors\">访客数据库</a>获取详细分析。",
+                "description2": "进行彻底的身体检查和行为分析对于准确识别至关重要。使用我们的<a href=\"/zh/visitors\">访客识别指南</a>获取详细策略。"
             }
         },
         "identification": {
@@ -352,7 +350,7 @@
                 },
                 "dirtyNails": {
                     "title": "肮脏/发黑的指甲",
-                    "description": "注意那些异常肮脏或发黑的指甲，与整体清洁外观形成对比。更多识别技巧请查看我们的<a href=\"/visitors\">访客数据库</a>。"
+                    "description": "注意那些异常肮脏或发黑的指甲，与整体清洁外观形成对比。更多识别技巧请查看我们的<a href=\"/zh/visitors\">访客数据库</a>。"
                 },
                 "bloodshotEyes": {
                     "title": "严重充血的眼睛",
@@ -366,12 +364,12 @@
         },
         "survival": {
             "title": "生存必备策略",
-            "subtitle": "关键规则及高级提示，通过我们的《我不是人类》指南在偏执噩梦中生存。了解更多<a href=\"/endings\">游戏结局</a>。",
+            "subtitle": "关键规则及高级提示，通过我们的《我不是人类》指南在偏执噩梦中生存。了解更多<a href=\"/zh/endings\">游戏结局</a>。",
             "criticalRule": {
                 "title": "第四夜关键规则",
                 "description1": "在<strong>第四夜</strong>你<strong>必须</strong>让至少一位访客留在家中。",
                 "description2": "当赤裸上身的“入侵者”到来并询问你是否独自一人时，你必须回答“<strong>不是</strong>”，并让至少有一个人陪伴才能生存。",
-                "description3": "这意味着即便怀疑访客，也不能消灭所有人。始终保持至少一名确认的人类访客应对第四夜遭遇。《我不是人类》指南强调这一关键规则。独自面对入侵者将导致<strong>游戏立即结束</strong>。了解更多<a href=\"/endings\">所有可能结局</a>。"
+                "description3": "这意味着即便怀疑访客，也不能消灭所有人。始终保持至少一名确认的人类访客应对第四夜遭遇。《我不是人类》指南强调这一关键规则。独自面对入侵者将导致<strong>游戏立即结束</strong>。了解更多<a href=\"/zh/endings\">所有可能结局</a>。"
             },
             "advancedTips": {
                 "title": "高级生存提示",
@@ -379,13 +377,13 @@
                     "title": "能量节约：",
                     "tip1": "优先使用免费的对话选项",
                     "tip2": "将调查重点放在真正可疑的行为上",
-                    "tip3": "不要浪费能量在明显安全的“永远是人类”角色上——参考我们的<a href=\"/visitors\">访客数据库</a>",
+                    "tip3": "不要浪费能量在明显安全的“永远是人类”角色上——参考我们的<a href=\"/zh/visitors\">访客数据库</a>",
                     "tip4": "为意外晚间访客保留能量"
                 },
                 "riskManagement": {
                     "title": "风险管理：",
                     "tip1": "立即消灭已确认访客",
-                    "tip2": "为第四夜安全保留一名确认人类——确保<a href=\"/endings\">良好结局</a>",
+                    "tip2": "为第四夜安全保留一名确认人类——确保<a href=\"/zh/endings\">良好结局</a>",
                     "tip3": "监控访客互动的行为变化",
                     "tip4": "相信行为模式，而非单一可疑事件"
                 }
@@ -394,7 +392,7 @@
                 "title": "常见<span class=\"fatal-text\">致命错误</span>避免",
                 "mistake1": {
                     "title": "消灭所有访客：",
-                    "description": "保证在第四夜入侵者到来时死亡——导致<a href=\"/endings\">坏结局</a>"
+                    "description": "保证在第四夜入侵者到来时死亡——导致<a href=\"/zh/endings\">坏结局</a>"
                 },
                 "mistake2": {
                     "title": "依赖单一特征：",
@@ -497,20 +495,20 @@
     "EndingsPage": {
         "hero": {
             "title": "<span class=\"highlight\">不，我不是人类 的结局</span>",
-            "description": "探索心理恐怖游戏中的所有可能结局。根据您在游戏中的选择，将会触发多个不同结局。在 <strong>不，我不是人类</strong> 中，结局通常在完成特定条件后达成，但有些结局也可能提前出现。我们的综合 <span class=\"highlight-text\">“不，我不是人类 结局指南”</span> 涵盖了结局对话，并解释如何达成它们。欲获取完整游戏指南，请访问我们的 <a href=\"/guides\">策略版块</a>，了解游戏的 <a href=\"/wiki\">世界和剧情</a>，或探索我们的 <a href=\"/\">游戏特色</a>。",
+            "description": "探索心理恐怖游戏中的所有可能结局。根据您在游戏中的选择，将会触发多个不同结局。在 <strong>不，我不是人类</strong> 中，结局通常在完成特定条件后达成，但有些结局也可能提前出现。我们的综合 <span class=\"highlight-text\">“不，我不是人类 结局指南”</span> 涵盖了结局对话，并解释如何达成它们。欲获取完整游戏指南，请访问我们的 <a href=\"/zh/guides\">策略版块</a>，了解游戏的 <a href=\"/zh/wiki\">世界和剧情</a>，或探索我们的 <a href=\"/zh/\">游戏特色</a>。",
             "stats": {
-                "total": "10",
+                "total": "14",
                 "totalLabel": "结局总数"
             }
         },
         "mainEndings": {
             "title": "所有游戏结局",
-            "subtitle": "通过我们的“不，我不是人类 结局指南”探索您生存旅程中的每个可能结果。结局按照游戏收藏章节中的顺序列出。了解 <a href=\"/visitors\">访客识别</a> 和 <a href=\"/guides\">生存策略</a>。",
+            "subtitle": "玩家整理出了 14 条结局路线，其中 3 条随 Moonshine 更新加入。编号仅供查阅，下含剧透。 <a href=\"/zh/visitors\">访客</a> · <a href=\"/zh/guides\">指南</a>",
             "ending1": {
                 "title": "结局1：厄运之子",
                 "subtitle": "黑暗重生",
                 "conditionsTitle": "达成条件：",
-                "condition1": "允许 <a href=\"/visitors\">诱惑女子</a> 进入你的房子",
+                "condition1": "允许 <a href=\"/zh/visitors\">诱惑女子</a> 进入你的房子",
                 "condition2": "与她互动时始终选择最善良、最不对抗的对话选项",
                 "condition3": "她到达后的第四天，她将遭遇不可避免的死亡",
                 "condition4": "与卧室的窗帘互动并搜索房子找到胎儿",
@@ -526,7 +524,7 @@
                 "conditionsTitle": "达成条件：",
                 "condition1": "在本月13日，在14日封窗之前",
                 "condition2": "确保屋内只剩下人类（收银女孩除外）",
-                "condition3": "或者，如果你完全孤身一人，也会触发相同结局",
+                "condition3": "想触发 The End?，请至少留下一名人类住客。独自撑到最后可能触发 In The Dark。",
                 "descriptionTitle": "结局对话：",
                 "description": "地下室变成了一个宇宙——窗户被砖封住，声音与钟表的滴答声融合。太阳渐落……但折磨并没有那么温柔地结束。"
             },
@@ -535,7 +533,7 @@
                 "subtitle": "被怪物困住",
                 "conditionsTitle": "达成条件：",
                 "condition1": "在本月13日，在14日封窗之前",
-                "condition2": "屋内至少保留一名 <a href=\"/visitors\">访客</a>",
+                "condition2": "屋内至少保留一名 <a href=\"/zh/visitors\">访客</a>",
                 "descriptionTitle": "结局对话：",
                 "description": "访客一直都在——黑暗中的暖意呼吸，背后的残酷低语。你将再也看不到光明，即使它回来了。"
             },
@@ -543,9 +541,9 @@
                 "title": "结局4：愿死亡洗净我们的罪！",
                 "subtitle": "加入邪教",
                 "conditionsTitle": "达成条件：",
-                "condition1": "保持所有 <a href=\"/visitors\">死亡邪教成员</a> 在屋内，直到邪教首领第二次造访",
+                "condition1": "自 Moonshine 更新起，教主上门时，你可以拒绝三名教徒入屋。 <a href=\"/zh/visitors\">访客</a>",
                 "condition2": "期间不要亲手杀死他们",
-                "condition3": "不要让他们在夜晚被 <a href=\"/visitors\">访客</a> 杀死",
+                "condition3": "不要让他们在夜晚被 <a href=\"/zh/visitors\">访客</a> 杀死",
                 "condition4": "不要让他们被FEMA带走",
                 "condition5": "满足条件后，邪教首领会邀请你加入他们",
                 "condition6": "接受邀请成为死亡崇拜者以触发结局",
@@ -584,7 +582,7 @@
                 "conditionsTitle": "达成条件：",
                 "condition1": "通过枪杀大量人类来达成",
                 "condition2": "最简单的方法是消灭一组邪教徒",
-                "condition3": "消灭足够多后，<a href=\"/visitors\">预言之人</a>会出现在你的门口",
+                "condition3": "消灭足够多后，<a href=\"/zh/visitors\">预言之人</a>会出现在你的门口",
                 "condition4": "他会宣布你的命运不可避免",
                 "condition5": "其访问后触发结局动画",
                 "descriptionTitle": "结局对话：",
@@ -594,8 +592,8 @@
                 "title": "结局8：蘑菇或厄运",
                 "subtitle": "前往蘑菇之地",
                 "conditionsTitle": "达成条件：",
-                "condition1": "允许 <a href=\"/visitors\">猫女</a> 第四夜敲门时进入屋内——开启地下室通道",
-                "condition2": "<a href=\"/visitors\">蘑菇食者</a> 首次造访，给你《微笑之书》一页线索",
+                "condition1": "允许 <a href=\"/zh/visitors\">猫女</a> 第四夜敲门时进入屋内——开启地下室通道",
+                "condition2": "<a href=\"/zh/visitors\">蘑菇食者</a> 首次造访，给你《微笑之书》一页线索",
                 "condition3": "选择地下室生长的蘑菇",
                 "condition4": "将蘑菇放入冰箱并食用",
                 "condition5": "第二天，客厅架子上出现一个苹果，旁边是你的童年玩具Toto",
@@ -613,7 +611,7 @@
                 "title": "结局9：拥抱不可避免",
                 "subtitle": "超越深渊",
                 "conditionsTitle": "达成条件：",
-                "condition1": "完成 <a href=\"/visitors\">预言之人</a> 的所有任务",
+                "condition1": "完成 <a href=\"/zh/visitors\">预言之人</a> 的所有任务",
                 "condition2": "允许猫女及其猫进入后，他在第五夜返回",
                 "condition3": "他会指示你两天内不要检查任何人",
                 "condition4": "第6、7天不要检查自己或他人",
@@ -632,7 +630,7 @@
                 "title": "结局10：义警之怒",
                 "subtitle": "检查失败",
                 "conditionsTitle": "达成条件：",
-                "condition1": "义警第二次路过你的房子时，他会要求检查是否有 <a href=\"/visitors\">访客</a> 迹象",
+                "condition1": "义警第二次路过你的房子时，他会要求检查是否有 <a href=\"/zh/visitors\">访客</a> 迹象",
                 "condition2": "要解锁此结局，必须在第10或第12夜未通过他的测试",
                 "condition3": "你必须选择向他展示身体部位：牙齿、手、眼睛、腋下或耳朵",
                 "condition4": "或者展示奥拉相机照片",
@@ -641,15 +639,21 @@
                 "descriptionTitle": "结局对话：",
                 "description": "一个试炼结束，另一个开始。现在，在人群眼中，你成为令人畏惧的人。",
                 "note": "请查阅详细指南了解如何故意未通过测试的具体信息。"
+            },
+            "routes": {
+                "dark": "独自撑到第 14 天。可以让住客自行离开或被 FEMA 带走。杀害过多人类可能提前触发 Yes, I’m a Murderer。",
+                "void": "大衣男暴露身份后仍要留下他。每天和他交谈，按要求交出尸体。义警来访时不要供出他。",
+                "house": "让小女孩和老师都留在屋里。先和女孩谈话，再说服老师留下，最后回到女孩身边完成对话。",
+                "love": "放过收银员女孩，继续和她聊照片的事。跟她进入地下通道，握住伸来的手。如果画面变黑，请检查是否已更新到 v1.4.11。"
             }
         },
         "strategyGuide": {
             "title": "通用结局策略指南",
-            "subtitle": "了解如何解锁“不，我不是人类”的不同结局。每个结局都有独特要求。首先掌握 <a href=\"/guides\">核心玩法</a>。",
+            "subtitle": "了解如何解锁“不，我不是人类”的不同结局。每个结局都有独特要求。首先掌握 <a href=\"/zh/guides\">核心玩法</a>。",
             "questBasedEndings": {
                 "title": "基于任务的结局",
                 "point1Title": "跟随特殊角色：",
-                "point1Desc": "部分结局需要完成特定角色的任务线，例如预言之人、蘑菇食者或死亡邪教首领。密切关注他们的对话和要求。更多信息请参阅我们的 <a href=\"/visitors\">访客数据库</a>。",
+                "point1Desc": "部分结局需要完成特定角色的任务线，例如预言之人、蘑菇食者或死亡邪教首领。密切关注他们的对话和要求。更多信息请参阅我们的 <a href=\"/zh/visitors\">访客数据库</a>。",
                 "point2Title": "多步骤流程：",
                 "point2Desc": "复杂结局如“蘑菇或厄运”和“拥抱不可避免”需要在多日内完成多个步骤。记录你的进度。",
                 "point3Title": "物品互动：",
@@ -658,7 +662,7 @@
             "choiceBasedEndings": {
                 "title": "基于选择的结局",
                 "point1Title": "访客管理：",
-                "point1Desc": "特定日子屋内成员组成决定部分结局。记录允许谁进入及其状态——参考我们的 <a href=\"/visitors\">访客数据库</a>。",
+                "point1Desc": "特定日子屋内成员组成决定部分结局。记录允许谁进入及其状态——参考我们的 <a href=\"/zh/visitors\">访客数据库</a>。",
                 "point2Title": "对话选项：",
                 "point2Desc": "你对FEMA特工、义警、入侵者等角色的回答会直接影响可达成结局。回答前考虑后果。",
                 "point3Title": "行为触发器：",
@@ -676,7 +680,7 @@
         },
         "tips": {
             "title": "结局解锁技巧",
-            "subtitle": "通过我们的综合“不，我不是人类 结局指南”掌握生存之道。如果你是新手，请先参考我们的 <a href=\"/\">游戏概览</a> 和 <a href=\"/guides\">新手指南</a>。",
+            "subtitle": "通过我们的综合“不，我不是人类 结局指南”掌握生存之道。如果你是新手，请先参考我们的 <a href=\"/zh/\">游戏概览</a> 和 <a href=\"/zh/guides\">新手指南</a>。",
             "generalAdvice": {
                 "title": "通用建议",
                 "tip1": "仔细观察每位访客的特征和行为",
@@ -697,28 +701,48 @@
         "hero": {
             "title": "<span class=\"highlight\">《我不是人类》访客 - 完整角色指南</span>",
             "subtitle": "通过我们全面的<span class=\"highlight-text\">《我不是人类》访客</span>百科掌握心理恐怖体验",
-            "description": "<p><strong>警告：</strong>本文包含剧透内容，直接或间接涉及本文档中描述的作品或角色的剧情、结局及反转元素。</p><p>《我不是人类》中共有<strong>56位角色</strong>，要查看所有角色，你必须亲自游玩。在旧的演示版本中，大部分角色已固定，因此第二轮游戏的难度迅速降低，但正式版本中，大部分角色的身份、外观及出现顺序都是随机决定的。</p><p>我们全面的<span class=\"highlight-text\">《我不是人类》访客</span>指南提供了你在这款心理恐怖游戏中可能遇到的每个角色的详细信息。无论你寻找人类盟友还是危险访客，我们的<span class=\"highlight-text\">《我不是人类》访客</span>数据库都能满足你的需求。更多游戏信息，请访问我们的<a href=\"/\">首页</a>。</p>"
+            "description": "<p><strong>警告：</strong>本文包含剧透内容，直接或间接涉及本文档中描述的作品或角色的剧情、结局及反转元素。</p><p>查阅上门求助的人物、结伴出现的群体，以及影响他们命运的关键选择。</p><p><a href=\"/zh/endings\">结局攻略</a> · <a href=\"/zh/guides\">指南</a></p>"
         },
         "mainCharacters": {
             "title": "《我不是人类》访客 - 主要角色",
             "hero": {
                 "name": "主角 (Hero)",
                 "role": "主角",
-                "description": "<strong>《我不是人类》</strong>的主角。一名独居在城市外的男子，由于太阳理想现象，他会送走或驱赶来访的人。从图片中可以看出，在所有主角描绘的插图中，你始终穿着蓝色高领毛衣。如果手持霰弹枪，而对方被怀疑是访客，你会毫不犹豫地瞄准开枪。这位与外界交流不多的隐士孤独者被描绘为兄弟。我们的<span class=\"highlight-text\">《我不是人类》访客</span>指南涵盖了他的完整故事。了解更多请查看<a href=\"/guides\">游戏策略</a>。"
+                "description": "<strong>《我不是人类》</strong>的主角。一名独居在城市外的男子，由于太阳理想现象，他会送走或驱赶来访的人。从图片中可以看出，在所有主角描绘的插图中，你始终穿着蓝色高领毛衣。如果手持霰弹枪，而对方被怀疑是访客，你会毫不犹豫地瞄准开枪。这位与外界交流不多的隐士孤独者被描绘为兄弟。我们的<span class=\"highlight-text\">《我不是人类》访客</span>指南涵盖了他的完整故事。了解更多请查看<a href=\"/zh/guides\">游戏策略</a>。"
             },
             "cat": {
                 "name": "猫",
                 "role": "动物伙伴",
-                "description": "在《我不是人类》正式版中新增的动物。尖脸猫，当你送来猫女时，它会出现。与其他角色不同，它通常以3D形式呈现，并且与猫女分开处理，因此导入后无需射杀猫女。你可以与其互动或抚摸，并通过杂货配送服务喂食。由于它在黑暗世界观中具有治愈效果，也深受玩家喜爱。我们的<span class=\"highlight-text\">《我不是人类》访客</span>数据库包含了所有宠物互动。了解更多请访问<a href=\"/wiki\">游戏背景</a>。"
+                "description": "在《我不是人类》正式版中新增的动物。尖脸猫，当你送来猫女时，它会出现。与其他角色不同，它通常以3D形式呈现，并且与猫女分开处理，因此导入后无需射杀猫女。你可以与其互动或抚摸，并通过杂货配送服务喂食。由于它在黑暗世界观中具有治愈效果，也深受玩家喜爱。我们的<span class=\"highlight-text\">《我不是人类》访客</span>数据库包含了所有宠物互动。了解更多请访问<a href=\"/zh/wiki\">游戏背景</a>。"
             }
         },
         "guestCharacters": {
+            "tourist": {
+                "name": "游客",
+                "role": "浴室",
+                "desc1": "对照右手小指下方的斑块和眼睛。如果同时出现暗红斑和眼睛充血，就要警惕。"
+            },
+            "storyteller": {
+                "name": "童话爱好者",
+                "role": "客厅",
+                "desc1": "别只顾着听故事，先检查指甲和眼睛。黑指甲加上红眼是危险信号。"
+            },
+            "rockstar": {
+                "name": "摇滚乐手",
+                "role": "客厅",
+                "desc1": "遇到这名客厅住客时，别只凭黑色照片下结论。再检查他的腋下。"
+            },
+            "punk": {
+                "name": "朋克女孩",
+                "role": "书房",
+                "desc1": "观察瞳孔反应并检查牙龈。瞳孔反应慢且牙龈出血时要格外小心。"
+            },
             "title": "《我不是人类》访客 - 客人角色",
             "neighbor": {
                 "name": "邻居",
                 "role": "教程角色（人类）",
                 "description1": "在<strong>《我不是人类》</strong>中作为主角的男人。他有妻子和女儿。第一天，他来到主角家，告诉你将会有许多人从城市涌来，他是游戏教程角色，建议不要轻易说自己是人类或访客。",
-                "description2": "然而，由于他意外接待了访客，最终被访客杀害。他是一个相信他人的性格，不愿成为访客，他如此信任来访者，以至于无法忽略访客的存在。幸运的是，他的女儿先被送出并获救，但随着房屋消失，他的身体估计被烧毁。我们的<span class=\"highlight-text\">《我不是人类》访客</span>指南记录了他悲惨的故事。了解不同的<a href=\"/endings\">剧情结局</a>。"
+                "description2": "然而，由于他意外接待了访客，最终被访客杀害。他是一个相信他人的性格，不愿成为访客，他如此信任来访者，以至于无法忽略访客的存在。幸运的是，他的女儿先被送出并获救，但随着房屋消失，他的身体估计被烧毁。我们的<span class=\"highlight-text\">《我不是人类》访客</span>指南记录了他悲惨的故事。了解不同的<a href=\"/zh/endings\">剧情结局</a>。"
             },
             "girlNextDoor": {
                 "name": "邻家女孩",
@@ -730,19 +754,19 @@
                 "name": "长腿哥",
                 "role": "首位固定客人（人类）",
                 "description1": "除邻居外，身材高挑、四肢修长的男子，是<strong>《我不是人类》</strong>中固定的首位客人。他被安置在酒吧，因性格棱角分明被驱逐后漂浮不定。",
-                "description2": "如果你送他进屋，会待在客厅。即便是真人，其他角色也常有访客迹象，而此男子可靠，无任何访客迹象。在主角喝啤酒时偷偷溜出。我们的<span class=\"highlight-text\">《我不是人类》访客</span>指南确认他始终是人类。详情请查看<a href=\"/guides\">身份识别指南</a>。"
+                "description2": "如果你送他进屋，会待在客厅。即便是真人，其他角色也常有访客迹象，而此男子可靠，无任何访客迹象。在主角喝啤酒时偷偷溜出。我们的<span class=\"highlight-text\">《我不是人类》访客</span>指南确认他始终是人类。详情请查看<a href=\"/zh/guides\">身份识别指南</a>。"
             },
             "cashier": {
                 "name": "收银员",
                 "role": "第二位固定客人（访客）",
                 "description1": "除邻居外，固定为第二位客人的女性，短发且右肩明显不平衡。她自称失业，曾在此之前与访客接触，表现出严重焦虑。",
-                "description2": "她牙齿非常整齐，这是访客的首个迹象。最近声称做过牙科治疗，但不记得何时治疗。她是典型访客，拥有所有访客迹象，但与其他怀有恶意的访客不同，她非常礼貌。消灭她后，会留下<a href=\"/blog/how-to-know-killed-visitor\">明显的视觉标志确认她是访客</a>。了解更多<a href=\"/wiki\">访客特征</a>。"
+                "description2": "她牙齿非常整齐，这是访客的首个迹象。最近声称做过牙科治疗，但不记得何时治疗。她是典型访客，拥有所有访客迹象，但与其他怀有恶意的访客不同，她非常礼貌。消灭她后，会留下<a href=\"/blog/how-to-know-killed-visitor\">明显的视觉标志确认她是访客</a>。了解更多<a href=\"/zh/wiki\">访客特征</a>。"
             },
             "char5": {
                 "name": "大衣男",
                 "role": "神秘访客",
-                "desc1": "穿着大衣的男子。尽管太阳理想现象让环境炎热，但他的世界观仍显寒冷。如果要求脱下大衣，他会拒绝。如果送他进屋，会待在客厅男性旁边。",
-                "desc2": "他说自己厌倦了生活，认为世界末日既不快乐也不悲伤。当人们询问彼此能力时，他会否认，表示曾因麻烦自己和他人的人而受伤。"
+                "desc1": "天气酷热，大衣男却一直喊冷。如果让他进屋，记得每天找他聊聊，推进他的故事。",
+                "desc2": "在决定他的去留前单独存档。Moonshine 更新延续了他的剧情。"
             },
             "char6": {
                 "name": "寡妇",
@@ -766,25 +790,25 @@
                 "name": "外科医生",
                 "role": "医生",
                 "desc1": "年长男子，曾是主角附近医院的医生。访客逃离混乱的医院，据说他发现了主角的房子并试图破门而入。",
-                "desc2": "允许他进屋后，他会帮助任何人并表示可以治疗。如果送他进屋，会待在衣柜。眼睛非常特殊，瞳孔过大且有两个瞳孔。更多角色细节请访问我们的<a href=\"/\">主页</a>。"
+                "desc2": "允许他进屋后，他会帮助任何人并表示可以治疗。如果送他进屋，会待在衣柜。眼睛非常特殊，瞳孔过大且有两个瞳孔。更多角色细节请访问我们的<a href=\"/zh/\">主页</a>。"
             },
             "char10": {
                 "name": "房东夫人",
                 "role": "房东",
                 "desc1": "50岁出头的中年女性。胖妇人，穿黄色衬衫和蓝色裙子。如果送她进屋，会待在图书馆。若问找谁，她说没找人；若问身份，她自称房东。",
-                "desc2": "住在那里的人因建筑曝光被各系列代理驱逐。如果你决定射击她，她在临死前会笑着说会一样。探索更多不同场景的<a href=\"/endings\">角色结局</a>。"
+                "desc2": "住在那里的人因建筑曝光被各系列代理驱逐。如果你决定射击她，她在临死前会笑着说会一样。探索更多不同场景的<a href=\"/zh/endings\">角色结局</a>。"
             },
             "char11": {
                 "name": "奶奶",
                 "role": "老年女性",
                 "desc1": "年老且胖的女性。她行走很久后，失去了生活记录，请求在你家休息。如果送她进屋，会待在客厅。",
-                "desc2": "检查手时异常，有六根手指。与其他角色相比，面部表情实现得更加丰富。仔细看，脸部有流淌的效果。了解更多<a href=\"/guides\">角色识别</a>技巧。"
+                "desc2": "检查手时异常，有六根手指。与其他角色相比，面部表情实现得更加丰富。仔细看，脸部有流淌的效果。了解更多<a href=\"/zh/guides\">角色识别</a>技巧。"
             },
             "char12": {
                 "name": "隐士/猎人",
                 "role": "森林居民",
                 "desc1": "蓄胡须、穿红格子衣的男子。原本住在森林小屋中，靠近森林护林员生活。据说只通过无线电了解访客情况，没有电视。",
-                "desc2": "送他进屋，会待在厨房。每次交付啤酒时，他会讲述自己的故事。令人惊讶的是，入侵者遇到的是人类，但入侵者被拒绝送回家。查看我们数据库中全面的<a href=\"/wiki\">角色分析</a>。"
+                "desc2": "送他进屋，会待在厨房。每次交付啤酒时，他会讲述自己的故事。令人惊讶的是，入侵者遇到的是人类，但入侵者被拒绝送回家。查看我们数据库中全面的<a href=\"/zh/wiki\">角色分析</a>。"
             },
             "char13": {
                 "name": "西装男",
@@ -802,7 +826,7 @@
                 "name": "双胞胎姐妹",
                 "role": "双胞胎",
                 "desc1": "双胞胎姐妹。父母去世后，两人一同请求帮助。送进屋会待在客厅。尽管两人同行，访客仍需单独测试。",
-                "desc2": "如果杀死其中一人，剩下的会变成哭泣精灵。从此无法交谈或配合调查，只能杀死或放置。探索更多<a href=\"/endings\">剧情后果</a>。"
+                "desc2": "如果杀死其中一人，剩下的会变成哭泣精灵。从此无法交谈或配合调查，只能杀死或放置。探索更多<a href=\"/zh/endings\">剧情后果</a>。"
             },
             "char16": {
                 "name": "咒骂者（愤怒男）",
@@ -813,7 +837,7 @@
             "char17": {
                 "name": "少年",
                 "role": "迷失青年",
-                "desc1": "寻找失踪朋友的年轻男子。完全不了解外部情况，大部分对话都与父母相关，非常不安。送进屋会待在客厅。完整游戏体验请<a href=\"/download\">立即下载</a>。"
+                "desc1": "寻找失踪朋友的年轻男子。完全不了解外部情况，大部分对话都与父母相关，非常不安。送进屋会待在客厅。完整游戏体验请<a href=\"/zh/download\">立即下载</a>。"
             },
             "char18": {
                 "name": "猫女",
@@ -847,8 +871,8 @@
             "char23": {
                 "name": "死亡信徒",
                 "role": "邪教成员",
-                "desc1": "三位信奉死亡的信徒。送进屋会待在图书馆。该事件强制在第八晚进行，因此信徒所在位置的其他客人会自动被驱逐。",
-                "desc2": "在神道中心情况下，是少数有专属位置的角色之一。"
+                "desc1": "三名教徒入屋后会一起待在书房。",
+                "desc2": "自 Moonshine 更新起，教主上门时，你可以拒绝三名教徒入屋。"
             },
             "char24": {
                 "name": "恶棍",
@@ -1013,8 +1037,8 @@
             "char6": {
                 "name": "Apostle",
                 "role": "死亡教派领袖",
-                "desc1": "崇拜“死亡”的社会主义者。他拜访主角家，强行交付三名信徒。三天后，如果其中一人死去或离家，他会责怪主角并离开。",
-                "desc2": "如果三人都健在，他会建议参与其意识，“死亡”将净化我们的罪！引导至结局。"
+                "desc1": "要走教团路线，须接纳三名教徒，并让他们全部活到教主再次上门。",
+                "desc2": "教主再次发出邀请时，选择加入教团。少一名教徒，这条路线就会中断。"
             },
             "char7": {
                 "name": "Roobi Boy (Yellow Boy)",
@@ -1051,95 +1075,102 @@
             "title": "<span class=\"highlight\">《No I'm Not a Human》- PC下载</span>",
             "subtitle": "下载这款心理恐怖游戏，开启未知的冒险旅程",
             "description1": "体验令人毛骨悚然的 <strong>《No I'm Not a Human》</strong> 世界——这是一款第一人称心理恐怖视觉小说，将考验你的生存本能并挑战你对现实的认知。准备<strong>《No I'm Not a Human》PC下载</strong>，沉浸在这款令人恐惧的生存体验中。",
-            "description2": "立即下载，探索谁值得信任——在这个令人恐惧的游戏中，访客可能并非表面所见。关于<strong>《No I'm Not a Human》PC下载</strong>的说明和要求，请查看下方的系统规格。更多游戏信息，请访问我们的 <a href=\"/\">主页</a>。"
+            "description2": "立即下载，探索谁值得信任——在这个令人恐惧的游戏中，访客可能并非表面所见。关于<strong>《No I'm Not a Human》PC下载</strong>的说明和要求，请查看下方的系统规格。更多游戏信息，请访问我们的 <a href=\"/zh/\">主页</a>。"
         },
         "requirements": {
             "title": "《No I'm Not a Human》系统需求",
-            "description": "确认你的电脑配置是否符合游戏要求，以获得最佳游戏体验。通过我们的 <a href=\"/guides\">全面指南</a>了解更多游戏信息。",
+            "description": "确认你的电脑配置是否符合游戏要求，以获得最佳游戏体验。通过我们的 <a href=\"/zh/guides\">全面指南</a>了解更多游戏信息。",
             "minimum": {
                 "title": "最低配置",
-                "os": "Windows 7/8/10/11 (64位)",
-                "processor": "Intel Core i3-2100 / AMD FX-6100",
-                "memory": "4 GB 内存",
-                "graphics": "支持 DirectX 11 的显卡",
-                "directx": "版本 11",
-                "storage": "需要 2 GB 可用空间",
-                "sound": "DirectX 兼容声卡"
+                "os": "Windows 10",
+                "processor": "Intel Core i5",
+                "memory": "2 GB RAM",
+                "graphics": "GTX 960"
             },
             "recommended": {
                 "title": "推荐配置",
-                "os": "Windows 10/11 (64位)",
-                "processor": "Intel Core i5-4590 / AMD FX-8350",
-                "memory": "8 GB 内存",
-                "graphics": "NVIDIA GTX 960 / AMD R9 280",
-                "directx": "版本 11",
-                "storage": "需要 4 GB 可用空间",
-                "sound": "独立声卡（推荐）"
+                "os": "Windows 10",
+                "processor": "Intel Core i5",
+                "memory": "2 GB RAM",
+                "graphics": "GTX 960"
             },
             "labels": {
                 "os": "操作系统：",
                 "processor": "处理器：",
                 "memory": "内存：",
-                "graphics": "显卡：",
-                "directx": "DirectX：",
-                "storage": "存储：",
-                "sound": "声卡："
+                "graphics": "显卡："
             }
         },
         "compatibility": {
             "title": "平台兼容性",
             "windows": {
                 "name": "Windows",
-                "description": "原生支持，最佳游戏体验平台。查看我们的 <a href=\"/visitors\">角色数据库</a> 获取详细信息。",
-                "supported": "Windows 7 及以上",
-                "recommended": "Windows 10/11"
+                "description": "原生支持，最佳游戏体验平台。查看我们的 <a href=\"/zh/visitors\">角色数据库</a> 获取详细信息。",
+                "supported": "Windows 10",
+                "recommended": "Windows 10"
             },
             "linux": {
                 "name": "Linux",
-                "description": "通过 Proton 兼容层运行，性能良好。探索游戏中的所有 <a href=\"/endings\">可能结局</a>。",
-                "proton": "7.0 或更高版本",
-                "distributions": "Ubuntu, Fedora, Arch"
+                "description": "Steam 列出的是 Windows 版，未指定 Linux 所需的 Proton 版本。"
             },
             "steamDeck": {
                 "name": "Steam Deck",
-                "description": "已验证，支持掌机模式游戏。探索我们的完整 <a href=\"/wiki\">游戏百科</a>。",
+                "description": "已验证，支持掌机模式游戏。探索我们的完整 <a href=\"/zh/wiki\">游戏百科</a>。",
                 "status": "Steam Deck 已验证",
                 "controls": "触控屏 + 手柄"
             },
             "labels": {
                 "supported": "支持版本：",
                 "recommended": "推荐版本：",
-                "proton": "推荐 Proton：",
-                "distributions": "发行版：",
                 "status": "状态：",
                 "controls": "操作方式："
             }
         },
         "languages": {
             "title": "语言支持",
-            "description": "游戏支持多语言，适合全球玩家。详细语言信息请访问我们的 <a href=\"/\">主页</a>。",
+            "description": "Steam 列出的 18 种语言均支持界面和字幕，均未标注支持完整配音。",
             "tableHeaders": {
                 "language": "语言",
                 "interface": "界面",
                 "audio": "完整语音",
                 "subtitles": "字幕"
-            }
+            },
+            "names": [
+                "英语",
+                "俄语",
+                "法语",
+                "德语",
+                "西班牙语（西班牙）",
+                "西班牙语（拉丁美洲）",
+                "日语",
+                "韩语",
+                "葡萄牙语（巴西）",
+                "葡萄牙语（葡萄牙）",
+                "中文（简体）",
+                "中文（繁体）",
+                "阿拉伯语",
+                "乌克兰语",
+                "意大利语",
+                "波兰语",
+                "土耳其语",
+                "越南语"
+            ]
         },
         "gameInfo": {
             "title": "游戏信息",
-            "description": "关于游戏的基本信息。通过我们的 <a href=\"/guides\">攻略指南</a>了解更多玩法机制。",
+            "description": "关于游戏的基本信息。通过我们的 <a href=\"/zh/guides\">攻略指南</a>了解更多玩法机制。",
             "basicInfo": {
                 "title": "基本信息",
                 "name": "寻找伪人 (No I'm Not a Human)",
                 "genre": "独立, 模拟",
-                "developer": "Trioskaz - 了解更多 <a href=\"/wiki\">开发历史</a>",
+                "developer": "Trioskaz - 了解更多 <a href=\"/zh/wiki\">开发历史</a>",
                 "publisher": "CRITICAL REFLEX",
                 "series": "CRITICAL REFLEX",
-                "releaseDate": "2025年9月15日 - 探索 <a href=\"/endings\">故事结局</a>"
+                "releaseDate": "2025年9月15日 - 探索 <a href=\"/zh/endings\">故事结局</a>"
             },
             "download": {
                 "title": "《No I'm Not a Human》PC下载",
-                "description": "准备好开始生存之旅了吗？<strong>《No I'm Not a Human》PC下载</strong>现已在 Steam 上提供。在开始前查看我们的 <a href=\"/visitors\">角色指南</a>。",
+                "description": "准备好开始生存之旅了吗？<strong>《No I'm Not a Human》PC下载</strong>现已在 Steam 上提供。在开始前查看我们的 <a href=\"/zh/visitors\">角色指南</a>。",
                 "steamButton": "在 Steam 上下载"
             },
             "labels": {
@@ -1157,33 +1188,34 @@
             "title": "《No I'm Not a Human》Wiki - 完整游戏百科",
             "subtitle": "通过我们全面的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 掌握心理恐怖体验",
             "description1": "<strong>《No, I'm not a Human》</strong> 是由俄罗斯工作室 <strong>Trioskaz</strong> 开发，并由 <strong>Critical Reflex</strong> 发行的第一人称恐怖视觉小说游戏。该游戏于 <strong>2025年9月15日</strong> 在 Steam 上发布，仅适用于 Windows。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 提供对这一恐怖体验的完整覆盖。游戏演示版于 <strong>2025年6月9日</strong> 在 Steam 发布。",
-            "description2": "游戏发生在一个太阳活动急剧增强、导致全球变暖灾难性加剧的世界中。玩家扮演一名无名男性主角，居住在城镇郊区的房屋中。每晚都有陌生人敲门寻求躲避白天高温，玩家必须决定是否让他们进入。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 涵盖这一生存噩梦的各个方面。更多游戏信息，请访问我们的 <a href=\"/\">主页</a>。"
+            "description2": "游戏发生在一个太阳活动急剧增强、导致全球变暖灾难性加剧的世界中。玩家扮演一名无名男性主角，居住在城镇郊区的房屋中。每晚都有陌生人敲门寻求躲避白天高温，玩家必须决定是否让他们进入。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 涵盖这一生存噩梦的各个方面。更多游戏信息，请访问我们的 <a href=\"/zh/\">主页</a>。"
         },
         "gameplay": {
             "title": "《No I'm Not a Human》玩法指南",
             "coreMechanics": {
                 "title": "核心机制",
                 "description1": "<strong>《No I'm Not a Human》</strong> 结合了 2D 与 3D 图形元素。在白天，玩家可以与房屋访客交谈，并检查他们是否存在可能表明其为访客（Visitor）的迹象。每天的电视广播会揭示一个新的物理特征，用于识别访客。这些特征通常是环境性的，包括完美牙齿、脏指甲和血丝眼。",
-                "description2": "访客可能不会表现出所有特征，部分人类可能会表现出一些特征，而且房屋访客不一定同意被检查。夜晚还有其他类型的访客，例如“闯入者”（Intruder，游戏关键艺术中描绘），如果玩家独自居住将强行进入房屋；政府工作人员要求暂时交出随机访客以进行访客检测；持枪义警会要求检查玩家是否有访客特征；以及末日教成员被政府通缉。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 涵盖了所有复杂互动。详尽玩法提示，请查看我们的 <a href=\"/guides\">攻略指南</a>。"
+                "description2": "访客可能不会表现出所有特征，部分人类可能会表现出一些特征，而且房屋访客不一定同意被检查。夜晚还有其他类型的访客，例如“闯入者”（Intruder，游戏关键艺术中描绘），如果玩家独自居住将强行进入房屋；政府工作人员要求暂时交出随机访客以进行访客检测；持枪义警会要求检查玩家是否有访客特征；以及末日教成员被政府通缉。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 涵盖了所有复杂互动。详尽玩法提示，请查看我们的 <a href=\"/zh/guides\">攻略指南</a>。"
             },
             "energySystem": {
                 "title": "能量管理系统",
                 "description1": "在 <strong>《No I'm Not a Human》</strong> 中，玩家每天拥有有限的“能量”，结束当天阶段前必须消耗所有能量点。这可以通过检查访客的特定身体部位是否有访客特征，或者通过喝啤酒来度过时间来完成。如果房屋中有很多访客，玩家每天可能无法检查所有人。",
-                "description2": "每次检查后，玩家需要选择用霰弹枪杀死访客或听他们解释为何表现出访客特征。误杀人类不会有直接惩罚。然而，如果访客未被消灭，他们将在玩家睡觉时随机杀害人类访客。了解<a href=\"/blog/how-to-know-killed-visitor\">如何根据视觉线索判断你杀死的是访客还是人类</a>。我们全面的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 提供了详细的能量管理策略。了解更多 <a href=\"/visitors\">访客识别</a> 技巧。"
-            }
+                "description2": "每次检查后，玩家需要选择用霰弹枪杀死访客或听他们解释为何表现出访客特征。误杀人类不会有直接惩罚。然而，如果访客未被消灭，他们将在玩家睡觉时随机杀害人类访客。了解<a href=\"/blog/how-to-know-killed-visitor\">如何根据视觉线索判断你杀死的是访客还是人类</a>。我们全面的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 提供了详细的能量管理策略。了解更多 <a href=\"/zh/visitors\">访客识别</a> 技巧。"
+            },
+            "moonshine": "Moonshine 新增了三个结局。参加电视问答赢得蒸馏器后，可以在地下室用土豆酿酒。 <a href=\"/zh/guides#moonshine\">电视答题与酿酒</a>"
         },
         "plot": {
             "title": "《No I'm Not a Human》剧情与故事",
             "solarCatastrophe": {
                 "title": "太阳灾难",
                 "description1": "在 <strong>《No I'm Not a Human》</strong> 中，太阳活动突然急剧增强，使地球白天受到刺眼光线和难以忍受的高温折磨。随着温度持续上升并很快达到致命水平，当局（英文译为 FEMA，俄语原文为 EMERCOM）警告市民白天待在室内，迫使人们采用夜间生活方式。",
-                "description2": "夜晚，人们开始遇到神秘且敌对的“访客”，他们伪装成人类，据说从地下出现，利用外貌赢得受害者信任并杀害他们。访客有一些与人类不同的身体特征，当局通过新闻广播尽力向民众告知这些特征。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 详细探索这一恐怖世界。发现游戏中所有 <a href=\"/endings\">可能结局</a>。"
+                "description2": "夜晚，人们开始遇到神秘且敌对的“访客”，他们伪装成人类，据说从地下出现，利用外貌赢得受害者信任并杀害他们。访客有一些与人类不同的身体特征，当局通过新闻广播尽力向民众告知这些特征。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 详细探索这一恐怖世界。发现游戏中所有 <a href=\"/zh/endings\">可能结局</a>。"
             },
             "protagonistJourney": {
                 "title": "主角的旅程",
-                "description1": "主角是一名独行者，在危机爆发前多年避免外出。他的邻居前来拜访并提醒采取预防措施，尤其是允许需要躲避白天高温的人进入房屋，因为访客似乎会攻击人类群体。查看详细 <a href=\"/guides\">生存策略</a> 来管理访客。",
+                "description1": "主角是一名独行者，在危机爆发前多年避免外出。他的邻居前来拜访并提醒采取预防措施，尤其是允许需要躲避白天高温的人进入房屋，因为访客似乎会攻击人类群体。查看详细 <a href=\"/zh/guides\">生存策略</a> 来管理访客。",
                 "description2": "随着时间推移，太阳灾难愈发严重，社会开始崩溃。大规模野火席卷乡村，访客屠杀警察与军队巡逻队，城市被隔离，医院关闭，实施戒严，爆发反政府暴乱。最终，热浪使人类即使在夜晚也无法安全外出。",
-                "description3": "结局取决于主角的选择和互动。在其中一个结局中，主角认为留在地表太危险，便与房屋中的人们一起下到地下，完全隔绝外界。完整游戏详情，请返回我们的 <a href=\"/\">主页</a>。"
+                "description3": "结局取决于主角的选择和互动。在其中一个结局中，主角认为留在地表太危险，便与房屋中的人们一起下到地下，完全隔绝外界。完整游戏详情，请返回我们的 <a href=\"/zh/\">主页</a>。"
             }
         },
         "characters": {
@@ -1195,7 +1227,7 @@
                 "youngSurvivor": "<strong>年轻幸存女孩</strong> - 始终确认是人类，可安全接纳，无需检查",
                 "scarredVeteran": "<strong>受伤老兵</strong> - 始终确认是人类，可安全接纳，无需检查",
                 "grievingMother": "<strong>悲痛母亲</strong> - 始终确认是人类，可安全接纳，无需检查",
-                "footer": "完整角色列表及详细资料，请访问我们的 <a href=\"/visitors\">访客数据库</a>。"
+                "footer": "完整角色列表及详细资料，请访问我们的 <a href=\"/zh/visitors\">访客数据库</a>。"
             },
             "confirmedThreats": {
                 "title": "确认威胁角色",
@@ -1211,7 +1243,7 @@
                 "governmentWorker": "<strong>政府工作人员</strong> - 需要暂时交出随机访客进行访客检测",
                 "armedVigilante": "<strong>持枪义警</strong> - 会要求检查玩家是否有访客特征，可能具有危险性",
                 "doomCult": "<strong>末日教成员</strong> - 被政府通缉，可能有自己的企图",
-                "footer": "详细角色分析，请查看我们的 <a href=\"/visitors\">访客详细资料</a>。"
+                "footer": "详细角色分析，请查看我们的 <a href=\"/zh/visitors\">访客详细资料</a>。"
             },
             "visitorTraits": {
                 "title": "访客识别特征",
@@ -1220,7 +1252,7 @@
                 "dirtyNails": "<strong>脏/黑指甲</strong> - 指甲异常脏或发黑，与整体干净外观形成对比。皮肤上可能也有皮疹",
                 "bloodshotEyes": "<strong>血丝眼</strong> - 眼睛红得厉害，比普通疲劳或压力更严重，同时瞳孔快速移动",
                 "hairlessArmpits": "<strong>无腋毛</strong> - 访客腋下无毛，可在身体检查中确认。可能仍有毛发，但可能被霉菌覆盖",
-                "warning": "<strong>重要提示：</strong> 在 <strong>《No I'm Not a Human》</strong> 中，访客可能不会表现出所有特征，人类可能会表现部分特征。要安全识别访客，至少需要确认 <strong>两种</strong>特征——不要仅依赖单一特征。我们的全面 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 提供详细识别策略。更多生存技巧，请查看我们的 <a href=\"/guides\">全面攻略</a>。"
+                "warning": "<strong>重要提示：</strong> 在 <strong>《No I'm Not a Human》</strong> 中，访客可能不会表现出所有特征，人类可能会表现部分特征。要安全识别访客，至少需要确认 <strong>两种</strong>特征——不要仅依赖单一特征。我们的全面 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 提供详细识别策略。更多生存技巧，请查看我们的 <a href=\"/zh/guides\">全面攻略</a>。"
             }
         },
         "development": {
@@ -1230,7 +1262,7 @@
                 "description1": "<strong>《No, I'm not a Human》</strong> 的原型首次亮相于 <strong>Violent Horror Stories: Anthology</strong>，这是由四名不同开发者制作的四款短篇恐怖游戏合集，于 <strong>2024年8月6日</strong> 在 Steam 发布。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 记录了完整历程。",
                 "description2": "随后，《No, I'm not a Human》的开发者 Trioskaz 于 <strong>2024年9月4日</strong> 宣布将制作“扩展版”，增加角色、事件和机制。",
                 "description3": "2024年10月31日，开发者在 Steam 社区发布了一篇名为“《No, I'm not a Human ARG!》”的帖子。解读后，相关网站内容可查看。你可以通过与居民交谈和解谜观看视频。",
-                "description4": "扩展版《No I'm Not a Human》演示于 <strong>2025年6月9日</strong> 在 Steam 发布。截至 <strong>2025年6月16日</strong>，游戏在 Steam 上已有超过 <strong>50万用户</strong> 收藏。我们的全面 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 涵盖了所有开发里程碑。<a href=\"/download\">立即下载游戏</a>，开启你的生存之旅。"
+                "description4": "扩展版《No I'm Not a Human》演示于 <strong>2025年6月9日</strong> 在 Steam 发布。截至 <strong>2025年6月16日</strong>，游戏在 Steam 上已有超过 <strong>50万用户</strong> 收藏。我们的全面 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 涵盖了所有开发里程碑。<a href=\"/zh/download\">立即下载游戏</a>，开启你的生存之旅。"
             }
         },
         "reception": {
@@ -1238,14 +1270,14 @@
             "criticalAcclaim": {
                 "title": "媒体评价与玩家反馈",
                 "description1": "<strong>《No, I'm not a Human》</strong> 被描述为\"充满恐惧与偏执感\"，具有\"超现实、风格化美学\"，让玩家对自身行为的道德性产生担忧。多位记者将其与 <strong>Papers, Please</strong> 相比，强调其道德复杂性与决策机制。我们的 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 汇集了所有评价洞见。",
-                "description2": "游戏的恐怖氛围设计因能够产生真实的恐惧与偏执感而受到赞赏。评论指出，游戏迫使玩家做出艰难的道德选择，质疑自身行为，创造了独特的心理恐怖体验。了解游戏的更多 <a href=\"/endings\">剧情结局</a>。",
-                "description3": "《No I'm Not a Human》的超现实风格美学因其独特的恐怖视觉表现获得广泛好评，并且与 Papers, Please 的比较突出了其创新的决策型玩法。我们的全面 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 分析了所有媒体视角。更多内容请访问我们的 <a href=\"/\">主页</a>。"
+                "description2": "游戏的恐怖氛围设计因能够产生真实的恐惧与偏执感而受到赞赏。评论指出，游戏迫使玩家做出艰难的道德选择，质疑自身行为，创造了独特的心理恐怖体验。了解游戏的更多 <a href=\"/zh/endings\">剧情结局</a>。",
+                "description3": "《No I'm Not a Human》的超现实风格美学因其独特的恐怖视觉表现获得广泛好评，并且与 Papers, Please 的比较突出了其创新的决策型玩法。我们的全面 <span class=\"highlight-text\">《No I'm Not a Human》Wiki</span> 分析了所有媒体视角。更多内容请访问我们的 <a href=\"/zh/\">主页</a>。"
             },
             "communityCreations": {
                 "title": "社区创作与《No I'm Not a Human》Roblox 体验",
                 "description1": "《No I'm Not a Human》社区已将游戏独特的恐怖氛围扩展到原版游戏之外，创作了各种粉丝作品和改编。在这些创意表达中，<strong>《No I'm Not a Human》Roblox</strong> 体验已获得显著人气，让玩家在新的互动形式中探索心理恐怖主题。",
                 "description2": "这些<strong>《No I'm Not a Human》Roblox</strong> 游戏和体验捕捉了原游戏访客识别机制、生存恐怖元素和道德决策挑战的精髓。玩家可以在多人环境中体验偏执驱动的游戏玩法，与朋友分享恐怖体验，同时面临关于信任的相同艰难选择。",
-                "description3": "《No I'm Not a Human》Roblox 社区创作展现了游戏的持久影响力和粉丝群体的创意参与。这些体验证明了游戏的核心机制如何在不同平台上转换，保持了心理紧张和道德复杂性，使《No I'm Not a Human》成为如此引人入胜的恐怖体验。了解更多启发这些社区创作的原游戏 <a href=\"/visitors\">角色</a> 和 <a href=\"/guides\">游戏机制</a>。"
+                "description3": "《No I'm Not a Human》Roblox 社区创作展现了游戏的持久影响力和粉丝群体的创意参与。这些体验证明了游戏的核心机制如何在不同平台上转换，保持了心理紧张和道德复杂性，使《No I'm Not a Human》成为如此引人入胜的恐怖体验。了解更多启发这些社区创作的原游戏 <a href=\"/zh/visitors\">角色</a> 和 <a href=\"/zh/guides\">游戏机制</a>。"
             }
         }
     },
@@ -1265,8 +1297,8 @@
         "whatWeOffer": {
             "title": "我们提供的内容",
             "item1": "<strong>全面指南：</strong>详细的通关策略，帮助玩家应对《No I'm Not a Human》的偏执世界。",
-            "item2": "<strong>角色数据库：</strong>提供完整的 56 个角色及访客信息。",
-            "item3": "<strong>结局解析：</strong>详细解析所有 6 种可能结局及达成方式。",
+            "item2": "<a href=\"/zh/visitors\">访客</a> — 查阅上门求助的人物、结伴出现的群体，以及影响他们命运的关键选择。",
+            "item3": "<a href=\"/zh/endings\">结局攻略</a> — 重玩前，先对照每条路线需要留下的住客和关键选择。",
             "item4": "<strong>最新更新：</strong>内容定期更新，确保与游戏同步并保持准确性。",
             "item5": "<strong>社区资源：</strong>为玩家提供协作、知识分享及互动的中心。",
             "item6": "<strong>特色内容：</strong>为用户提供独家见解、工具和精选内容。"
@@ -1447,5 +1479,57 @@
         "legalAbout": "关于我们",
         "legalContact": "联系我们",
         "disclaimer": "iamnotahuman.org 与原作或其出版商没有任何关联、认可或联系。这是一个独立的粉丝网站，仅供参考。所有商标和版权均归其各自所有者所有。"
+    },
+    "fieldGuide": {
+        "title": "私酿酒攻略",
+        "quiz": "电视答题答案",
+        "intro": "《寻找伪人》Moonshine 攻略。按游戏日期参加三轮电话答题，赢取蒸馏器，酿出第一批酒，探索三个新结局。",
+        "day": "天",
+        "first": "看电视直到抽奖广告出现，记下号码，当天打电话。",
+        "second": "先看新一期节目再拨号。回想开场画面里的时钟。",
+        "third": "等最后一期节目播出后打电话，听主持人确认送货。",
+        "lonely": "他们都很孤独",
+        "virus": "病毒",
+        "reveal": "查看答案",
+        "recipe": "酿酒配方",
+        "potato": "土豆",
+        "sugar": "糖",
+        "yeast": "酵母",
+        "brew": "等蒸馏器送到，再去地下室。按下列顺序加入材料，记下开始酿酒的日期，约两天后到厨房冰箱取酒。",
+        "endings": "三个新结局",
+        "community": "社区攻略 · 含剧透",
+        "fix": "只在最后一轮打电话已无法赢得蒸馏器。如果反复收到蒸馏器或结局黑屏，请检查是否已更新至 v1.4.11。",
+        "daily": "每日流程攻略",
+        "search": "搜索姓名或角色身份",
+        "all": "全部",
+        "human": "固定人类",
+        "visitor": "固定访客",
+        "random": "随机身份",
+        "unknown": "待确认",
+        "reset": "重置",
+        "empty": "没有匹配的角色",
+        "save": "存档位置",
+        "path": "Windows 版请打开 Steam 安装目录，将 <ID> 替换为自己账号对应的数字文件夹名。",
+        "backup": "先退出游戏，备份整个 remote 文件夹。恢复旧档前另存当前文件。在 Steam Deck 上先检查云同步状态和原有进度，再决定是否保存新游戏。",
+        "night": "夜",
+        "details": "角色详情",
+        "caution": "资料来自社区，出场时间可能变化。待确认项也包含不适用身份分类的剧情人物。",
+        "done": "已完成",
+        "days": [
+            "留意邻居的女儿。想走收银员路线，就记下她是否入屋。",
+            "先看新闻再检查住客，留些精力核对第二个迹象。",
+            "和大衣男对话。苍白访客上门前，别让屋里只剩自己。",
+            "留意 FEMA 来访，记下被带走的人。",
+            "对照气场照片与身体特征。走女孩路线时要留下老师。",
+            "睡前清点物资，为蒸馏器留好土豆。",
+            "向消防员打听 FEMA 通知书。仅凭烧伤不能判断身份。",
+            "走教团路线要接纳三名教徒，拒绝就会关闭这条路线。",
+            "清点幸存者。奖品送达后去地下室查看。",
+            "FEMA 来访时保护关键人物，核对开始酿酒的日期。",
+            "教主回来时，先确认三名教徒都在，再接受邀请。",
+            "选择剧情分支前完成住客对话，别忘了查看冰箱。",
+            "核对剩下的人类和访客。独自一人可能通往另一种结局。",
+            "如果走到最后的封窗阶段，封好窗户，查看达成的结局。"
+        ]
     }
 }

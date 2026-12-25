@@ -13,6 +13,7 @@
           <div class="hero-description">
             <p v-html="$t('WikiPage.hero.description1', {}, { raw: true })"></p>
             <p v-html="$t('WikiPage.hero.description2', {}, { raw: true })"></p>
+            <a :href="locale === 'en' ? '/updates' : `/${locale}/updates`">{{ $t('nav.updateHistory') }}</a>
           </div>
         </div>
       </div>
@@ -32,6 +33,7 @@
               <h3>{{ $t('WikiPage.gameplay.coreMechanics.title') }}</h3>
               <p v-html="$t('WikiPage.gameplay.coreMechanics.description1', {}, { raw: true })"></p>
               <p v-html="$t('WikiPage.gameplay.coreMechanics.description2', {}, { raw: true })"></p>
+              <p v-html="$t('WikiPage.gameplay.moonshine', {}, { raw: true })"></p>
             </div>
           </div>
 
@@ -290,12 +292,10 @@
 </template>
 
 <script setup>
-import { onMounted, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import AppHeader from '../components/AppHeader.vue'
 import AppFooter from '../components/AppFooter.vue'
 import '@/assets/css/public.css'
-import { setSEO, getSEOFromLocale } from '@/seo'
 
 const { locale } = useI18n()
 
@@ -305,20 +305,6 @@ const scrollToSection = (sectionId) => {
     element.scrollIntoView({ behavior: 'smooth' })
   }
 }
-
-// 设置SEO
-const setupSEO = async () => {
-  const seoData = await getSEOFromLocale('wiki', locale.value)
-  setSEO(seoData)
-}
-
-onMounted(() => {
-  setupSEO()
-})
-
-watch(locale, () => {
-  setupSEO()
-})
 </script>
 
 <style scoped>

@@ -35,6 +35,9 @@
             <li class="nav-item">
               <a :href="localizedHref('/download')" class="nav-link">{{ $t('nav.download') }}</a>
             </li>
+            <li class="nav-item">
+              <a :href="localizedHref('/updates')" class="nav-link" :aria-current="route.meta.page === 'Updates' ? 'page' : undefined">{{ $t('nav.updates') }}</a>
+            </li>
           </ul>
         </nav>
 
@@ -118,6 +121,9 @@
                 $t('nav.download')
               }}</a>
             </li>
+            <li class="nav-item">
+              <a :href="localizedHref('/updates')" class="nav-link" @click="closeMobileMenu">{{ $t('nav.updates') }}</a>
+            </li>
             <!-- 移动端语言切换器 -->
             <li class="nav-item mobile-language-switcher">
               <div class="mobile-language-dropdown" @click="toggleMobileLanguageDropdown">
@@ -151,15 +157,13 @@
 <script setup>
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useRouter, useRoute } from 'vue-router'
+import { useRoute } from 'vue-router'
 import '@/assets/css/public.css'
-import { switchLocale, supportedLanguages as allLanguages } from '@/i18n'
+import { supportedLanguages } from '@/i18n'
 
 const { locale } = useI18n()
-const router = useRouter()
 const route = useRoute()
 
-const supportedLanguages = allLanguages
 
 // 语言显示名称映射
 const languageNames = {
@@ -227,15 +231,15 @@ const buildLocalizedPath = (lang, basePath) => {
 
 const localizedHref = (path) => buildLocalizedPath(locale.value, path)
 
-const switchLanguage = async (lang) => {
+const switchLanguage = (lang) => {
   if (!supportedLanguages.includes(lang)) return
   isLanguageDropdownOpen.value = false
   isMobileLanguageDropdownOpen.value = false
-  switchLocale(lang)
+  localStorage.setItem('language', lang)
 
-  const basePath = stripLanguagePrefix(route.fullPath) || '/'
+  const basePath = stripLanguagePrefix(window.location.pathname + window.location.search + window.location.hash) || '/'
   const targetPath = buildLocalizedPath(lang, basePath)
-  await router.push(targetPath)
+  window.location.assign(targetPath)
 }
 </script>
 
@@ -291,7 +295,17 @@ const switchLanguage = async (lang) => {
   list-style: none;
   margin: 0;
   padding: 0;
-  gap: 2rem;
+  gap: clamp(12px, 1.35vw, 23px);
+  align-items: center;
+}
+
+.desktop-nav {
+  margin-left: 16px;
+}
+
+.nav-link[aria-current="page"] {
+  color: #00ff88;
+  box-shadow: 0 2px #00ff88;
 }
 
 .nav-link {
@@ -460,6 +474,7 @@ const switchLanguage = async (lang) => {
   right: -100%;
   width: 280px;
   height: 100vh;
+  overflow-y: auto;
   background: rgba(0, 0, 0, 0.95);
   backdrop-filter: blur(20px);
   border-left: 1px solid rgba(255, 255, 255, 0.1);
@@ -516,7 +531,7 @@ const switchLanguage = async (lang) => {
 }
 
 /* 响应式设计 */
-@media (max-width: 768px) {
+@media (max-width: 1140px) {
   /* 隐藏桌面端导航 */
   .desktop-nav {
     display: none;
@@ -625,7 +640,7 @@ const switchLanguage = async (lang) => {
   border-left-color: #00ff41;
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1141px) {
   /* 隐藏移动端导航 */
   .mobile-nav {
     display: none;
@@ -642,7 +657,7 @@ const switchLanguage = async (lang) => {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1140px) {
   /* 隐藏桌面端语言切换器 */
   .language-switcher {
     display: none;

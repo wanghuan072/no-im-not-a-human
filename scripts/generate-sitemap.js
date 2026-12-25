@@ -101,6 +101,10 @@ function generateSitemap() {
     console.warn('⚠️  Warning: Could not load blogs data:', error.message)
   }
 
+  for (const lang of seoConfig.supportedLanguages) {
+    sitemapXml += `\n${generateUrlXml('/updates', lang, '2026-12-25', 0.8, 'monthly')}`
+    sitemapXml += `\n${generateUrlXml('/moonshine', lang, '2026-12-25', 0.8, 'monthly')}`
+  }
   sitemapXml += `\n</urlset>`
   return sitemapXml
 }

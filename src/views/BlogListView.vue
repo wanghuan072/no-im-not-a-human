@@ -103,11 +103,11 @@
 </template>
 
 <script>
-import { ref, onMounted } from 'vue'
-import { useRouter } from 'vue-router'
+import { ref } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { getBlogsList, formatDate } from '@/utils/blogUtils'
-import { setSEO } from '@/seo'
+import { usePublishDate } from '@/utils/usePublishDate'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 
@@ -118,19 +118,12 @@ export default {
     AppFooter,
   },
   setup() {
-    const router = useRouter()
+    const route = useRoute()
     const { locale } = useI18n()
 
-    const blogs = ref([])
-    const pagination = ref({
-      total: 0,
-      limit: 10,
-      offset: 0,
-      hasMore: false,
-      currentPage: 1,
-      totalPages: 0,
-    })
-    const loading = ref(true)
+    const blogs = ref(route.meta.list.blogs)
+    const pagination = ref(route.meta.list.pagination)
+    const loading = ref(false)
     const error = ref(false)
 
     // 加载博客列表
@@ -163,7 +156,7 @@ export default {
     // 导航到博客详情页
     const navigateToBlog = (addressBar) => {
       const basePath = `/blog/${addressBar}`
-      router.push(buildLocalizedPath(locale.value, basePath))
+      window.location.assign(buildLocalizedPath(locale.value, basePath))
     }
 
     // 分页导航
@@ -183,25 +176,12 @@ export default {
       }
     }
 
-    // 设置SEO
-    const setupSEO = async () => {
-      const { getBlogListSEO } = await import('@/utils/blogUtils')
-      const seoData = await getBlogListSEO(locale.value)
-      setSEO(seoData)
-    }
-
-    // 组件挂载时加载数据
-    onMounted(async () => {
-      await loadBlogs()
-      await setupSEO()
-    })
-
     return {
       blogs,
       pagination,
       loading,
       error,
-      formatDate,
+      formatDate: usePublishDate(formatDate),
       loadBlogs,
       navigateToBlog,
       goToPage,

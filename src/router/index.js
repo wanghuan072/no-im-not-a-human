@@ -1,7 +1,8 @@
-import { createRouter, createWebHistory } from 'vue-router'
-import i18n, { switchLocale, supportedLanguages } from '@/i18n'
+import { supportedLanguages } from '@/i18n'
 
 const pageConfigs = [
+  { path: '/moonshine', component: 'MoonshineView', name: 'Moonshine' },
+  { path: '/updates', component: 'ExtrasView', name: 'Updates' },
   { path: '/', component: 'HomeView', name: 'Home' },
   { path: '/guides', component: 'GuidesView', name: 'Guides' },
   { path: '/endings', component: 'EndingsView', name: 'Endings' },
@@ -25,34 +26,11 @@ const buildPath = (lang, basePath) => {
   return `/${lang}${basePath}`
 }
 
-const routes = supportedLanguages.flatMap(lang =>
+export const routes = supportedLanguages.flatMap(lang =>
   pageConfigs.map(page => ({
     path: buildPath(lang, page.path),
     name: lang === 'en' ? page.name : `${page.name}-${lang}`,
+    meta: { lang, page: page.name },
     component: () => import(`@/views/${page.component}.vue`)
   }))
 )
-
-const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
-  routes
-})
-
-const detectLanguageFromPath = path => {
-  const segments = path.split('/').filter(Boolean)
-  const candidate = segments[0]
-  if (supportedLanguages.includes(candidate)) {
-    return candidate
-  }
-  return 'en'
-}
-
-router.beforeEach((to, from, next) => {
-  const detected = detectLanguageFromPath(to.path)
-  if (detected !== i18n.global.locale.value) {
-    switchLocale(detected)
-  }
-  next()
-})
-
-export default router

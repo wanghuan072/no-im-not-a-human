@@ -1,0 +1,23 @@
+{
+  "title": "Update History",
+  "notes": "Patch notes",
+  "intro": "Follow the TV quiz, recover a missing save or find out what changed for the guests already in your house.",
+  "updated": "Last updated: ",
+  "timeline": "Release timeline",
+  "tip": "For your next run",
+  "plan": "Plan your next run",
+  "wiki": "Game wiki",
+  "visitors": "Visitor database",
+  "endings": "Endings guide",
+  "Hotfix": "Hotfix",
+  "content": "Content update",
+  "Patch": "Patch",
+  "alt": "Four guests from the Usual Suspects update",
+  "seo": "Patch Notes & Latest Changes",
+  "description": "Read selected No I'm Not a Human patch notes, including changes to the TV quiz, the Moonshine Still, saves and returning characters.",
+  "entries": {},
+  "patch149": {
+    "title": "Cheerful Man and existing saves",
+    "body": "This patch temporarily removed Cheerful Man and his events from new runs. If he was already inside the house in your save, he stayed until the end of that run. Check who was in the house when you saved before comparing two playthroughs."
+  }
+}

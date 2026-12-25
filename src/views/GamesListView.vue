@@ -107,11 +107,11 @@
 </template>
 
 <script>
-import { ref, onMounted, watch } from 'vue'
-import { useRouter } from 'vue-router'
+import { ref } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { getGamesList, formatDate } from '@/utils/gameUtils'
-import { setSEO } from '@/seo'
+import { usePublishDate } from '@/utils/usePublishDate'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 
@@ -122,19 +122,12 @@ export default {
     AppFooter,
   },
   setup() {
-    const router = useRouter()
+    const route = useRoute()
     const { locale } = useI18n()
 
-    const games = ref([])
-    const pagination = ref({
-      total: 0,
-      limit: 12,
-      offset: 0,
-      hasMore: false,
-      currentPage: 1,
-      totalPages: 0,
-    })
-    const loading = ref(true)
+    const games = ref(route.meta.list.games)
+    const pagination = ref(route.meta.list.pagination)
+    const loading = ref(false)
     const error = ref(false)
 
     // 加载游戏列表
@@ -162,7 +155,7 @@ export default {
     // 导航到游戏详情页
     const navigateToGame = (addressBar) => {
       const basePath = locale.value === 'en' ? '' : `/${locale.value}`
-      router.push(`${basePath}/games/${addressBar}`)
+      window.location.assign(`${basePath}/games/${addressBar}`)
     }
 
     // 分页
@@ -176,34 +169,12 @@ export default {
       event.target.src = '/images/games/game-default.webp'
     }
 
-    // 设置SEO
-    const setupSEO = async () => {
-      const { getGameListSEO } = await import('@/utils/gameUtils')
-      const seoData = await getGameListSEO(locale.value)
-      setSEO(seoData)
-    }
-
-    // 监听语言变化
-    watch(
-      locale,
-      () => {
-        loadGames(1)
-        setupSEO()
-      },
-      { immediate: false }
-    )
-
-    onMounted(() => {
-      loadGames(1)
-      setupSEO()
-    })
-
     return {
       games,
       pagination,
       loading,
       error,
-      formatDate,
+      formatDate: usePublishDate(formatDate),
       loadGames,
       navigateToGame,
       goToPage,
