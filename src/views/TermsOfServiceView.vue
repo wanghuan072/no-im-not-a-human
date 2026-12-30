@@ -72,7 +72,7 @@
               <h2>Information Submitted Through the Site</h2>
               <p>
                 The submission of information through the Site is subject to the
-                <a href="/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>. By
+                <a :href="locale === 'en' ? '/privacy-policy' : `/${locale}/privacy-policy`" target="_blank" rel="noopener">Privacy Policy</a>. By
                 using the Site, you acknowledge and agree to the Privacy Policy.
               </p>
               <p>
@@ -231,9 +231,11 @@
 </template>
 
 <script setup>
+import { useI18n } from 'vue-i18n'
 import AppHeader from '@/components/AppHeader.vue'
 import AppFooter from '@/components/AppFooter.vue'
 
+const { locale } = useI18n()
 </script>
 
 <style scoped>

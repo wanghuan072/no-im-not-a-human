@@ -52,8 +52,8 @@
           <ul class="language-menu" :class="{ open: isLanguageDropdownOpen }">
             <li v-for="lang in supportedLanguages" :key="lang">
               <a
-                href="#"
-                @click.prevent="switchLanguage(lang)"
+                :href="languageHref(lang)"
+                @click="rememberLanguage(lang)"
                 :class="{ active: $i18n.locale === lang }"
               >
                 {{ getLanguageDisplayName(lang) }}
@@ -135,8 +135,8 @@
               <ul class="mobile-language-menu" :class="{ open: isMobileLanguageDropdownOpen }">
                 <li v-for="lang in supportedLanguages" :key="lang">
                   <a
-                    href="#"
-                    @click.prevent="switchLanguage(lang)"
+                    :href="languageHref(lang)"
+                    @click="rememberLanguage(lang)"
                     :class="{ active: $i18n.locale === lang }"
                   >
                     {{ getLanguageDisplayName(lang) }}
@@ -155,7 +155,7 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { onMounted, onUnmounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
 import '@/assets/css/public.css'
@@ -231,15 +231,26 @@ const buildLocalizedPath = (lang, basePath) => {
 
 const localizedHref = (path) => buildLocalizedPath(locale.value, path)
 
-const switchLanguage = (lang) => {
-  if (!supportedLanguages.includes(lang)) return
+// Keep the rendered links crawlable, then preserve the current query and fragment.
+const suffix = ref('')
+const syncSuffix = () => {
+  suffix.value = window.location.search + window.location.hash
+}
+onMounted(() => {
+  syncSuffix()
+  window.addEventListener('hashchange', syncSuffix)
+})
+onUnmounted(() => window.removeEventListener('hashchange', syncSuffix))
+
+const languageHref = (lang) => {
+  const path = stripLanguagePrefix(route.path)
+  return (lang === 'en' ? path : `/${lang}${path}`) + suffix.value
+}
+
+const rememberLanguage = (lang) => {
   isLanguageDropdownOpen.value = false
   isMobileLanguageDropdownOpen.value = false
   localStorage.setItem('language', lang)
-
-  const basePath = stripLanguagePrefix(window.location.pathname + window.location.search + window.location.hash) || '/'
-  const targetPath = buildLocalizedPath(lang, basePath)
-  window.location.assign(targetPath)
 }
 </script>
 

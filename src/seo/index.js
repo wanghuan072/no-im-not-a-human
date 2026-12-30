@@ -65,6 +65,7 @@ export async function preparePage(route) {
   const path = lang === 'en' ? route.path : route.path.slice(lang.length + 1) || '/'
   const url = code => origin + (code === 'en' ? '' : '/' + code) + path
   const canonical = url(lang)
+  const image = seo.image || origin + '/images/about-img.webp'
   return {
     htmlAttrs: { lang },
     title: seo.title,
@@ -74,16 +75,17 @@ export async function preparePage(route) {
       { property: 'og:title', content: seo.title },
       { property: 'og:description', content: seo.description },
       { property: 'og:url', content: canonical },
-      { property: 'og:image', content: seo.image || origin + '/images/about-img.webp' },
-      ...(['Updates', 'Moonshine'].includes(route.meta.page) ? [
-        { property: 'og:locale', content: socialLocales[lang] },
-        { name: 'twitter:url', content: canonical },
-        { name: 'twitter:title', content: seo.title },
-        { name: 'twitter:description', content: seo.description },
-        { name: 'twitter:image', content: seo.image },
-      ] : []),
+      { property: 'og:image', content: image },
+      { property: 'og:locale', content: socialLocales[lang] },
+      { name: 'twitter:url', content: canonical },
+      { name: 'twitter:title', content: seo.title },
+      { name: 'twitter:description', content: seo.description },
+      { name: 'twitter:image', content: image },
     ],
     link: [
+      ...(route.meta.page === 'Home'
+        ? [{ rel: 'preload', href: '/images/1.webp', as: 'image', fetchpriority: 'high' }]
+        : []),
       { rel: 'canonical', href: canonical },
       ...supportedLanguages.map(code => ({ rel: 'alternate', hreflang: code, href: url(code) })),
       { rel: 'alternate', hreflang: 'x-default', href: url('en') },
